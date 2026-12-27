@@ -143,7 +143,7 @@ async function main() {
 
   const curatedHits = new Map<string, { item: Equipment; raw: Raw; score: number }>();
   const generated = new Map<string, DiscoveredMachine>();
-  const nameKeys = new Set<string>();
+  const nameKeys = new Map<string, string>();
   let skipped = 0;
 
   for (const raw of raws) {
@@ -180,12 +180,17 @@ async function main() {
       continue;
     }
     const key = partial.has(raw.brandSlug) ? machineKey(raw) : `${raw.brandSlug}|${(raw.series ?? "").toLowerCase()}|${slugify(raw.name)}`;
-    if (nameKeys.has(key)) continue;
-    nameKeys.add(key);
+    const same = generated.get(nameKeys.get(key) ?? "");
+    if (same) {
+      // A second dealer may have the price the first one lacks
+      same.listPrice ??= listPriceOf(raw);
+      continue;
+    }
 
     let slug = slugify(`${PREFIX[raw.brandSlug] ?? raw.brandSlug} ${raw.series ?? ""} ${raw.name}`);
     for (let n = 2; generated.has(slug) || kept.has(slug) || curated.some((c) => c.slug === slug); n++) slug = `${slugify(`${PREFIX[raw.brandSlug] ?? raw.brandSlug} ${raw.series ?? ""} ${raw.name}`)}-${n}`;
     const loading = inferLoading(`${raw.name} ${raw.context ?? ""}`, raw.loading);
+    nameKeys.set(key, slug);
     generated.set(slug, {
       slug,
       brandSlug: raw.brandSlug,

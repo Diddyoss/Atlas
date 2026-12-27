@@ -1,0 +1,1726 @@
+[
+ {
+  "slug": "strive-horizontal-leg-press",
+  "brandSlug": "strive",
+  "name": "Horizontal Leg Press",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-press",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Sled and seated presses load fairly evenly through the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-horizontal-leg-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-og-horizontal-leg-press-w-500-lb-stack-belt-driven-variable-resistance-cam-smart-strength-technology-fully-refurbished-extremely-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-og-horizontal-leg-press-w-500-lb-stack-belt-driven-variable-resistance-cam-smart-strength-technology-fully-refurbished-extremely-rare/"
+   }
+  ],
+  "listPrice": {
+   "amount": 5850,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Fitness Equipment Empire (used listing)",
+   "url": "https://www.fitnessequipmentempire.com/product/strive-og-horizontal-leg-press-w-500-lb-stack-belt-driven-variable-resistance-cam-smart-strength-technology-fully-refurbished-extremely-rare/"
+  }
+ },
+ {
+  "slug": "strive-plate-loaded-triceps-extension",
+  "brandSlug": "strive",
+  "name": "Triceps Extension",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "triceps",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "chest",
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Triceps machines generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-plate-loaded-triceps-extension.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-og-smart-strength-plate-loaded-tricep-extension/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-og-smart-strength-plate-loaded-tricep-extension/"
+   }
+  ]
+ },
+ {
+  "slug": "strive-dual-adjustable-pulley",
+  "brandSlug": "strive",
+  "name": "Dual Adjustable Pulley",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": true,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-dual-adjustable-pulley.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-prime-dual-adjustable-pulley-functional-trainer-w-265-lb-stacks-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-prime-dual-adjustable-pulley-functional-trainer-w-265-lb-stacks-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "strive-hip-abduction-adduction",
+  "brandSlug": "strive",
+  "name": "Hip Abduction / Adduction",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "abduction",
+  "primaryMuscles": [
+   "abductors",
+   "adductors"
+  ],
+  "secondaryMuscles": [
+   "glutes"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Thigh machines load fairly evenly. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-hip-abduction-adduction.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-adductor-abductor-combo-machine-inner-outer-thigh/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-adductor-abductor-combo-machine-inner-outer-thigh/"
+   }
+  ]
+ },
+ {
+  "slug": "strive-compact-row",
+  "brandSlug": "strive",
+  "name": "Compact Row",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "row",
+  "primaryMuscles": [
+   "upper-back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
+   "traps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-compact-row.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-multi-grip-row-w-345-lb-stack/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-multi-grip-row-w-345-lb-stack/"
+   }
+  ]
+ },
+ {
+  "slug": "strive-biceps-curl",
+  "brandSlug": "strive",
+  "name": "Biceps Curl",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "biceps",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Curl cams generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-biceps-curl.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-original-prime-smart-strength-bicep-curl/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-original-prime-smart-strength-bicep-curl/"
+   }
+  ]
+ },
+ {
+  "slug": "strive-compact-lat-pulldown",
+  "brandSlug": "strive",
+  "name": "Compact Lat Pulldown",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-compact-lat-pulldown.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-prime-lat-pulldown/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-prime-lat-pulldown/"
+   }
+  ]
+ },
+ {
+  "slug": "strive-shoulder-press",
+  "brandSlug": "strive",
+  "name": "Shoulder Press",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "shoulder-press",
+  "primaryMuscles": [
+   "front-delts",
+   "side-delts"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "upper-chest"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Overhead press: peak load just above shoulder height. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-shoulder-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-prime-shoulder-press-2/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-prime-shoulder-press-2/"
+   }
+  ]
+ },
+ {
+  "slug": "strive-rotary-torso",
+  "brandSlug": "strive",
+  "name": "Rotary Torso",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "core",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "obliques"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Ab and torso machines are close to flat. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-rotary-torso.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-rotary-torso-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-rotary-torso-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "strive-abdominal-strength",
+  "brandSlug": "strive",
+  "name": "Abdominal Strength",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "core",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "obliques"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Ab and torso machines are close to flat. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-abdominal-strength.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-abdominal-strength-2/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-abdominal-strength-2/"
+   }
+  ]
+ },
+ {
+  "slug": "strive-low-back-extension",
+  "brandSlug": "strive",
+  "name": "Low Back Extension",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "lower-back",
+  "primaryMuscles": [
+   "lower-back"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Back extensions load fairly evenly. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-low-back-extension.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-low-back-extension/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-low-back-extension/"
+   }
+  ]
+ },
+ {
+  "slug": "strive-seated-dip",
+  "brandSlug": "strive",
+  "name": "Seated Dip",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "triceps",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "chest",
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Triceps machines generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-seated-dip.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-seated-dip/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-seated-dip/"
+   }
+  ]
+ },
+ {
+  "slug": "strive-seated-leg-press",
+  "brandSlug": "strive",
+  "name": "Seated Leg Press",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-press",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Sled and seated presses load fairly evenly through the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-seated-leg-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-prime-smart-strength-seated-leg-press-w-505-lb-stack-adjustable-cam/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-prime-smart-strength-seated-leg-press-w-505-lb-stack-adjustable-cam/"
+   }
+  ],
+  "listPrice": {
+   "amount": 4000,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "CFF Strength Equipment (used listing)",
+   "url": "https://cffstrengthequipment.com/products/strive-selectorized-leg-press-s-108-1-2-3-cam-system"
+  }
+ },
+ {
+  "slug": "strive-chest-press",
+  "brandSlug": "strive",
+  "name": "Chest Press",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "chest-press",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Typical press profile: hardest mid-range, easing toward lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-chest-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-converging-chest-press-w-365-lb-stack/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-converging-chest-press-w-365-lb-stack/"
+   }
+  ]
+ },
+ {
+  "slug": "strive-compact-shoulder-press",
+  "brandSlug": "strive",
+  "name": "Compact Shoulder Press",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "shoulder-press",
+  "primaryMuscles": [
+   "front-delts",
+   "side-delts"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "upper-chest"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Overhead press: peak load just above shoulder height. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-compact-shoulder-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-prime-shoulder-press/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-prime-shoulder-press/"
+   }
+  ]
+ },
+ {
+  "slug": "strive-plate-loaded-iso-lateral-horizontal-flat-incline-chest-press",
+  "brandSlug": "strive",
+  "name": "ISO-Lateral Horizontal Flat & Incline Chest Press",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "chest-press",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": true,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Typical press profile: hardest mid-range, easing toward lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-plate-loaded-iso-lateral-horizontal-flat-incline-chest-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/prime-strive-plate-loaded-iso-lateral-horizontal-flat-incline-chest-press-w-smart-strength-technology-rare-2/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/prime-strive-plate-loaded-iso-lateral-horizontal-flat-incline-chest-press-w-smart-strength-technology-rare-2/"
+   }
+  ]
+ },
+ {
+  "slug": "strive-plate-loaded-prone-leg-curl",
+  "brandSlug": "strive",
+  "name": "Prone Leg Curl",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "leg-curl",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Curls load most with the knee extended, easing as it bends. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-plate-loaded-prone-leg-curl.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-plate-loaded-prone-lying-leg-curl-w-smart-strength-technology-2/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-plate-loaded-prone-lying-leg-curl-w-smart-strength-technology-2/"
+   }
+  ]
+ },
+ {
+  "slug": "strive-pec-fly-rear-delt",
+  "brandSlug": "strive",
+  "name": "Pec Fly / Rear Delt",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "chest-fly",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Fly geometry usually loads the stretched, arms-open position most. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 8,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-pec-fly-rear-delt.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-prime-pec-fly-rear-delt-combo-machine/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-prime-pec-fly-rear-delt-combo-machine/"
+   }
+  ]
+ },
+ {
+  "slug": "strive-plate-loaded-iso-lateral-shoulder-press",
+  "brandSlug": "strive",
+  "name": "ISO-Lateral Shoulder Press",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "shoulder-press",
+  "primaryMuscles": [
+   "front-delts",
+   "side-delts"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "upper-chest"
+  ],
+  "isoLateral": true,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Overhead press: peak load just above shoulder height. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-plate-loaded-iso-lateral-shoulder-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-prime-plate-loaded-iso-lateral-shoulder-press/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-prime-plate-loaded-iso-lateral-shoulder-press/"
+   }
+  ]
+ },
+ {
+  "slug": "strive-plate-loaded-lat-pulldown",
+  "brandSlug": "strive",
+  "name": "Lat Pulldown",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-plate-loaded-lat-pulldown.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-plate-loaded-lat-pulldown-w-smart-strength-technology-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-plate-loaded-lat-pulldown-w-smart-strength-technology-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "strive-leg-extension",
+  "brandSlug": "strive",
+  "name": "Leg Extension",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-extension",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Extension cams normally get heavier toward full knee extension. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-leg-extension.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-leg-extension-2/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-leg-extension-2/"
+   }
+  ]
+ },
+ {
+  "slug": "strive-prone-leg-curl",
+  "brandSlug": "strive",
+  "name": "Prone Leg Curl",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-curl",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Curls load most with the knee extended, easing as it bends. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-prone-leg-curl.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-prone-lying-leg-curl-w-smart-strength-technology-newest-model/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-prone-lying-leg-curl-w-smart-strength-technology-newest-model/"
+   }
+  ]
+ },
+ {
+  "slug": "strive-plate-loaded-biceps-curl",
+  "brandSlug": "strive",
+  "name": "Biceps Curl",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "biceps",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Curl cams generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-plate-loaded-biceps-curl.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-plate-loaded-bicep-curl/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-plate-loaded-bicep-curl/"
+   }
+  ]
+ },
+ {
+  "slug": "strive-plate-loaded-iso-lateral-chest-incline-press",
+  "brandSlug": "strive",
+  "name": "ISO-Lateral Chest & Incline Press",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "chest-press",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": true,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Typical press profile: hardest mid-range, easing toward lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-plate-loaded-iso-lateral-chest-incline-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-plate-loaded-iso-lateral-chest-incline-press-w-smart-strength-technology/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-plate-loaded-iso-lateral-chest-incline-press-w-smart-strength-technology/"
+   }
+  ]
+ },
+ {
+  "slug": "strive-multi-hip-glute",
+  "brandSlug": "strive",
+  "name": "Multi Hip & Glute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "hip-thrust",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Hip extension machines usually peak at lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 7,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/strive/strive-multi-hip-glute.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-multi-hip-glute-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/strive-smart-strength-multi-hip-glute-rare/"
+   }
+  ]
+ }
+]

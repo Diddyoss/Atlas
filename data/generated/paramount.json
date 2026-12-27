@@ -1,0 +1,2062 @@
+[
+ {
+  "slug": "paramount-plate-loaded-seated-calf",
+  "brandSlug": "paramount",
+  "name": "Seated Calf",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "calf",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Calf machines are close to flat across the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-plate-loaded-seated-calf.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-og-seated-calf-plate-loaded-fully-refurbished/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-og-seated-calf-plate-loaded-fully-refurbished/"
+   }
+  ],
+  "listPrice": {
+   "amount": 1289,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Fitness Equipment Empire (used listing)",
+   "url": "https://www.fitnessequipmentempire.com/product/paramount-og-seated-calf-plate-loaded-fully-refurbished/"
+  }
+ },
+ {
+  "slug": "paramount-pec-fly-rear-delt",
+  "brandSlug": "paramount",
+  "name": "Pec Fly / Rear Delt",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "chest-fly",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Fly geometry usually loads the stretched, arms-open position most. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 8,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-pec-fly-rear-delt.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-pec-fly-rear-delt-combo/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-pec-fly-rear-delt-combo/"
+   }
+  ],
+  "listPrice": {
+   "amount": 3089,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Fitness Equipment Empire (used listing)",
+   "url": "https://www.fitnessequipmentempire.com/product/paramount-pec-fly-rear-delt-combo/"
+  }
+ },
+ {
+  "slug": "paramount-overhead-triceps-extension",
+  "brandSlug": "paramount",
+  "name": "Overhead Triceps Extension",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "triceps",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "chest",
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Triceps machines generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-overhead-triceps-extension.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-overhead-tricep-stellar-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-overhead-tricep-stellar-rare/"
+   }
+  ],
+  "listPrice": {
+   "amount": 2589,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Fitness Equipment Empire (used listing)",
+   "url": "https://www.fitnessequipmentempire.com/product/paramount-overhead-tricep-stellar-rare/"
+  }
+ },
+ {
+  "slug": "paramount-overhead-press",
+  "brandSlug": "paramount",
+  "name": "Overhead Press",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "shoulder-press",
+  "primaryMuscles": [
+   "front-delts",
+   "side-delts"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "upper-chest"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Overhead press: peak load just above shoulder height. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-overhead-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-og-multi-grip-overhead-shoulder-press/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-og-multi-grip-overhead-shoulder-press/"
+   }
+  ],
+  "listPrice": {
+   "amount": 1895,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Fitness Equipment Empire (used listing)",
+   "url": "https://www.fitnessequipmentempire.com/product/paramount-og-multi-grip-overhead-shoulder-press/"
+  }
+ },
+ {
+  "slug": "paramount-advanced-rotary-technology-rotary-incline-chest",
+  "brandSlug": "paramount",
+  "name": "Rotary Incline Chest",
+  "series": "Advanced Rotary Technology",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "incline-press",
+  "primaryMuscles": [
+   "upper-chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Incline press: mid-range peak with front delts working harder near lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-advanced-rotary-technology-rotary-incline-chest.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-rotary-incline-chest-advanced-rotary-technology-art-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-rotary-incline-chest-advanced-rotary-technology-art-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "paramount-advanced-rotary-technology-rotary-chest",
+  "brandSlug": "paramount",
+  "name": "Rotary Chest",
+  "series": "Advanced Rotary Technology",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "chest-press",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Typical press profile: hardest mid-range, easing toward lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-advanced-rotary-technology-rotary-chest.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-rotary-chest-advanced-rotary-technology-art-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-rotary-chest-advanced-rotary-technology-art-rare/"
+   }
+  ],
+  "listPrice": {
+   "amount": 3189,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Fitness Equipment Empire (used listing)",
+   "url": "https://www.fitnessequipmentempire.com/product/paramount-rotary-chest-advanced-rotary-technology-art-rare/"
+  }
+ },
+ {
+  "slug": "paramount-plate-loaded-45-degree-leg-press",
+  "brandSlug": "paramount",
+  "name": "45 Degree Leg Press",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "leg-press",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Sled and seated presses load fairly evenly through the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-plate-loaded-45-degree-leg-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-og-45-degree-leg-press-4-bearing-triple-loading-horns-incredible/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-og-45-degree-leg-press-4-bearing-triple-loading-horns-incredible/"
+   }
+  ]
+ },
+ {
+  "slug": "paramount-leg-extension-leg-curl-fl-30",
+  "brandSlug": "paramount",
+  "name": "Leg Extension & Leg Curl FL 30",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-extension",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Extension cams normally get heavier toward full knee extension. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-leg-extension-leg-curl-fl-30.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-fl-30-leg-extension-leg-curl-combo-machine/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-fl-30-leg-extension-leg-curl-combo-machine/"
+   }
+  ]
+ },
+ {
+  "slug": "paramount-multi-press-flat-incline-shoulder",
+  "brandSlug": "paramount",
+  "name": "Multi Press Flat / Incline / Shoulder",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "chest-press",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Typical press profile: hardest mid-range, easing toward lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-multi-press-flat-incline-shoulder.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-multi-press-flat-incline-shoulder-military-3-in-1-combo-total-upper-body-machine/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-multi-press-flat-incline-shoulder-military-3-in-1-combo-total-upper-body-machine/"
+   }
+  ],
+  "listPrice": {
+   "amount": 1789,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Fitness Equipment Empire (used listing)",
+   "url": "https://www.fitnessequipmentempire.com/product/paramount-multi-press-flat-incline-shoulder-military-3-in-1-combo-total-upper-body-machine/"
+  }
+ },
+ {
+  "slug": "paramount-biceps-triceps",
+  "brandSlug": "paramount",
+  "name": "Biceps & Triceps",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "triceps",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "chest",
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Triceps machines generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-biceps-triceps.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/precor-bicep-tricep-combo-machine-2-in-1-space-saver/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/precor-bicep-tricep-combo-machine-2-in-1-space-saver/"
+   }
+  ]
+ },
+ {
+  "slug": "paramount-compact-seated-leg-press",
+  "brandSlug": "paramount",
+  "name": "Compact Seated Leg Press",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-press",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Sled and seated presses load fairly evenly through the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-compact-seated-leg-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-compact-seated-leg-press/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-compact-seated-leg-press/"
+   }
+  ],
+  "listPrice": {
+   "amount": 1689,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Fitness Equipment Empire (used listing)",
+   "url": "https://www.fitnessequipmentempire.com/product/paramount-compact-seated-leg-press/"
+  }
+ },
+ {
+  "slug": "paramount-dual-stack-functional-trainer-pft-200",
+  "brandSlug": "paramount",
+  "name": "Dual Stack Functional Trainer PFT 200",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": true,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-dual-stack-functional-trainer-pft-200.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-pft-200-dual-stack-functional-trainer/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-pft-200-dual-stack-functional-trainer/"
+   }
+  ],
+  "listPrice": {
+   "amount": 3850,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Fitness Equipment Empire (used listing)",
+   "url": "https://www.fitnessequipmentempire.com/product/paramount-pft-200-dual-stack-functional-trainer/"
+  }
+ },
+ {
+  "slug": "paramount-hip-abduction-adduction",
+  "brandSlug": "paramount",
+  "name": "Hip Abduction / Adduction",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "abduction",
+  "primaryMuscles": [
+   "abductors",
+   "adductors"
+  ],
+  "secondaryMuscles": [
+   "glutes"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Thigh machines load fairly evenly. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-hip-abduction-adduction.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-abductor-adductor-combo-machine-inner-outer-thigh/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-abductor-adductor-combo-machine-inner-outer-thigh/"
+   }
+  ]
+ },
+ {
+  "slug": "paramount-leg-extension-leg-curl-fs-50",
+  "brandSlug": "paramount",
+  "name": "Leg Extension & Leg Curl FS 50",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-extension",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Extension cams normally get heavier toward full knee extension. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-leg-extension-leg-curl-fs-50.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-fs-50-leg-extension-leg-curl-combo-machine-clean/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-fs-50-leg-extension-leg-curl-combo-machine-clean/"
+   }
+  ]
+ },
+ {
+  "slug": "paramount-plate-loaded-prone-leg-curl",
+  "brandSlug": "paramount",
+  "name": "Prone Leg Curl",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "leg-curl",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Curls load most with the knee extended, easing as it bends. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-plate-loaded-prone-leg-curl.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-prone-lying-leg-curl-w-250-lb-stack-refurbished/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-prone-lying-leg-curl-w-250-lb-stack-refurbished/"
+   }
+  ]
+ },
+ {
+  "slug": "paramount-plate-loaded-leg-extension",
+  "brandSlug": "paramount",
+  "name": "Leg Extension",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "leg-extension",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Extension cams normally get heavier toward full knee extension. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-plate-loaded-leg-extension.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-plate-loaded-leg-extension-like-new/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-plate-loaded-leg-extension-like-new/"
+   }
+  ]
+ },
+ {
+  "slug": "paramount-plate-loaded-total-chest-flat-incline-decline",
+  "brandSlug": "paramount",
+  "name": "Total Chest Flat / Incline / Decline",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "chest-press",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Typical press profile: hardest mid-range, easing toward lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-plate-loaded-total-chest-flat-incline-decline.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-plate-loaded-total-chest-incline-decline-flat-combo-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-plate-loaded-total-chest-incline-decline-flat-combo-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "paramount-plate-loaded-total-leg-pendulum-swing-squat",
+  "brandSlug": "paramount",
+  "name": "Total Leg Pendulum Swing Squat",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "pendulum-squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    99,
+    97,
+    93,
+    88,
+    83,
+    79,
+    76,
+    74,
+    72,
+    70
+   ],
+   "notes": "Pendulum arc: heaviest in the hole where the quads are longest. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 8,
+   "stretch": 9,
+   "rom": 9,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-plate-loaded-total-leg-pendulum-swing-squat.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-total-leg-pendulum-swing-squat-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-total-leg-pendulum-swing-squat-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "paramount-advanced-rotary-technology-rotary-upper-back-row",
+  "brandSlug": "paramount",
+  "name": "Rotary Upper Back Row",
+  "series": "Advanced Rotary Technology",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "row",
+  "primaryMuscles": [
+   "upper-back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
+   "traps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-advanced-rotary-technology-rotary-upper-back-row.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-rotary-upper-back-row-w-swivel-handles-w-art-advanced-rotary-technology-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-rotary-upper-back-row-w-swivel-handles-w-art-advanced-rotary-technology-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "paramount-advanced-rotary-technology-rotary-shoulder-press",
+  "brandSlug": "paramount",
+  "name": "Rotary Shoulder Press",
+  "series": "Advanced Rotary Technology",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "shoulder-press",
+  "primaryMuscles": [
+   "front-delts",
+   "side-delts"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "upper-chest"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Overhead press: peak load just above shoulder height. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-advanced-rotary-technology-rotary-shoulder-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-rotary-shoulder-press-art-advanced-rotary-technology-like-new/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-rotary-shoulder-press-art-advanced-rotary-technology-like-new/"
+   }
+  ]
+ },
+ {
+  "slug": "paramount-seated-row",
+  "brandSlug": "paramount",
+  "name": "Seated Row",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "row",
+  "primaryMuscles": [
+   "upper-back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
+   "traps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-seated-row.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-multi-grip-seated-row/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-multi-grip-seated-row/"
+   }
+  ]
+ },
+ {
+  "slug": "paramount-seated-leg-curl",
+  "brandSlug": "paramount",
+  "name": "Seated Leg Curl",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-curl",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Curls load most with the knee extended, easing as it bends. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-seated-leg-curl.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-seated-leg-curl/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-seated-leg-curl/"
+   }
+  ]
+ },
+ {
+  "slug": "paramount-biceps-curl",
+  "brandSlug": "paramount",
+  "name": "Biceps Curl",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "biceps",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Curl cams generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-biceps-curl.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-bicep-curl/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-bicep-curl/"
+   }
+  ],
+  "listPrice": {
+   "amount": 550,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "CFF Strength Equipment (used listing)",
+   "url": "https://cffstrengthequipment.com/products/paramount-bicep-curl"
+  }
+ },
+ {
+  "slug": "paramount-functional-training-system-ft-150",
+  "brandSlug": "paramount",
+  "name": "Functional Training System FT 150",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-functional-training-system-ft-150.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-ft-150-functional-training-system/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-ft-150-functional-training-system/"
+   }
+  ]
+ },
+ {
+  "slug": "paramount-45-degree-donkey-calf",
+  "brandSlug": "paramount",
+  "name": "45 Degree Donkey Calf",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "calf",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Calf machines are close to flat across the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-45-degree-donkey-calf.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-45-degree-donkey-calf-w-310-lb-stack/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-45-degree-donkey-calf-w-310-lb-stack/"
+   }
+  ]
+ },
+ {
+  "slug": "paramount-lateral-raise",
+  "brandSlug": "paramount",
+  "name": "Lateral Raise",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "lateral-raise",
+  "primaryMuscles": [
+   "side-delts"
+  ],
+  "secondaryMuscles": [
+   "traps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Machine laterals keep some tension at the bottom, peaking mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-lateral-raise.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-lateral-raise/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-lateral-raise/"
+   }
+  ]
+ },
+ {
+  "slug": "paramount-advanced-rotary-technology-rotary-lat-pulldown",
+  "brandSlug": "paramount",
+  "name": "Rotary Lat Pulldown",
+  "series": "Advanced Rotary Technology",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-advanced-rotary-technology-rotary-lat-pulldown.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-rotary-lat-pulldown-advanced-rotary-technology-art-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-rotary-lat-pulldown-advanced-rotary-technology-art-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "paramount-seated-leg-press",
+  "brandSlug": "paramount",
+  "name": "Seated Leg Press",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-press",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Sled and seated presses load fairly evenly through the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-seated-leg-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/paramount-seated-leg-press/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/paramount-seated-leg-press/"
+   }
+  ]
+ },
+ {
+  "slug": "paramount-leg-press-fs-51",
+  "brandSlug": "paramount",
+  "name": "Leg Press FS 51",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-press",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Sled and seated presses load fairly evenly through the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/paramount/paramount-leg-press-fs-51.webp",
+    "credit": "CFF Strength Equipment (used listing)",
+    "sourceUrl": "https://cffstrengthequipment.com/products/paramount-leg-press-fs-51-commercial-45-degree-plate-loaded-leg-press"
+   }
+  ],
+  "sources": [
+   {
+    "label": "CFF Strength Equipment (used listing)",
+    "url": "https://cffstrengthequipment.com/products/paramount-leg-press-fs-51-commercial-45-degree-plate-loaded-leg-press"
+   }
+  ],
+  "listPrice": {
+   "amount": 900,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "CFF Strength Equipment (used listing)",
+   "url": "https://cffstrengthequipment.com/products/paramount-leg-press-fs-51-commercial-45-degree-plate-loaded-leg-press"
+  }
+ }
+]

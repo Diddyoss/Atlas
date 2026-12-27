@@ -4,9 +4,9 @@
 
 A dark, black-and-white, industrial compendium for comparing strength equipment, built for gym goers and bodybuilders.
 
-- **Nearly 2,500 machines from 25 brands, 99% with photos of the actual model.** About 80 are hand-reviewed; the rest come from manufacturer and dealer catalogues and have estimated profiles.
+- **Over 2,500 machines from 28 brands, 99% with photos of the actual model.** About 80 are hand-reviewed; the rest come from manufacturer and dealer catalogues and have estimated profiles.
 - **Active brands:** Panatta, Gymleco, gym80, Nautilus, Newtech, Atlantis, Arsenal Strength, Precor, Hammer Strength, Hoist, Prime Fitness, Technogym, Life Fitness, Watson, Matrix, Rogue and Eleiko.
-- **Vintage vault.** Out-of-business brands (Flex, classic Cybex, classic MedX, Icarian, Bodymasters, Nebula, classic Universal) and discontinued lines from active brands, such as the original Nautilus Pullover. Filter them in or out with the Era control, or open `/vintage`.
+- **Vintage vault.** Out-of-business brands (Flex, classic Cybex, classic MedX, Icarian, Bodymasters, Nebula, classic Universal, Strive, Paramount, King Fitness) and discontinued lines from active brands, such as the original Nautilus Pullover. Filter them in or out with the Era control, or open `/vintage`.
 - **Search** by name, brand, series or alias ("hammer row", "blue monster").
 - **Search by function:** tap muscles on the front/back body map (a label names each muscle on hover or tap), or filter by movement pattern, loading type, iso-lateral design or *hand-reviewed only*. Filters live in the URL, so any search can be shared.
 - **Compare up to 4 machines**:
@@ -73,7 +73,7 @@ npm run build && npm start
 | Precor (current lines) | Eleiko, a Precor distributor |
 | Rogue, Eleiko | roguefitness.com and eleiko.com |
 | Vintage Cybex, Icarian and Nautilus; Precor; Technogym; Matrix | Fitness Superstore and Global Fitness (remanufactured listings; precor.com renders its catalogue client-side) |
-| Vintage Cybex, Icarian, Nautilus, Bodymasters, Flex, Nebula, MedX and Universal | Fitness Equipment Empire, CFF Strength Equipment and Fitness Dynamics (used listings) |
+| Vintage Cybex, Icarian, Nautilus, Bodymasters, Flex, Nebula, MedX, Universal, Strive, Paramount and King Fitness | Fitness Equipment Empire, CFF Strength Equipment and Fitness Dynamics (used listings) |
 
 ```bash
 npm run discover                        # all sources
@@ -90,7 +90,7 @@ How it works:
 - **Curated machines.** Products that match a hand-curated machine (same brand, movement and series) just give it a photo and source link.
 - **Everything else** becomes an **estimated** entry. Its curve, muscles and scores come from the movement template (`data/templates.ts`) with small brand nudges. It is labelled "Estimated" in the UI and can be hidden with the *Hand-reviewed only* filter.
 - **Resellers** (`scripts/discover/resellers.ts`). When a maker blocks automated access, its machines come from resellers that allow it, never by getting around the block. XMaster has no usable reseller yet: its gear is sold through its own sites, Amazon and Alibaba.
-- **Vintage dealers** (`scripts/discover/vintage.ts`). Used listings are parsed down to brand, line, machine and model code, and repeat listings of one machine are merged. Plate-loaded and weight-stack versions stay separate. Sold listings still supply a photo but often no price; those machines use the used-market estimate.
+- **Vintage dealers** (`scripts/discover/vintage.ts`). Used listings are parsed down to brand, line, machine and model code, and repeat listings of one machine are merged. Plate-loaded and weight-stack versions stay separate. Dealers sell some current Prime machines as "Prime Strive"; those are left out. Sold listings still supply a photo but often no price; those machines use the used-market estimate.
 - **Politeness.** Requests honour robots.txt and crawl delays, identify the bot, and are queued per host.
 
 Machines without a photo of their own get an openly licensed Wikimedia Commons photo of the same kind of machine. About 30 curated machines still rely on one. Run `npm run stock` to pick these; they are tagged "Similar machine" and credited to their authors. `npm run scrape -- --brand <slug> --fallback-only` retries the dealer pages cited on curated machines.

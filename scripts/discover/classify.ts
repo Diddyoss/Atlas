@@ -115,9 +115,9 @@ export function tidyName(raw: string) {
     .replace(/\(\s*\)/g, "")
     .replace(/\s+/g, " ")
     .trim();
-  const INITIALS = /^(ghd|ipf|wppo|xf|rml?|sml?|fml?|hr|lp|ctm?|cc|ft|rom|vkr|nx|vr|flt|ps|le|lxp|fid|ii|cm|fr)$/i;
+  const INITIALS = /^(ghd|ipf|wppo|xf|rml?|sml?|fml?|hr|lp|ctm?|cc|ft|rom|vkr|nx|vr|flt|ps|le|lxp|fid|ii|cm|fr|pld|fl|fs|pft)$/i;
   const cap = (w: string) => (INITIALS.test(w) ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1).toLowerCase());
-  const words = s.split(" ").map((w) => {
+  const words = s.split(" ").map((w, i, all) => {
     if (/^(iso-lateral)$/i.test(w)) return "ISO-Lateral";
     if (/^(roc-it|vr1|vr2|vr3|mts|hlp)$/i.test(w)) return w.toUpperCase();
     // Short model codes ("RH-2", "VS-S70")
@@ -125,7 +125,8 @@ export function tidyName(raw: string) {
     // Units and abbreviations, allowing trailing punctuation ("Kg,")
     const bare = w.replace(/[,.;:]$/, "");
     const tail = w.slice(bare.length);
-    if (/^(lb|lbs|kg|mm|cm)$/i.test(bare)) return bare.toLowerCase() + tail;
+    // "CM 320" is a Bodymasters model, "30 cm" a length
+    if (/^(lb|lbs|kg|mm|cm)$/i.test(bare) && !(/^cm$/i.test(bare) && /^\d{3}$/.test(all[i + 1] ?? ""))) return bare.toLowerCase() + tail;
     if (/^(ez|pu)$/i.test(bare)) return bare.toUpperCase() + tail;
     if (/^[/&|–-]$/.test(w)) return w;
     // Model codes keep capitals segment by segment ("9NN-B7503-60ARS"); words stay words ("45-Degree")

@@ -23,6 +23,12 @@ const BRANDS: [RegExp, string][] = [
   [/^universal\b/i, "universal"],
   [/cybex/i, "cybex"],
   [/nautilus/i, "nautilus"],
+  // Strive became Prime, and dealers use both names. These listings show a Prime badge in their photos,
+  // so they are current Prime machines; the two flat-and-incline presses are real Strives despite the title.
+  [/prime strive(?!.*horizontal flat)|strive.*\bdemo\b|strive \(prime\).*leg extension/i, ""],
+  [/\bstrive\b/i, "strive"],
+  [/\bparamount\b/i, "paramount"],
+  [/^king\b/i, "king-fitness"],
 ];
 export const vintageBrand = (title: string): string | undefined => BRANDS.find(([re]) => re.test(title))?.[1] || undefined;
 
@@ -59,6 +65,7 @@ const LINES: Record<string, [RegExp, string][]> = {
   icarian: [[/\bfli(te|ght)\b/i, "Flite"]],
   "flex-fitness": [[/\bleverage\b/i, "Leverage"]],
   medx: [[/\bavenger\b/i, "Avenger"]],
+  paramount: [[/\b(advanced )?rotary\b.*(technology|\bart\b)|\brotary (chest|incline|lat|shoulder|upper)/i, "Advanced Rotary Technology"]],
   bodymasters: [
     [/\bcx\b/i, "CX"],
     [/\bmd ?\d/i, "MD"],
@@ -135,16 +142,25 @@ const WORDING: [RegExp, string][] = [
   [/\bstanding calf raise\b/gi, "Standing Calf"],
   [/\btorso arm pulldown combo\b/gi, "Torso Arm Pulldown"],
   [/\bchess press\b/gi, "Chest Press"],
+  [/\b3-station$/gi, "3-Station Multi Gym"],
+  [/\bcombo 2 in 1 space saver\b/gi, ""],
+  [/^overhead triceps$/gi, "Overhead Triceps Extension"],
+  [/^multi press .*/gi, "Multi Press Flat / Incline / Shoulder"],
+  [/^total chest\b.*/gi, "Total Chest Flat / Incline / Decline"],
+  [/\bglute-?inator glute kickback\b/gi, "Glute-Inator Kickback"],
 ];
 
 /** Brands sold in both weight-stack and plate-loaded versions of the same machine */
-const PLATE_LINES = new Set(["cybex", "flex-fitness", "nebula"]);
+const PLATE_LINES = new Set(["cybex", "flex-fitness", "nebula", "strive", "paramount", "king-fitness"]);
 
 /** Model codes, moved from wherever the dealer put them to the end of the name */
 const CODES: Record<string, RegExp> = {
   bodymasters: /\(?\b(?:model )?(CX|CM|MD|LE|LXP|PS|S|B|CW)?[- ]?(\d{3})(?!-)( ?[AB])?\b\)?/i,
   icarian: /\b(FLT|FT|CW)?[- ]?(\d{3})\b/i,
   "flex-fitness": /\b(FR?)[- ]?(\d{3})\b/i,
+  strive: /\b(S)-(\d{3})\b/i,
+  paramount: /\b(FL|FS|FT|PFT)[- ]?(\d{2,3})\b/i,
+  "king-fitness": /\b(PLD)[- ]?(\d{4})\b/i,
 };
 
 export type Listing = { title: string; url: string; image?: string; amount?: number; credit: string };
@@ -163,15 +179,20 @@ const MOVEMENTS: [RegExp, Movement][] = [
   [/french curl|flat top triceps/i, "triceps"],
   [/power squat/i, "squat"],
   [/hip press/i, "hip-thrust"],
+  [/functional training system|3-station/i, "multi"],
+  [/rotary incline chest/i, "incline-press"],
+  [/rotary chest|total chest|multi press|iso-lateral chest & incline|horizontal flat & incline/i, "chest-press"],
+  [/rotary (upper back )?row/i, "row"],
+  [/abdominal strength/i, "core"],
 ];
 export const vintageMovement = (name: string): Movement | undefined => MOVEMENTS.find(([re]) => re.test(name))?.[1];
 
 export function vintageLoading(name: string, title: string): Loading {
-  if (/bench(?! press)|abench|olympic|rack|smith|hyperextension|roman chair|vkr|leg raise|dip bars|glute ham|(?<!biceps )preacher curl|spider curl|skull crusher/i.test(name)) return "bench-rack";
-  if (/plate la?oa?ded|xpload|power plus|avenger|flite|leverage/i.test(title) && !/plate loaded option/i.test(title)) return "plate";
-  if (/\bstacks?\b/i.test(title) && !/jungle|crossover|station/i.test(name)) return "selectorized";
-  if (/\d\d degree.*(leg press|donkey)|vertical leg press|hack squat|t-bar|power squat|super squat|squat press|seated calf|shrug|lunge|belt squat/i.test(name)) return "plate";
-  if (/pulley|crossover|functional trainer|jungle gym|station|cable column|cable row/i.test(name)) return "cable";
+  if (/bench(?! press)|abench|olympic|rack|smith|hyperextension|roman chair|vkr|leg raise|dip bars|glute ham|(?<!biceps )preacher curl|spider curl|skull crusher|sissy/i.test(name)) return "bench-rack";
+  if (/plate la?oa?ded|\bpld\b|xpload|power plus|avenger|flite|leverage/i.test(title) && !/plate loaded option/i.test(title)) return "plate";
+  if (/\bstacks?\b/i.test(title) && !/jungle|crossover|station|pulley|functional/i.test(name)) return "selectorized";
+  if (/\d\d degree.*(leg press|donkey)|vertical leg press|hack squat|t-bar|power squat|super squat|squat press|seated calf|shrug|lunge|belt squat|pendulum/i.test(name)) return "plate";
+  if (/pulley|crossover|functional train(er|ing)|jungle gym|station|cable column|cable row/i.test(name)) return "cable";
   return "selectorized";
 }
 
@@ -196,11 +217,14 @@ export function parseVintage(raw: string): { brandSlug: string; name: string; se
   if (code && CODES[brandSlug].test(name)) return null;
 
   name = name
-    .replace(/\b(precor|icarian|cybex|nautilus|star ?trac|flex fitness|body ?masters?|med ?x|nebula|universal|total body|equipment)\b/gi, " ")
+    .replace(/\b(precor|icarian|cybex|nautilus|star ?trac|flex fitness|body ?masters?|med ?x|nebula|universal|total body|equipment|strive|smart strength(?: technology)?|paramount|king(?: fitness)?)\b/gi, " ")
     .replace(/\([^)]*\)/g, " ");
   if (brandSlug === "flex-fitness") name = name.replace(/\b(impact|version)\b/gi, " ");
   if (brandSlug === "bodymasters") name = name.replace(/\bpower systems\b|\b(cx|md|cm)\b|\bcircuit\b/gi, " ");
-  if (line) name = name.replace(line[0], " ");
+  if (brandSlug === "strive") name = name.replace(/\bprime\b/gi, " ");
+  // "Rotary" is part of these machines' names as well as their line's
+  if (brandSlug === "paramount") name = name.replace(/\badvanced rotary technology\b|\bart\b/gi, " ");
+  else if (line) name = name.replace(line[0], " ");
   if (brandSlug === "cybex") name = name.replace(/\bclass(ic)?\b/gi, " ");
   for (const re of TALK) name = name.replace(/\s+/g, " ").replace(re, " ");
   name = name.replace(/(?<!smith )\bmachines?\b/gi, " ").replace(/\s+/g, " ").trim();
@@ -257,7 +281,7 @@ export function mergeListings(listings: Listing[]): Raw[] {
   return [...merged.values()];
 }
 
-const VINTAGE = ["flex-fitness", "cybex", "medx", "icarian", "bodymasters", "nebula", "universal", "nautilus"];
+const VINTAGE = ["flex-fitness", "cybex", "medx", "icarian", "bodymasters", "nebula", "universal", "nautilus", "strive", "paramount", "king-fitness"];
 
 const equipmentEmpire: Source = {
   id: "fitness-equipment-empire",
@@ -277,15 +301,22 @@ const equipmentEmpire: Source = {
   },
 };
 
+/** Titles corrected from the photos: FS-51 has a weight stack, and the other two are machines the first dealer also sells */
+const CFF_TITLES: [RegExp, string][] = [
+  [/^paramount leg press fs-51\b.*/i, "Paramount Leg Press FS-51"],
+  [/^paramount multi-press fs-54\b.*/i, "Paramount Multi Press Flat Incline Shoulder"],
+  [/^strive selectorized leg press\b.*s-108\b.*/i, "Strive Seated Leg Press"],
+];
+
 const cff: Source = {
   id: "cff-strength",
-  brands: ["bodymasters", "flex-fitness"],
+  brands: ["bodymasters", "flex-fitness", "strive", "paramount", "king-fitness"],
   run: async () => {
     const store = "https://cffstrengthequipment.com";
     const listings = (await shopifyAll(store))
-      .filter((p) => /^(body ?masters|star trac flex)\b/i.test(p.title) && p.images.length)
+      .filter((p) => /^(body ?masters|star trac flex|strive|paramount|king fitness)\b/i.test(p.title) && p.images.length)
       .map((p) => ({
-        title: p.title.replace(/^star trac flex\b/i, "Flex Fitness"),
+        title: CFF_TITLES.reduce((t, [re, to]) => t.replace(re, to), p.title.replace(/^star trac flex\b/i, "Flex Fitness")),
         url: `${store}/products/${p.handle}`,
         image: p.images[0].src,
         amount: Number(p.variants?.[0]?.price),

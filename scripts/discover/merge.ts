@@ -19,7 +19,7 @@ const SYNONYMS: [RegExp, string][] = [
 ];
 
 /** Old machines come from many dealers, each with its own wording and catalogue numbers */
-const VINTAGE_BRANDS = new Set(["cybex", "icarian", "bodymasters", "flex-fitness", "medx", "nebula", "universal"]);
+const VINTAGE_BRANDS = new Set(["cybex", "icarian", "bodymasters", "flex-fitness", "medx", "nebula", "universal", "strive", "paramount", "king-fitness"]);
 const VINTAGE_SYNONYMS: [RegExp, string][] = [
   [/\b(strength vrs|total access|newer style|w rld|icarian|raise|combo|demo)\b/g, " "],
   [/\b(rotary torso|torso rotation)\b/g, "rotary torso"],

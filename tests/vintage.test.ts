@@ -21,6 +21,27 @@ describe("vintage dealer titles", () => {
   });
 });
 
+describe("Strive, Paramount and King", () => {
+  it("keeps Prime-badged machines out of Strive", () => {
+    expect(vintageBrand("Prime Strive Seated Leg Curl - BRAND NEW - Avoid a 60 week lead time")).toBeUndefined();
+    expect(vintageBrand("Strive (Prime) Smart Strength Plate Loaded Leg Extension")).toBeUndefined();
+    expect(vintageBrand("Strive Smart Strength Prime Shoulder Press")).toBe("strive");
+    expect(vintageBrand("Prime Strive Plate Loaded ISO Lateral Horizontal Flat & Incline Chest Press")).toBe("strive");
+  });
+  it("reads their names, lines and model codes", () => {
+    expect(parseVintage("Strive Smart Strength Prime Shoulder Press")).toMatchObject({ name: "Shoulder Press" });
+    expect(parseVintage("Paramount Rotary Incline Chest - Advanced Rotary Technology ART - RARE")).toMatchObject({
+      name: "Rotary Incline Chest",
+      series: "Advanced Rotary Technology",
+      movement: "incline-press",
+    });
+    expect(parseVintage("King Fitness Leg Press PLD-8050")).toMatchObject({ brandSlug: "king-fitness", name: "Leg Press PLD 8050", loading: "plate" });
+  });
+  it("only calls King a brand at the start of a title", () => {
+    expect(vintageBrand("Burger King Leg Press")).toBeUndefined();
+  });
+});
+
 describe("mergeListings", () => {
   const listing = (title: string, amount?: number) => ({ title, amount, url: `https://d.example/${encodeURIComponent(title)}/${amount}`, image: "https://d.example/a.jpg", credit: "Dealer" });
   it("keeps one machine per model, preferring the listing with a price", () => {
@@ -44,6 +65,6 @@ describe("movement rules", () => {
   });
   it("covers the vintage brands in the catalogue", () => {
     const n = (b: string) => getCatalogue().filter((i) => i.brandSlug === b).length;
-    for (const b of ["flex-fitness", "bodymasters", "medx", "nebula", "icarian"]) expect(n(b)).toBeGreaterThan(10);
+    for (const b of ["flex-fitness", "bodymasters", "medx", "nebula", "icarian", "strive", "paramount", "king-fitness"]) expect(n(b)).toBeGreaterThan(10);
   });
 });
