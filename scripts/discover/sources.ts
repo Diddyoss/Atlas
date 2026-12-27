@@ -262,7 +262,7 @@ const gymleco: Source = {
 
 // ---------- WooCommerce Store API (public, read-only) ----------
 
-type WooProduct = {
+export type WooProduct = {
   name: string;
   permalink: string;
   images: { src: string }[];
@@ -278,9 +278,9 @@ function wooPrice(p: WooProduct, taxIncluded: number): Raw["price"] {
   return { amount, currency, taxIncluded, condition: "new" };
 }
 
-async function wooAll(store: string, search?: string): Promise<WooProduct[]> {
+export async function wooAll(store: string, search?: string, maxPages = 20): Promise<WooProduct[]> {
   const out: WooProduct[] = [];
-  for (let page = 1; page <= 20; page++) {
+  for (let page = 1; page <= maxPages; page++) {
     const q = new URLSearchParams({ per_page: "100", page: String(page), ...(search ? { search } : {}) });
     const batch = await fetchJson<WooProduct[]>(`${store}/wp-json/wc/store/v1/products?${q}`);
     if (!batch.length) break;

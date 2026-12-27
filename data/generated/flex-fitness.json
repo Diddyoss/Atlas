@@ -1,0 +1,3484 @@
+[
+ {
+  "slug": "flex-fitness-smith-machine",
+  "brandSlug": "flex-fitness",
+  "name": "Smith Machine",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-smith-machine.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-linear-counter-balanced-smith-machine-rare-2/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-linear-counter-balanced-smith-machine-rare-2/"
+   }
+  ],
+  "listPrice": {
+   "amount": 2450,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Fitness Equipment Empire (used listing)",
+   "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-linear-counter-balanced-smith-machine-rare-2/"
+  }
+ },
+ {
+  "slug": "flex-fitness-leverage-iso-lateral-chest-press",
+  "brandSlug": "flex-fitness",
+  "name": "ISO-Lateral Chest Press",
+  "series": "Leverage",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "chest-press",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": true,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Typical press profile: hardest mid-range, easing toward lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-leverage-iso-lateral-chest-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/nautilus-plate-loaded-iso-lateral-leverage-chest-press-flex-fitness-star-trac/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/nautilus-plate-loaded-iso-lateral-leverage-chest-press-flex-fitness-star-trac/"
+   }
+  ],
+  "listPrice": {
+   "amount": 3089,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Fitness Equipment Empire (used listing)",
+   "url": "https://www.fitnessequipmentempire.com/product/nautilus-plate-loaded-iso-lateral-leverage-chest-press-flex-fitness-star-trac/"
+  }
+ },
+ {
+  "slug": "flex-fitness-leverage-iso-lateral-row",
+  "brandSlug": "flex-fitness",
+  "name": "ISO-Lateral Row",
+  "series": "Leverage",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "row",
+  "primaryMuscles": [
+   "upper-back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
+   "traps"
+  ],
+  "isoLateral": true,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-leverage-iso-lateral-row.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/nautilus-plate-loaded-leverage-iso-lateral-row-flex-fitness-model/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/nautilus-plate-loaded-leverage-iso-lateral-row-flex-fitness-model/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-prone-leg-curl",
+  "brandSlug": "flex-fitness",
+  "name": "Prone Leg Curl",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-curl",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Curls load most with the knee extended, easing as it bends. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-prone-leg-curl.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-star-trac-impact-center-driven-prone-lying-leg-curl-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-star-trac-impact-center-driven-prone-lying-leg-curl-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-lat-pulldown",
+  "brandSlug": "flex-fitness",
+  "name": "Lat Pulldown",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-lat-pulldown.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-lat-pulldown-w-300-lb-stack-rare-2/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-lat-pulldown-w-300-lb-stack-rare-2/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-dorsiflexor-row",
+  "brandSlug": "flex-fitness",
+  "name": "Dorsiflexor Row",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "row",
+  "primaryMuscles": [
+   "upper-back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
+   "traps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-dorsiflexor-row.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-original-oem-dorsiflexor-row-w-330-lb-stack/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-original-oem-dorsiflexor-row-w-330-lb-stack/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-plate-loaded-45-degree-leg-press",
+  "brandSlug": "flex-fitness",
+  "name": "45 Degree Leg Press",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "leg-press",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Sled and seated presses load fairly evenly through the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-plate-loaded-45-degree-leg-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-45-degree-plate-loaded-linear-leg-press/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-45-degree-plate-loaded-linear-leg-press/"
+   }
+  ],
+  "listPrice": {
+   "amount": 3450,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Fitness Equipment Empire (used listing)",
+   "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-45-degree-plate-loaded-linear-leg-press/"
+  }
+ },
+ {
+  "slug": "flex-fitness-dual-adjustable-pulley",
+  "brandSlug": "flex-fitness",
+  "name": "Dual Adjustable Pulley",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": true,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-dual-adjustable-pulley.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-dual-adjustable-pulley-cable-crossover-w-multi-grip-pull-up-bar/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-dual-adjustable-pulley-cable-crossover-w-multi-grip-pull-up-bar/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-overhead-press",
+  "brandSlug": "flex-fitness",
+  "name": "Overhead Press",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "shoulder-press",
+  "primaryMuscles": [
+   "front-delts",
+   "side-delts"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "upper-chest"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Overhead press: peak load just above shoulder height. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-overhead-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-star-trac-multi-grip-overhead-shoulder-press/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-star-trac-multi-grip-overhead-shoulder-press/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-plate-loaded-overhead-press",
+  "brandSlug": "flex-fitness",
+  "name": "Overhead Press",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "shoulder-press",
+  "primaryMuscles": [
+   "front-delts",
+   "side-delts"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "upper-chest"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Overhead press: peak load just above shoulder height. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-plate-loaded-overhead-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-shoulder-press-330-lb-stack/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-shoulder-press-330-lb-stack/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-plate-loaded-hack-squat",
+  "brandSlug": "flex-fitness",
+  "name": "Hack Squat",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "hack-squat",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Linear sled: near-constant load, light at lockout as knees straighten. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 7,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-plate-loaded-hack-squat.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-linear-hack-squat-super-clean-recently-remanufactured/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-linear-hack-squat-super-clean-recently-remanufactured/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-incline-chest-press",
+  "brandSlug": "flex-fitness",
+  "name": "Incline Chest Press",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "incline-press",
+  "primaryMuscles": [
+   "upper-chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Incline press: mid-range peak with front delts working harder near lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-incline-chest-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-star-trac-incline-chest-press/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-star-trac-incline-chest-press/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-lateral-raise",
+  "brandSlug": "flex-fitness",
+  "name": "Lateral Raise",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "lateral-raise",
+  "primaryMuscles": [
+   "side-delts"
+  ],
+  "secondaryMuscles": [
+   "traps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Machine laterals keep some tension at the bottom, peaking mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-lateral-raise.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-lateral-raise-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-lateral-raise-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-plate-loaded-iso-lateral-biceps-curl",
+  "brandSlug": "flex-fitness",
+  "name": "ISO-Lateral Biceps Curl",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "biceps",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "isoLateral": true,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Curl cams generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-plate-loaded-iso-lateral-biceps-curl.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/star-trac-flex-fitness-nautilus-iso-lateral-plate-loaded-bicep-curl-2/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/star-trac-flex-fitness-nautilus-iso-lateral-plate-loaded-bicep-curl-2/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-plate-loaded-power-squat",
+  "brandSlug": "flex-fitness",
+  "name": "Power Squat",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    62,
+    64,
+    67,
+    71,
+    75,
+    80,
+    85,
+    90,
+    94,
+    98,
+    100
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-plate-loaded-power-squat.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-power-squat-refurbished-extremely-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-power-squat-refurbished-extremely-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-hamtractor",
+  "brandSlug": "flex-fitness",
+  "name": "Hamtractor",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-curl",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Curls load most with the knee extended, easing as it bends. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-hamtractor.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-hamtractor-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-hamtractor-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-pec-fly-rear-delt",
+  "brandSlug": "flex-fitness",
+  "name": "Pec Fly / Rear Delt",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "chest-fly",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Fly geometry usually loads the stretched, arms-open position most. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 8,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-pec-fly-rear-delt.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/original-flex-fitness-oem-adjustable-pec-fly-rear-delt-combo-super-clean/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/original-flex-fitness-oem-adjustable-pec-fly-rear-delt-combo-super-clean/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-standing-calf",
+  "brandSlug": "flex-fitness",
+  "name": "Standing Calf",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "calf",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Calf machines are close to flat across the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-standing-calf.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-original-oem-standing-calf/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-original-oem-standing-calf/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-leverage-chest-press",
+  "brandSlug": "flex-fitness",
+  "name": "Chest Press",
+  "series": "Leverage",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "chest-press",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Typical press profile: hardest mid-range, easing toward lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-leverage-chest-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-plate-loaded-leverage-chest-press-2/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-plate-loaded-leverage-chest-press-2/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-plate-loaded-standing-t-bar-row",
+  "brandSlug": "flex-fitness",
+  "name": "Standing T-Bar Row",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "row",
+  "primaryMuscles": [
+   "upper-back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
+   "traps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-plate-loaded-standing-t-bar-row.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-standing-t-bar-row-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-standing-t-bar-row-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-chest-press",
+  "brandSlug": "flex-fitness",
+  "name": "Chest Press",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "chest-press",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Typical press profile: hardest mid-range, easing toward lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-chest-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-original-oem-chest-press-w-heavy-stack-black-upholstery-available/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-original-oem-chest-press-w-heavy-stack-black-upholstery-available/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-30-degree-pec-fly",
+  "brandSlug": "flex-fitness",
+  "name": "30 Degree Pec Fly",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "chest-fly",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Fly geometry usually loads the stretched, arms-open position most. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 8,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-30-degree-pec-fly.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-gen-1-star-trac-30-degree-pec-fly-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-gen-1-star-trac-30-degree-pec-fly-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-donkey-calf",
+  "brandSlug": "flex-fitness",
+  "name": "Donkey Calf",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "calf",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Calf machines are close to flat across the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-donkey-calf.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-donkey-calf-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-donkey-calf-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-leg-extension",
+  "brandSlug": "flex-fitness",
+  "name": "Leg Extension",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-extension",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Extension cams normally get heavier toward full knee extension. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-leg-extension.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-center-driven-leg-extension-rare-3/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-center-driven-leg-extension-rare-3/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-8-stack-jungle-gym-cable-crossover",
+  "brandSlug": "flex-fitness",
+  "name": "8 Stack Jungle Gym Cable Crossover",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-8-stack-jungle-gym-cable-crossover.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-8-stack-jungle-gym-cable-crossover-refurbished/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-8-stack-jungle-gym-cable-crossover-refurbished/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-4-stack-jungle-gym",
+  "brandSlug": "flex-fitness",
+  "name": "4 Stack Jungle Gym",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-4-stack-jungle-gym.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-4-stack-jungle-gym-w-300-lb-stacks/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-4-stack-jungle-gym-w-300-lb-stacks/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-12-stack-jungle-gym-cable-crossover",
+  "brandSlug": "flex-fitness",
+  "name": "12 Stack Jungle Gym Cable Crossover",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-12-stack-jungle-gym-cable-crossover.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-12-stack-jungle-gym-cable-crossover-stacks-to-330-lbs-refurbished/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-12-stack-jungle-gym-cable-crossover-stacks-to-330-lbs-refurbished/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-hamflexor-kneeling-leg-curl",
+  "brandSlug": "flex-fitness",
+  "name": "Hamflexor Kneeling Leg Curl",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-curl",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Curls load most with the knee extended, easing as it bends. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-hamflexor-kneeling-leg-curl.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-kneeling-leg-curl/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-kneeling-leg-curl/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-horizontal-leg-press",
+  "brandSlug": "flex-fitness",
+  "name": "Horizontal Leg Press",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-press",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Sled and seated presses load fairly evenly through the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-horizontal-leg-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-star-trac-lying-horizontal-leg-press/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-star-trac-lying-horizontal-leg-press/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-biceps-curl",
+  "brandSlug": "flex-fitness",
+  "name": "Biceps Curl",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "biceps",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Curl cams generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-biceps-curl.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-bicep-curl-star-trac-w-swivel-handles/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-bicep-curl-star-trac-w-swivel-handles/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-seated-dip",
+  "brandSlug": "flex-fitness",
+  "name": "Seated Dip",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "triceps",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "chest",
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Triceps machines generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-seated-dip.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-plate-loaded-leverage-seated-dip-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-plate-loaded-leverage-seated-dip-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-preacher-curl",
+  "brandSlug": "flex-fitness",
+  "name": "Preacher Curl",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "biceps",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Curl cams generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-preacher-curl.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-preacher-curl/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-preacher-curl/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-adjustable-45-degree-hyperextension",
+  "brandSlug": "flex-fitness",
+  "name": "Adjustable 45 Degree Hyperextension",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "lower-back",
+  "primaryMuscles": [
+   "lower-back"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Back extensions load fairly evenly. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-adjustable-45-degree-hyperextension.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-star-trac-adjustable-45-degree-hyper-extension/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-star-trac-adjustable-45-degree-hyper-extension/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-low-back",
+  "brandSlug": "flex-fitness",
+  "name": "Low Back",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "lower-back",
+  "primaryMuscles": [
+   "lower-back"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Back extensions load fairly evenly. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-low-back.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/original-oem-flex-fitness-low-back-w-300-lb-stack-rare-black-upholstery-available/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/original-oem-flex-fitness-low-back-w-300-lb-stack-rare-black-upholstery-available/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-abdominal-crunch",
+  "brandSlug": "flex-fitness",
+  "name": "Abdominal Crunch",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "core",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "obliques"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Ab and torso machines are close to flat. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-abdominal-crunch.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-original-oem-abdominal-machine-rare-black-upholstery-available/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-original-oem-abdominal-machine-rare-black-upholstery-available/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-glute-flexor",
+  "brandSlug": "flex-fitness",
+  "name": "Glute Flexor",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "hip-thrust",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Hip extension machines usually peak at lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 7,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-glute-flexor.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/original-oem-flex-fitness-glute-flexor/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/original-oem-flex-fitness-glute-flexor/"
+   }
+  ],
+  "listPrice": {
+   "amount": 1689,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Fitness Equipment Empire (used listing)",
+   "url": "https://www.fitnessequipmentempire.com/product/original-oem-flex-fitness-glute-flexor/"
+  }
+ },
+ {
+  "slug": "flex-fitness-assisted-dip-pull-up",
+  "brandSlug": "flex-fitness",
+  "name": "Assisted Dip / Pull-Up",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-assisted-dip-pull-up.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-assisted-dip-pull-up/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-assisted-dip-pull-up/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-unilateral-kneeling-row",
+  "brandSlug": "flex-fitness",
+  "name": "Unilateral Kneeling Row",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "row",
+  "primaryMuscles": [
+   "upper-back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
+   "traps"
+  ],
+  "isoLateral": true,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-unilateral-kneeling-row.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-uni-lateral-lat-bent-kneeling-row-w-285-lb-stack-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-uni-lateral-lat-bent-kneeling-row-w-285-lb-stack-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-triceps-extension",
+  "brandSlug": "flex-fitness",
+  "name": "Triceps Extension",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "triceps",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "chest",
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Triceps machines generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-triceps-extension.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-original-oem-tricep-extension/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-original-oem-tricep-extension/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-leverage-iso-lateral-decline-chest-press",
+  "brandSlug": "flex-fitness",
+  "name": "ISO-Lateral Decline Chest Press",
+  "series": "Leverage",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "chest-press",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": true,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Typical press profile: hardest mid-range, easing toward lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-leverage-iso-lateral-decline-chest-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/star-trac-nautilus-flex-fitness-plate-loaded-iso-lateral-leverage-decline-chest-press/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/star-trac-nautilus-flex-fitness-plate-loaded-iso-lateral-leverage-decline-chest-press/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-vertical-row",
+  "brandSlug": "flex-fitness",
+  "name": "Vertical Row",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "row",
+  "primaryMuscles": [
+   "upper-back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
+   "traps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-vertical-row.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-star-trac-vertical-row-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-star-trac-vertical-row-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-bisolator-biceps-curl",
+  "brandSlug": "flex-fitness",
+  "name": "Bisolator Biceps Curl",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "biceps",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Curl cams generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-bisolator-biceps-curl.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-original-oem-bisolator-belt-driven-extremely-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-original-oem-bisolator-belt-driven-extremely-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-overhead-triceps-extension",
+  "brandSlug": "flex-fitness",
+  "name": "Overhead Triceps Extension",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "triceps",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "chest",
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Triceps machines generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-overhead-triceps-extension.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-star-trac-overhead-tricep-extension-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-star-trac-overhead-tricep-extension-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-vkr-dip-leg-raise",
+  "brandSlug": "flex-fitness",
+  "name": "VKR Dip / Leg Raise",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "core",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "obliques"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Ab and torso machines are close to flat. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-vkr-dip-leg-raise.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-star-trac-vkr-dip-pull-up-leg-raise/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-star-trac-vkr-dip-pull-up-leg-raise/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-abdominal-oblique-leg-raise",
+  "brandSlug": "flex-fitness",
+  "name": "Abdominal & Oblique Leg Raise",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "core",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "obliques"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Ab and torso machines are close to flat. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-abdominal-oblique-leg-raise.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-abdominal-oblique-leg-raise/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-abdominal-oblique-leg-raise/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-leverage-incline-chest-press",
+  "brandSlug": "flex-fitness",
+  "name": "Incline Chest Press",
+  "series": "Leverage",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "incline-press",
+  "primaryMuscles": [
+   "upper-chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Incline press: mid-range peak with front delts working harder near lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-leverage-incline-chest-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-leverage-incline-chest-press-plate-loaded-rare-2/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-leverage-incline-chest-press-plate-loaded-rare-2/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-leverage-row",
+  "brandSlug": "flex-fitness",
+  "name": "Row",
+  "series": "Leverage",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "row",
+  "primaryMuscles": [
+   "upper-back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
+   "traps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-leverage-row.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-plate-loaded-leverage-row/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-plate-loaded-leverage-row/"
+   }
+  ]
+ },
+ {
+  "slug": "flex-fitness-vkr-dip-leg-raise-f-612",
+  "brandSlug": "flex-fitness",
+  "name": "VKR Dip / Leg Raise F 612",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "core",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "obliques"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Ab and torso machines are close to flat. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-vkr-dip-leg-raise-f-612.webp",
+    "credit": "CFF Strength Equipment (used listing)",
+    "sourceUrl": "https://cffstrengthequipment.com/products/star-trac-flex-vkr-f-612-dip-leg-raise-station"
+   }
+  ],
+  "sources": [
+   {
+    "label": "CFF Strength Equipment (used listing)",
+    "url": "https://cffstrengthequipment.com/products/star-trac-flex-vkr-f-612-dip-leg-raise-station"
+   }
+  ],
+  "listPrice": {
+   "amount": 350,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "CFF Strength Equipment (used listing)",
+   "url": "https://cffstrengthequipment.com/products/star-trac-flex-vkr-f-612-dip-leg-raise-station"
+  }
+ },
+ {
+  "slug": "flex-fitness-chin-dip-assist-f-622",
+  "brandSlug": "flex-fitness",
+  "name": "Chin Dip Assist F 622",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-chin-dip-assist-f-622.webp",
+    "credit": "CFF Strength Equipment (used listing)",
+    "sourceUrl": "https://cffstrengthequipment.com/products/star-trac-flex-f-622-chin-dip-assist-selectorized-assisted-pull-up-dip"
+   }
+  ],
+  "sources": [
+   {
+    "label": "CFF Strength Equipment (used listing)",
+    "url": "https://cffstrengthequipment.com/products/star-trac-flex-f-622-chin-dip-assist-selectorized-assisted-pull-up-dip"
+   }
+  ],
+  "listPrice": {
+   "amount": 999,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "CFF Strength Equipment (used listing)",
+   "url": "https://cffstrengthequipment.com/products/star-trac-flex-f-622-chin-dip-assist-selectorized-assisted-pull-up-dip"
+  }
+ },
+ {
+  "slug": "flex-fitness-smith-machine-fr-850",
+  "brandSlug": "flex-fitness",
+  "name": "Smith Machine FR 850",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-fitness-smith-machine-fr-850.webp",
+    "credit": "CFF Strength Equipment (used listing)",
+    "sourceUrl": "https://cffstrengthequipment.com/products/star-trac-flex-fr850-smith-machine-commercial-plate-loaded"
+   }
+  ],
+  "sources": [
+   {
+    "label": "CFF Strength Equipment (used listing)",
+    "url": "https://cffstrengthequipment.com/products/star-trac-flex-fr850-smith-machine-commercial-plate-loaded"
+   }
+  ],
+  "listPrice": {
+   "amount": 1499,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "CFF Strength Equipment (used listing)",
+   "url": "https://cffstrengthequipment.com/products/star-trac-flex-fr850-smith-machine-commercial-plate-loaded"
+  }
+ }
+]

@@ -46,5 +46,21 @@
    "source": "Fitness Superstore (remanufactured listing)",
    "url": "https://fitnesssuperstore.com/products/cybex-eagle-leg-extension-11050-w-rom-remanufactured"
   }
+ },
+ {
+  "slug": "cybex-plate-loaded-hack-squat",
+  "images": [
+   {
+    "src": "/equipment/cybex/cybex-plate-loaded-hack-squat.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/cybex-45-degree-linear-hack-squat-refurbished/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/cybex-45-degree-linear-hack-squat-refurbished/"
+   }
+  ]
  }
 ]

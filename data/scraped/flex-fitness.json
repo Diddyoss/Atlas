@@ -1,18 +1,58 @@
 [
-  {
-    "slug": "flex-45-leg-press",
-    "images": [
-      {
-        "src": "/equipment/flex-fitness/flex-45-leg-press.webp",
-        "credit": "Fitness Superstore (remanufactured)",
-        "sourceUrl": "https://fitnesssuperstore.com/Flex-Fitness-P-L-45-Degree-Leg-Press-Remanufactur-p/ff45dlp.htm"
-      }
-    ],
-    "sources": [
-      {
-        "label": "Fitness Superstore (remanufactured)",
-        "url": "https://fitnesssuperstore.com/Flex-Fitness-P-L-45-Degree-Leg-Press-Remanufactur-p/ff45dlp.htm"
-      }
-    ]
+ {
+  "slug": "flex-45-leg-press",
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-45-leg-press.webp",
+    "credit": "Fitness Superstore (remanufactured)",
+    "sourceUrl": "https://fitnesssuperstore.com/Flex-Fitness-P-L-45-Degree-Leg-Press-Remanufactur-p/ff45dlp.htm"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Superstore (remanufactured)",
+    "url": "https://fitnesssuperstore.com/Flex-Fitness-P-L-45-Degree-Leg-Press-Remanufactur-p/ff45dlp.htm"
+   }
+  ]
+ },
+ {
+  "slug": "flex-seated-calf",
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-seated-calf.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-plate-loaded-seated-calf-2/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-plate-loaded-seated-calf-2/"
+   }
+  ],
+  "listPrice": {
+   "amount": 1789,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Fitness Equipment Empire (used listing)",
+   "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-plate-loaded-seated-calf-2/"
   }
+ },
+ {
+  "slug": "flex-pec-fly",
+  "images": [
+   {
+    "src": "/equipment/flex-fitness/flex-pec-fly.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/flex-fitness-chest-pec-fly-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/flex-fitness-chest-pec-fly-rare/"
+   }
+  ]
+ }
 ]

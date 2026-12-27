@@ -21,8 +21,9 @@ import { facilityShop, gymlecoFreeWeights, intek } from "./freeweights";
 import { fillGaps, machineKey } from "./merge";
 import { RESELLERS } from "./resellers";
 import { SOURCES as MACHINE_SOURCES, type Raw } from "./sources";
+import { VINTAGE_DEALERS } from "./vintage";
 
-const SOURCES = [...MACHINE_SOURCES, ...RESELLERS, facilityShop, intek, gymlecoFreeWeights];
+const SOURCES = [...MACHINE_SOURCES, ...RESELLERS, ...VINTAGE_DEALERS, facilityShop, intek, gymlecoFreeWeights];
 
 const ROOT = path.resolve(import.meta.dirname, "../..");
 const GEN_DIR = path.join(ROOT, "data", "generated");
@@ -50,6 +51,9 @@ const PREFIX: Record<string, string> = {
 
 /** Brands whose series we infer from page text rather than read from the source, so it can't veto a match */
 const SERIES_GUESSED = new Set(["newtech"]);
+/** A plate-loaded vintage machine is never the weight-stack one of the same name (MedX Avenger vs MedX) */
+const sameLoading = (a: Pick<Equipment, "discontinued" | "loading">, b: { discontinued?: boolean; loading?: Equipment["loading"] }) =>
+  !a.discontinued || !b.discontinued || !b.loading || (a.loading === "plate") === (b.loading === "plate");
 const norm = (s?: string) => (s ?? "").toLowerCase().replace(/[^a-z0-9]/g, "");
 const listPriceOf = (raw: Raw): Equipment["listPrice"] =>
   raw.price && { ...raw.price, source: raw.credit, url: raw.url };
@@ -102,6 +106,7 @@ async function saveImage(brand: string, slug: string, url: string): Promise<stri
   try {
     const buf = await fetchBuffer(url);
     await sharp(buf)
+      .autoOrient()
       .flatten({ background: "#ffffff" })
       .resize({ width: 900, height: 900, fit: "inside", withoutEnlargement: true })
       .webp({ quality: 74 })
@@ -160,9 +165,11 @@ async function main() {
       .find(
         (h) =>
           h.item.movement === movement &&
+          sameLoading(h.item, raw) &&
           (SERIES_GUESSED.has(raw.brandSlug) || !h.item.series || !raw.series || norm(h.item.series) === norm(raw.series)),
       );
-    if (hit && hit.score !== undefined && hit.score <= 0.3) {
+    // Vintage ranges had near-identical names, so only a close match will do
+    if (hit && hit.score !== undefined && hit.score <= (raw.discontinued ? 0.1 : 0.3)) {
       const prev = curatedHits.get(hit.item.slug);
       if (!prev || hit.score < prev.score) curatedHits.set(hit.item.slug, { item: hit.item, raw, score: hit.score });
       continue;
@@ -196,7 +203,7 @@ async function main() {
   }
   // Second pass from the curated side: catalogue names often add words ("Plate Loaded Linear Leg Press"),
   // which the first pass scores too low. Qualifiers must agree so "Reverse V-Squat" never becomes "V-Squat".
-  const QUALIFIERS = /\b(reverse|rear|incline|decline|seated|standing|prone|kneeling|lying|vertical|horizontal|single|unilateral)\b/gi;
+  const QUALIFIERS = /\b(reverse|rear|incline|decline|seated|standing|prone|kneeling|lying|vertical|horizontal|single|unilateral|trotter)\b/gi;
   const quals = (s: string) => [...new Set((s.match(QUALIFIERS) ?? []).map((q) => q.toLowerCase()))].sort().join(",");
   for (const c of curated) {
     if (curatedHits.has(c.slug)) continue;
@@ -205,6 +212,7 @@ async function main() {
         g.brandSlug === c.brandSlug &&
         g.movement === c.movement &&
         g.image &&
+        sameLoading(c, g) &&
         (SERIES_GUESSED.has(c.brandSlug) || !c.series || !g.series || norm(c.series) === norm(g.series)),
     );
     const hit = new Fuse(pool, { keys: ["name"], includeScore: true, threshold: 0.12, ignoreLocation: true })

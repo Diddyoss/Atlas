@@ -2,19 +2,23 @@ import type { Loading, Movement } from "../../lib/types";
 
 /** Things that show up in product feeds but aren't machines. */
 const NOT_A_MACHINE =
-  /\b(attachments?|handles?|pads?|kits?|replacements?|mounts?|upgrades?|collars?|olympic plates?|weight plates?|bumper plates?|plate sets?|plate trees?|plate racks?|bumpers?|bundles?|dumbbells?|kettlebells?|storage|weight trees?|hat|shirt|socks|beanie|gift|cups?|abmat|mats?|flooring|straps?|carabiners?|j-hooks?|spotter|band pegs?|balls?|targets?|bags?|ropes?|covers?|cushions?|upholstery|shrouds?|parts?|fee|installation|assembly|treadmills?|bikes?|ellipticals?|cycles?|rowers?|steppers?|climbers?|arc trainers?|ergometers?|ube|crosstrainers?|flexstriders?|stairs?|stairmaster|consoles?|tv|grippers?|neck|tibia|wrist|(?:dumbbell|barbell|plate|storage|bar) stands?|packages?|coming soon|(?<!t[- ])bars?|ez curl|straight bar|sled|plyo|boxes?|benches? only|bench attachment|lockers?|weight horns?|platforms?|accessory rack|accessories|(?:barbell|disk|disc|plates?|curl|bell|wall) racks?|rack wall|narrow rack|safety (?:arms?|stops?)|set of weights)\b|\s(?:for|to fit)\s/i;
+  /\b(adapters?|squat belts?|attachments?|handles?|pads?|kits?|replacements?|mounts?|upgrades?|collars?|olympic plates?|weight plates?|bumper plates?|plate sets?|plate trees?|plate racks?|bumpers?|bundles?|dumbbells?|kettlebells?|storage|weight trees?|hat|shirt|socks|beanie|gift|cups?|abmat|mats?|flooring|straps?|carabiners?|j-hooks?|spotter|band pegs?|balls?|targets?|bags?|ropes?|covers?|cushions?|upholstery|shrouds?|parts?|fee|installation|assembly|treadmills?|bikes?|ellipticals?|cycles?|rowers?|steppers?|climbers?|arc trainers?|ergometers?|ube|crosstrainers?|flexstriders?|stairs?|stairmaster|consoles?|tv|grippers?|neck|tibia|wrist|(?:dumbbell|barbell|plate|storage|bar) stands?|packages?|coming soon|(?<!t[- ])bars?|ez curl|straight bar|sled|plyo|boxes?|benches? only|bench attachment|lockers?|weight horns?|platforms?|accessory rack|accessories|(?:barbell|disk|disc|plates?|curl|bell|wall) racks?|rack wall|narrow rack|safety (?:arms?|stops?)|set of weights)\b|\s(?:for|to fit)\s/i;
 
 type Rule = [RegExp, Movement];
 
 // Order matters: specific phrases before generic ones.
 const RULES: Rule[] = [
   [/pendulum/i, "pendulum-squat"],
+  // Cybex's Incline Pull is a back machine, not an incline press
+  [/incline pull/i, "row"],
   [/calf|calves|heel raise/i, "calf"],
   [/hack/i, "hack-squat"],
   [/leg press|legpress|leg-press|squat press|seated leg press|leg ?& ?glute press|leg sled/i, "leg-press"],
+  [/triceps? (kick ?back|push ?down)/i, "triceps"],
   [/leg ext|knee ext|quad ext|leg machine/i, "leg-extension"],
   [/leg curl|ham(string)? curl|nordic|glute[- ]ham|kneeling curl|prone curl|seated curl/i, "leg-curl"],
   [/hip thrust|glute|gluteus|booty|kickback|kick back|rear kick|multi[- ]?hip|hip extension|reverse hyper|hip press/i, "hip-thrust"],
+  [/^(?!.*bench).*abdominal curl/i, "core"],
   [/abduct|adduct|inner thigh|outer thigh|thigh/i, "abduction"],
   [/pec(\s*\/\s*|\s*&\s*|\s+)rear|rear delt\s*\/\s*pec|fly ?\/ ?rear|chest ?& ?back fly/i, "chest-fly"],
   [/rear delt|reverse fly|reverse butterfly|butterfly reverse|rear deltoid/i, "rear-delt"],
@@ -37,7 +41,7 @@ const RULES: Rule[] = [
 export function classify(name: string): Movement | null {
   if (NOT_A_MACHINE.test(name)) return null;
   // "ISO-Lateral Row" is a row, not a lateral raise
-  const n = name.replace(/iso-?lateral/gi, " ");
+  const n = name.replace(/iso[- ]?lateral/gi, " ");
   for (const [re, m] of RULES) if (re.test(n)) return m;
   return null;
 }
@@ -111,7 +115,7 @@ export function tidyName(raw: string) {
     .replace(/\(\s*\)/g, "")
     .replace(/\s+/g, " ")
     .trim();
-  const INITIALS = /^(ghd|ipf|wppo|xf|rml?|sml?|fml?|hr|lp|ctm?|cc|ft|rom)$/i;
+  const INITIALS = /^(ghd|ipf|wppo|xf|rml?|sml?|fml?|hr|lp|ctm?|cc|ft|rom|vkr|nx|vr|flt|ps|le|lxp|fid|ii|cm|fr)$/i;
   const cap = (w: string) => (INITIALS.test(w) ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1).toLowerCase());
   const words = s.split(" ").map((w) => {
     if (/^(iso-lateral)$/i.test(w)) return "ISO-Lateral";

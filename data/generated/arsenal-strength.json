@@ -1541,45 +1541,46 @@
   "series": "Reloaded",
   "aliases": [],
   "loading": "plate",
-  "movement": "hip-thrust",
+  "movement": "triceps",
   "primaryMuscles": [
-   "glutes"
+   "triceps"
   ],
   "secondaryMuscles": [
-   "hamstrings"
+   "chest",
+   "front-delts"
   ],
   "isoLateral": false,
   "discontinued": false,
   "estimated": true,
   "resistanceProfile": {
-   "shape": "ascending",
+   "shape": "bell",
    "curve": [
-    52,
-    57,
-    62,
-    67,
-    72,
-    77,
-    82,
-    87,
-    92,
+    60,
+    70,
+    80,
+    89,
     96,
-    100
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
    ],
-   "notes": "Hip extension machines usually peak at lockout. Estimated from the movement type."
+   "notes": "Triceps machines generally peak mid-range. Estimated from the movement type."
   },
   "feel": {
    "smoothness": 7,
-   "stability": 8,
+   "stability": 7,
    "stretch": 6,
    "rom": 7,
    "ergonomics": 7,
    "build": 8
   },
   "accessibility": {
-   "entry": 7,
-   "adjustment": 7,
-   "beginner": 7,
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
    "startingResistanceKg": 15,
    "transferFriendly": false
   },

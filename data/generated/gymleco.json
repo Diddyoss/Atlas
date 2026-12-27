@@ -1233,84 +1233,6 @@
   }
  },
  {
-  "slug": "gymleco-plate-loaded-belt-squat-belt-s-m-l",
-  "brandSlug": "gymleco",
-  "name": "Belt Squat Belt (s/m/l)",
-  "series": "Plate Loaded",
-  "aliases": [],
-  "loading": "plate",
-  "movement": "squat",
-  "primaryMuscles": [
-   "quads",
-   "glutes"
-  ],
-  "secondaryMuscles": [
-   "adductors",
-   "hamstrings"
-  ],
-  "isoLateral": false,
-  "discontinued": false,
-  "estimated": true,
-  "resistanceProfile": {
-   "shape": "ascending",
-   "curve": [
-    62,
-    64,
-    67,
-    71,
-    75,
-    80,
-    85,
-    90,
-    94,
-    98,
-    100
-   ],
-   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
-  },
-  "feel": {
-   "smoothness": 7,
-   "stability": 8,
-   "stretch": 6,
-   "rom": 7,
-   "ergonomics": 6,
-   "build": 9
-  },
-  "accessibility": {
-   "entry": 6,
-   "adjustment": 6,
-   "beginner": 6,
-   "startingResistanceKg": 15,
-   "transferFriendly": false
-  },
-  "specs": {},
-  "pros": [],
-  "cons": [],
-  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
-  "editorialFavorite": false,
-  "images": [
-   {
-    "src": "/equipment/gymleco/gymleco-plate-loaded-belt-squat-belt-s-m-l.webp",
-    "credit": "Gymleco (official store)",
-    "sourceUrl": "https://gymleco.com/products/belt-squat-belt-s-m-l"
-   }
-  ],
-  "sources": [
-   {
-    "label": "Gymleco (official store)",
-    "url": "https://gymleco.com/products/belt-squat-belt-s-m-l"
-   }
-  ],
-  "listPrice": {
-   "amount": 1889,
-   "currency": "SEK",
-   "taxIncluded": 0.25,
-   "condition": "new",
-   "source": "Gymleco (official store)",
-   "url": "https://gymleco.com/products/belt-squat-belt-s-m-l"
-  }
- },
- {
   "slug": "gymleco-plate-loaded-ab-roller",
   "brandSlug": "gymleco",
   "name": "Ab Roller",
@@ -1384,82 +1306,6 @@
    "condition": "new",
    "source": "Gymleco (official store)",
    "url": "https://gymleco.com/products/ab-roller"
-  }
- },
- {
-  "slug": "gymleco-plate-loaded-core-trainer-adapter-joystick",
-  "brandSlug": "gymleco",
-  "name": "Core Trainer Adapter/joystick",
-  "series": "Plate Loaded",
-  "aliases": [],
-  "loading": "plate",
-  "movement": "core",
-  "primaryMuscles": [
-   "abs"
-  ],
-  "secondaryMuscles": [
-   "obliques"
-  ],
-  "isoLateral": false,
-  "discontinued": false,
-  "estimated": true,
-  "resistanceProfile": {
-   "shape": "flat",
-   "curve": [
-    88,
-    90,
-    92,
-    93,
-    94,
-    95,
-    94,
-    93,
-    92,
-    90,
-    88
-   ],
-   "notes": "Ab and torso machines are close to flat. Estimated from the movement type."
-  },
-  "feel": {
-   "smoothness": 7,
-   "stability": 7,
-   "stretch": 6,
-   "rom": 7,
-   "ergonomics": 7,
-   "build": 8
-  },
-  "accessibility": {
-   "entry": 9,
-   "adjustment": 8,
-   "beginner": 9,
-   "startingResistanceKg": 15,
-   "transferFriendly": false
-  },
-  "specs": {},
-  "pros": [],
-  "cons": [],
-  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
-  "editorialFavorite": false,
-  "images": [
-   {
-    "src": "/equipment/gymleco/gymleco-plate-loaded-core-trainer-adapter-joystick.webp",
-    "credit": "Gymleco (official store)",
-    "sourceUrl": "https://gymleco.com/products/core-trainer-adapter-joystick"
-   }
-  ],
-  "sources": [
-   {
-    "label": "Gymleco (official store)",
-    "url": "https://gymleco.com/products/core-trainer-adapter-joystick"
-   }
-  ],
-  "listPrice": {
-   "amount": 1990,
-   "currency": "SEK",
-   "taxIncluded": 0.25,
-   "condition": "new",
-   "source": "Gymleco (official store)",
-   "url": "https://gymleco.com/products/core-trainer-adapter-joystick"
   }
  },
  {
@@ -9130,12 +8976,13 @@
   "series": "Plate Loaded",
   "aliases": [],
   "loading": "plate",
-  "movement": "lateral-raise",
+  "movement": "triceps",
   "primaryMuscles": [
-   "side-delts"
+   "triceps"
   ],
   "secondaryMuscles": [
-   "traps"
+   "chest",
+   "front-delts"
   ],
   "isoLateral": false,
   "discontinued": false,
@@ -9155,20 +9002,20 @@
     71,
     62
    ],
-   "notes": "Machine laterals keep some tension at the bottom, peaking mid-range. Estimated from the movement type."
+   "notes": "Triceps machines generally peak mid-range. Estimated from the movement type."
   },
   "feel": {
    "smoothness": 7,
    "stability": 7,
-   "stretch": 7,
-   "rom": 8,
+   "stretch": 6,
+   "rom": 7,
    "ergonomics": 7,
    "build": 8
   },
   "accessibility": {
-   "entry": 8,
-   "adjustment": 7,
-   "beginner": 8,
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
    "startingResistanceKg": 15,
    "transferFriendly": false
   },
@@ -9977,36 +9824,39 @@
   "series": "Plate Loaded",
   "aliases": [],
   "loading": "plate",
-  "movement": "lateral-raise",
+  "movement": "row",
   "primaryMuscles": [
-   "side-delts"
+   "upper-back",
+   "lats"
   ],
   "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
    "traps"
   ],
   "isoLateral": false,
   "discontinued": false,
   "estimated": true,
   "resistanceProfile": {
-   "shape": "bell",
+   "shape": "descending",
    "curve": [
-    60,
-    70,
-    80,
-    89,
-    96,
     100,
-    97,
-    90,
-    81,
+    98,
+    94,
+    89,
+    83,
+    77,
     71,
-    62
+    65,
+    60,
+    55,
+    52
    ],
-   "notes": "Machine laterals keep some tension at the bottom, peaking mid-range. Estimated from the movement type."
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
   },
   "feel": {
    "smoothness": 7,
-   "stability": 7,
+   "stability": 8,
    "stretch": 7,
    "rom": 8,
    "ergonomics": 7,
@@ -10363,32 +10213,34 @@
   "series": "Plate Loaded",
   "aliases": [],
   "loading": "plate",
-  "movement": "lateral-raise",
+  "movement": "pulldown",
   "primaryMuscles": [
-   "side-delts"
+   "lats"
   ],
   "secondaryMuscles": [
-   "traps"
+   "biceps",
+   "upper-back",
+   "rear-delts"
   ],
   "isoLateral": false,
   "discontinued": false,
   "estimated": true,
   "resistanceProfile": {
-   "shape": "bell",
+   "shape": "descending",
    "curve": [
-    60,
-    70,
-    80,
-    89,
-    96,
     100,
-    97,
-    90,
-    81,
+    98,
+    94,
+    89,
+    83,
+    77,
     71,
-    62
+    65,
+    60,
+    55,
+    52
    ],
-   "notes": "Machine laterals keep some tension at the bottom, peaking mid-range. Estimated from the movement type."
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
   },
   "feel": {
    "smoothness": 7,
@@ -10824,12 +10676,13 @@
   "series": "Plate Loaded",
   "aliases": [],
   "loading": "plate",
-  "movement": "lateral-raise",
+  "movement": "chest-press",
   "primaryMuscles": [
-   "side-delts"
+   "chest"
   ],
   "secondaryMuscles": [
-   "traps"
+   "front-delts",
+   "triceps"
   ],
   "isoLateral": false,
   "discontinued": false,
@@ -10849,13 +10702,13 @@
     71,
     62
    ],
-   "notes": "Machine laterals keep some tension at the bottom, peaking mid-range. Estimated from the movement type."
+   "notes": "Typical press profile: hardest mid-range, easing toward lockout. Estimated from the movement type."
   },
   "feel": {
    "smoothness": 7,
-   "stability": 7,
+   "stability": 8,
    "stretch": 7,
-   "rom": 8,
+   "rom": 7,
    "ergonomics": 7,
    "build": 8
   },
@@ -11209,36 +11062,39 @@
   "series": "Plate Loaded",
   "aliases": [],
   "loading": "plate",
-  "movement": "lateral-raise",
+  "movement": "row",
   "primaryMuscles": [
-   "side-delts"
+   "upper-back",
+   "lats"
   ],
   "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
    "traps"
   ],
   "isoLateral": false,
   "discontinued": false,
   "estimated": true,
   "resistanceProfile": {
-   "shape": "bell",
+   "shape": "descending",
    "curve": [
-    60,
-    70,
-    80,
-    89,
-    96,
     100,
-    97,
-    90,
-    81,
+    98,
+    94,
+    89,
+    83,
+    77,
     71,
-    62
+    65,
+    60,
+    55,
+    52
    ],
-   "notes": "Machine laterals keep some tension at the bottom, peaking mid-range. Estimated from the movement type."
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
   },
   "feel": {
    "smoothness": 7,
-   "stability": 7,
+   "stability": 8,
    "stretch": 7,
    "rom": 8,
    "ergonomics": 7,
