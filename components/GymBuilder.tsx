@@ -118,7 +118,8 @@ export function GymBuilder({ items }: { items: CatalogueItem[] }) {
 
   return (
     // Faded until the saved build is restored, so the server-rendered default doesn't flash as real
-    <div className={`space-y-6 transition-opacity duration-300 ${ready ? "opacity-100" : "opacity-40"}`}>
+    // Clipped sideways because the grade stamp lands oversized and would leave phones scrolling into empty space
+    <div className={`space-y-6 overflow-x-clip transition-opacity duration-300 ${ready ? "opacity-100" : "opacity-40"}`}>
       <BudgetBar budget={saved.budget} spent={score.spent} onBudget={(budget) => update((s) => ({ ...s, budget }))} />
 
       {/* On a phone the order is floor, score, picker; on a wide screen the score sits beside both */}
