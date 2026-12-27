@@ -1,0 +1,1760 @@
+[
+ {
+  "slug": "king-fitness-pec-fly-rear-delt",
+  "brandSlug": "king-fitness",
+  "name": "Pec Fly / Rear Delt",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "chest-fly",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Fly geometry usually loads the stretched, arms-open position most. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 8,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-pec-fly-rear-delt.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/king-pec-fly-rear-delt-combo-rare-all-time-great/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/king-pec-fly-rear-delt-combo-rare-all-time-great/"
+   }
+  ],
+  "listPrice": {
+   "amount": 3489,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Fitness Equipment Empire (used listing)",
+   "url": "https://www.fitnessequipmentempire.com/product/king-pec-fly-rear-delt-combo-rare-all-time-great/"
+  }
+ },
+ {
+  "slug": "king-fitness-standing-leg-curl",
+  "brandSlug": "king-fitness",
+  "name": "Standing Leg Curl",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-curl",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Curls load most with the knee extended, easing as it bends. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-standing-leg-curl.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/king-standing-leg-curl-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/king-standing-leg-curl-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "king-fitness-dual-lat-pulldown",
+  "brandSlug": "king-fitness",
+  "name": "Dual Lat Pulldown",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": true,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-dual-lat-pulldown.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/king-fitness-dual-lat-pulldown-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/king-fitness-dual-lat-pulldown-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "king-fitness-plate-loaded-hack-squat",
+  "brandSlug": "king-fitness",
+  "name": "Hack Squat",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "hack-squat",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Linear sled: near-constant load, light at lockout as knees straighten. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 7,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-plate-loaded-hack-squat.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/king-fitness-linear-hack-squat-like-new/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/king-fitness-linear-hack-squat-like-new/"
+   }
+  ]
+ },
+ {
+  "slug": "king-fitness-plate-loaded-vertical-leg-press",
+  "brandSlug": "king-fitness",
+  "name": "Vertical Leg Press",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "leg-press",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Sled and seated presses load fairly evenly through the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-plate-loaded-vertical-leg-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/king-vertical-leg-press-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/king-vertical-leg-press-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "king-fitness-leg-extension",
+  "brandSlug": "king-fitness",
+  "name": "Leg Extension",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-extension",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Extension cams normally get heavier toward full knee extension. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-leg-extension.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/streamline-center-driven-leg-extension-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/streamline-center-driven-leg-extension-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "king-fitness-plate-loaded-45-degree-leg-press",
+  "brandSlug": "king-fitness",
+  "name": "45 Degree Leg Press",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "leg-press",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Sled and seated presses load fairly evenly through the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-plate-loaded-45-degree-leg-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/king-45-degree-plate-loaded-linear-leg-press-4-loading-horns/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/king-45-degree-plate-loaded-linear-leg-press-4-loading-horns/"
+   }
+  ]
+ },
+ {
+  "slug": "king-fitness-lat-pulldown-low-row",
+  "brandSlug": "king-fitness",
+  "name": "Lat Pulldown & Low Row",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-lat-pulldown-low-row.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/king-lat-pulldown-low-row-combo-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/king-lat-pulldown-low-row-combo-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "king-fitness-plate-loaded-iso-lateral-shoulder-press",
+  "brandSlug": "king-fitness",
+  "name": "ISO-Lateral Shoulder Press",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "shoulder-press",
+  "primaryMuscles": [
+   "front-delts",
+   "side-delts"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "upper-chest"
+  ],
+  "isoLateral": true,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Overhead press: peak load just above shoulder height. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-plate-loaded-iso-lateral-shoulder-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/king-plate-loaded-iso-lateral-shoulder-press-extremely-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/king-plate-loaded-iso-lateral-shoulder-press-extremely-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "king-fitness-adjustable-low-cable-row",
+  "brandSlug": "king-fitness",
+  "name": "Adjustable Low Cable Row",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "row",
+  "primaryMuscles": [
+   "upper-back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
+   "traps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-adjustable-low-cable-row.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/king-fitness-adjustable-low-cable-row-w-300-lb-stack-extremely-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/king-fitness-adjustable-low-cable-row-w-300-lb-stack-extremely-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "king-fitness-horizontal-leg-press",
+  "brandSlug": "king-fitness",
+  "name": "Horizontal Leg Press",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-press",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Sled and seated presses load fairly evenly through the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-horizontal-leg-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/king-horizontal-leg-press-torture-device-extremely-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/king-horizontal-leg-press-torture-device-extremely-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "king-fitness-5-stack-jungle-gym-adjustable-cable-crossover",
+  "brandSlug": "king-fitness",
+  "name": "5 Stack Jungle Gym Adjustable Cable Crossover",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-5-stack-jungle-gym-adjustable-cable-crossover.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/king-fitness-5-stack-jungle-gym-adjustable-cable-crossover-w-2x-lat-pulldown-adjustable-low-cable-row-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/king-fitness-5-stack-jungle-gym-adjustable-cable-crossover-w-2x-lat-pulldown-adjustable-low-cable-row-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "king-fitness-plate-loaded-chest-supported-t-bar-row",
+  "brandSlug": "king-fitness",
+  "name": "Chest Supported T-Bar Row",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "row",
+  "primaryMuscles": [
+   "upper-back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
+   "traps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-plate-loaded-chest-supported-t-bar-row.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/king-chest-supported-t-bar-lever-row-w-adjustable-footplate-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/king-chest-supported-t-bar-lever-row-w-adjustable-footplate-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "king-fitness-plate-loaded-iso-lateral-biceps-curl",
+  "brandSlug": "king-fitness",
+  "name": "ISO-Lateral Biceps Curl",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "biceps",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "isoLateral": true,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Curl cams generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-plate-loaded-iso-lateral-biceps-curl.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/king-plate-loaded-iso-lateral-bicep-curl-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/king-plate-loaded-iso-lateral-bicep-curl-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "king-fitness-glute-inator-kickback",
+  "brandSlug": "king-fitness",
+  "name": "Glute-Inator Kickback",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "hip-thrust",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Hip extension machines usually peak at lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 7,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-glute-inator-kickback.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/king-glute-inator-glute-kickback-extremely-rare-immaculate-condition/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/king-glute-inator-glute-kickback-extremely-rare-immaculate-condition/"
+   }
+  ]
+ },
+ {
+  "slug": "king-fitness-seated-leg-curl",
+  "brandSlug": "king-fitness",
+  "name": "Seated Leg Curl",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-curl",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Curls load most with the knee extended, easing as it bends. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-seated-leg-curl.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/king-fitness-seated-leg-curl-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/king-fitness-seated-leg-curl-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "king-fitness-plate-loaded-super-power-squat",
+  "brandSlug": "king-fitness",
+  "name": "Super Power Squat",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    62,
+    64,
+    67,
+    71,
+    75,
+    80,
+    85,
+    90,
+    94,
+    98,
+    100
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-plate-loaded-super-power-squat.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/king-super-power-squat-extremely-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/king-super-power-squat-extremely-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "king-fitness-plate-loaded-seated-dip",
+  "brandSlug": "king-fitness",
+  "name": "Seated Dip",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "triceps",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "chest",
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Triceps machines generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-plate-loaded-seated-dip.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/king-multi-grip-plate-loaded-seated-dip-machine-rare-2/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/king-multi-grip-plate-loaded-seated-dip-machine-rare-2/"
+   }
+  ]
+ },
+ {
+  "slug": "king-fitness-seated-lateral-raise",
+  "brandSlug": "king-fitness",
+  "name": "Seated Lateral Raise",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "lateral-raise",
+  "primaryMuscles": [
+   "side-delts"
+  ],
+  "secondaryMuscles": [
+   "traps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Machine laterals keep some tension at the bottom, peaking mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-seated-lateral-raise.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/king-seated-lateral-raise-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/king-seated-lateral-raise-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "king-fitness-overhead-press",
+  "brandSlug": "king-fitness",
+  "name": "Overhead Press",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "shoulder-press",
+  "primaryMuscles": [
+   "front-delts",
+   "side-delts"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "upper-chest"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Overhead press: peak load just above shoulder height. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-overhead-press.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/king-fitness-multi-grip-linear-overhead-press-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/king-fitness-multi-grip-linear-overhead-press-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "king-fitness-sissy-squat",
+  "brandSlug": "king-fitness",
+  "name": "Sissy Squat",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-sissy-squat.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/king-adjustable-sissy-squat-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/king-adjustable-sissy-squat-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "king-fitness-3-station-multi-gym",
+  "brandSlug": "king-fitness",
+  "name": "3-Station Multi Gym",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-3-station-multi-gym.webp",
+    "credit": "CFF Strength Equipment (used listing)",
+    "sourceUrl": "https://cffstrengthequipment.com/products/king-fitness-3-station-lat-pulldown-low-row-tricep-press"
+   }
+  ],
+  "sources": [
+   {
+    "label": "CFF Strength Equipment (used listing)",
+    "url": "https://cffstrengthequipment.com/products/king-fitness-3-station-lat-pulldown-low-row-tricep-press"
+   }
+  ],
+  "listPrice": {
+   "amount": 900,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "CFF Strength Equipment (used listing)",
+   "url": "https://cffstrengthequipment.com/products/king-fitness-3-station-lat-pulldown-low-row-tricep-press"
+  }
+ },
+ {
+  "slug": "king-fitness-olympic-flat-bench",
+  "brandSlug": "king-fitness",
+  "name": "Olympic Flat Bench",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-olympic-flat-bench.webp",
+    "credit": "CFF Strength Equipment (used listing)",
+    "sourceUrl": "https://cffstrengthequipment.com/products/king-fitness-olympic-flat-bench"
+   }
+  ],
+  "sources": [
+   {
+    "label": "CFF Strength Equipment (used listing)",
+    "url": "https://cffstrengthequipment.com/products/king-fitness-olympic-flat-bench"
+   }
+  ]
+ },
+ {
+  "slug": "king-fitness-plate-loaded-leg-press-pld-8050",
+  "brandSlug": "king-fitness",
+  "name": "Leg Press PLD 8050",
+  "series": "Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "leg-press",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Sled and seated presses load fairly evenly through the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-plate-loaded-leg-press-pld-8050.webp",
+    "credit": "CFF Strength Equipment (used listing)",
+    "sourceUrl": "https://cffstrengthequipment.com/products/king-fitness-leg-press-pld-8050"
+   }
+  ],
+  "sources": [
+   {
+    "label": "CFF Strength Equipment (used listing)",
+    "url": "https://cffstrengthequipment.com/products/king-fitness-leg-press-pld-8050"
+   }
+  ],
+  "listPrice": {
+   "amount": 1200,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "CFF Strength Equipment (used listing)",
+   "url": "https://cffstrengthequipment.com/products/king-fitness-leg-press-pld-8050"
+  }
+ },
+ {
+  "slug": "king-fitness-smith-machine-pld-7025",
+  "brandSlug": "king-fitness",
+  "name": "Smith Machine PLD 7025",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": true,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/king-fitness/king-fitness-smith-machine-pld-7025.webp",
+    "credit": "CFF Strength Equipment (used listing)",
+    "sourceUrl": "https://cffstrengthequipment.com/products/king-fitness-smith-machine-pld-7025"
+   }
+  ],
+  "sources": [
+   {
+    "label": "CFF Strength Equipment (used listing)",
+    "url": "https://cffstrengthequipment.com/products/king-fitness-smith-machine-pld-7025"
+   }
+  ],
+  "listPrice": {
+   "amount": 600,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "CFF Strength Equipment (used listing)",
+   "url": "https://cffstrengthequipment.com/products/king-fitness-smith-machine-pld-7025"
+  }
+ }
+]

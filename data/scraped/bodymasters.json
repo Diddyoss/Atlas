@@ -1,0 +1,50 @@
+[
+ {
+  "slug": "bodymasters-leg-curl",
+  "images": [
+   {
+    "src": "/equipment/bodymasters/bodymasters-leg-curl.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/body-masters-bodymasters-prone-lying-leg-curl/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/body-masters-bodymasters-prone-lying-leg-curl/"
+   }
+  ],
+  "listPrice": {
+   "amount": 2450,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Fitness Equipment Empire (used listing)",
+   "url": "https://www.fitnessequipmentempire.com/product/body-masters-bodymasters-prone-lying-leg-curl/"
+  }
+ },
+ {
+  "slug": "bodymasters-pec-dec",
+  "images": [
+   {
+    "src": "/equipment/bodymasters/bodymasters-pec-dec.webp",
+    "credit": "CFF Strength Equipment (used listing)",
+    "sourceUrl": "https://cffstrengthequipment.com/products/body-masters-selectorized-pec-deck-cm260"
+   }
+  ],
+  "sources": [
+   {
+    "label": "CFF Strength Equipment (used listing)",
+    "url": "https://cffstrengthequipment.com/products/body-masters-selectorized-pec-deck-cm260"
+   }
+  ],
+  "listPrice": {
+   "amount": 500,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "CFF Strength Equipment (used listing)",
+   "url": "https://cffstrengthequipment.com/products/body-masters-selectorized-pec-deck-cm260"
+  }
+ }
+]

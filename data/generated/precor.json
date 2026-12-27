@@ -3920,5 +3920,3922 @@
    "source": "Global Fitness (dealer listing)",
    "url": "https://www.globalfitness.com/products/used-precor-discovery-series-shoulder-press"
   }
+ },
+ {
+  "slug": "precor-discovery-plate-loaded-leg-curl",
+  "brandSlug": "precor",
+  "name": "Plate-Loaded Leg Curl",
+  "series": "Discovery",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "leg-curl",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Curls load most with the knee extended, easing as it bends. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-discovery-plate-loaded-leg-curl.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3063810-011-precor-discovery-plate-loaded-leg-curl-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3063810-011-precor-discovery-plate-loaded-leg-curl-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-discovery-plate-loaded-angled-leg-press",
+  "brandSlug": "precor",
+  "name": "Plate-Loaded Angled Leg Press",
+  "series": "Discovery",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "leg-press",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Sled and seated presses load fairly evenly through the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-discovery-plate-loaded-angled-leg-press.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3063811-011-precor-discovery-plate-loaded-angled-leg-press-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3063811-011-precor-discovery-plate-loaded-angled-leg-press-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-discovery-plate-loaded-calf-raise",
+  "brandSlug": "precor",
+  "name": "Plate-Loaded Calf Raise",
+  "series": "Discovery",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "calf",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Calf machines are close to flat across the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-discovery-plate-loaded-calf-raise.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3063812-011-precor-discovery-plate-loaded-calf-raise-dpl616-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3063812-011-precor-discovery-plate-loaded-calf-raise-dpl616-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-discovery-plate-loaded-hack-squat-machine",
+  "brandSlug": "precor",
+  "name": "Plate-Loaded Hack Squat Machine",
+  "series": "Discovery",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "hack-squat",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Linear sled: near-constant load, light at lockout as knees straighten. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 7,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-discovery-plate-loaded-hack-squat-machine.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3063868-011-precor-discovery-plate-loaded-hack-squat-machine-dpl603-black-p-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3063868-011-precor-discovery-plate-loaded-hack-squat-machine-dpl603-black-p-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-discovery-smith-machine",
+  "brandSlug": "precor",
+  "name": "Smith Machine",
+  "series": "Discovery",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-discovery-smith-machine.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3063885-010-precor-discovery-smith-machine-black-pearl"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3063885-010-precor-discovery-smith-machine-black-pearl"
+   }
+  ]
+ },
+ {
+  "slug": "precor-discovery-plate-loaded-biceps-curl",
+  "brandSlug": "precor",
+  "name": "Plate-Loaded Biceps Curl",
+  "series": "Discovery",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "biceps",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Curl cams generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-discovery-plate-loaded-biceps-curl.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3063922-011-precor-discovery-plate-loaded-biceps-curl-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3063922-011-precor-discovery-plate-loaded-biceps-curl-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-discovery-plate-loaded-incline-press",
+  "brandSlug": "precor",
+  "name": "Plate-Loaded Incline Press",
+  "series": "Discovery",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "incline-press",
+  "primaryMuscles": [
+   "upper-chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Incline press: mid-range peak with front delts working harder near lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-discovery-plate-loaded-incline-press.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064059-011-precor-discovery-plate-loaded-incline-press-dpl0541-black-pearl-blac"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064059-011-precor-discovery-plate-loaded-incline-press-dpl0541-black-pearl-blac"
+   }
+  ]
+ },
+ {
+  "slug": "precor-discovery-plate-loaded-low-row",
+  "brandSlug": "precor",
+  "name": "Plate-Loaded Low Row",
+  "series": "Discovery",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "row",
+  "primaryMuscles": [
+   "upper-back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
+   "traps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-discovery-plate-loaded-low-row.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064141-011-precor-discovery-plate-loaded-low-row-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064141-011-precor-discovery-plate-loaded-low-row-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-glute-builder-kneeling-glute-isolator",
+  "brandSlug": "precor",
+  "name": "Kneeling Glute Isolator",
+  "series": "Glute Builder",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "hip-thrust",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Hip extension machines usually peak at lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 7,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-glute-builder-kneeling-glute-isolator.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl363-011-precor-glute-builder-kneeling-glute-iso-gpl363-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl363-011-precor-glute-builder-kneeling-glute-iso-gpl363-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-glute-builder-deadlift-elite",
+  "brandSlug": "precor",
+  "name": "Deadlift Elite",
+  "series": "Glute Builder",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "hip-thrust",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Hip extension machines usually peak at lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 7,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-glute-builder-deadlift-elite.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl551-011-precor-glute-builder-deadlift-elite-gpl551-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl551-011-precor-glute-builder-deadlift-elite-gpl551-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-glute-builder-belt-squat",
+  "brandSlug": "precor",
+  "name": "Belt Squat",
+  "series": "Glute Builder",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    62,
+    64,
+    67,
+    71,
+    75,
+    80,
+    85,
+    90,
+    94,
+    98,
+    100
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-glute-builder-belt-squat.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl585-011-precor-glute-builder-belt-squat-gpl585-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl585-011-precor-glute-builder-belt-squat-gpl585-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-glute-builder-press",
+  "brandSlug": "precor",
+  "name": "Press",
+  "series": "Glute Builder",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "hip-thrust",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Hip extension machines usually peak at lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 7,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-glute-builder-press.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl604-011-precor-glute-builder-press-gpl604-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl604-011-precor-glute-builder-press-gpl604-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-glute-builder-pendulum-squat",
+  "brandSlug": "precor",
+  "name": "Pendulum Squat",
+  "series": "Glute Builder",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "pendulum-squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    99,
+    97,
+    93,
+    88,
+    83,
+    79,
+    76,
+    74,
+    72,
+    70
+   ],
+   "notes": "Pendulum arc: heaviest in the hole where the quads are longest. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 8,
+   "stretch": 9,
+   "rom": 9,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-glute-builder-pendulum-squat.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl609-011-precor-glute-builder-pendulum-squat-gpl609-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl609-011-precor-glute-builder-pendulum-squat-gpl609-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-glute-builder-hip-thrust-elite",
+  "brandSlug": "precor",
+  "name": "Hip Thrust Elite",
+  "series": "Glute Builder",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "hip-thrust",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Hip extension machines usually peak at lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 7,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-glute-builder-hip-thrust-elite.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl612-011-precor-glute-builder-hip-thrust-elite-gpl612-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl612-011-precor-glute-builder-hip-thrust-elite-gpl612-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-glute-builder-hack-squat",
+  "brandSlug": "precor",
+  "name": "Hack Squat",
+  "series": "Glute Builder",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "hack-squat",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Linear sled: near-constant load, light at lockout as knees straighten. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 7,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-glute-builder-hack-squat.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl613-011-precor-glute-builder-hack-squat-gpl613-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl613-011-precor-glute-builder-hack-squat-gpl613-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-glute-builder-pendulum-kick-back",
+  "brandSlug": "precor",
+  "name": "Pendulum Kick Back",
+  "series": "Glute Builder",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "pendulum-squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    99,
+    97,
+    93,
+    88,
+    83,
+    79,
+    76,
+    74,
+    72,
+    70
+   ],
+   "notes": "Pendulum arc: heaviest in the hole where the quads are longest. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 8,
+   "stretch": 9,
+   "rom": 9,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-glute-builder-pendulum-kick-back.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl617-011-precor-glute-builder-pendulum-kick-back-gpl617-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl617-011-precor-glute-builder-pendulum-kick-back-gpl617-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-glute-builder-3d-multi-abductor",
+  "brandSlug": "precor",
+  "name": "3D Multi Abductor",
+  "series": "Glute Builder",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "abduction",
+  "primaryMuscles": [
+   "abductors",
+   "adductors"
+  ],
+  "secondaryMuscles": [
+   "glutes"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Thigh machines load fairly evenly. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-glute-builder-3d-multi-abductor.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl622-011-precor-glute-builder-3d-multi-abductor-gpl622-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl622-011-precor-glute-builder-3d-multi-abductor-gpl622-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-glute-builder-lunge",
+  "brandSlug": "precor",
+  "name": "Lunge",
+  "series": "Glute Builder",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    62,
+    64,
+    67,
+    71,
+    75,
+    80,
+    85,
+    90,
+    94,
+    98,
+    100
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-glute-builder-lunge.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl625-011-precor-glute-builder-lunge-gpl625-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl625-011-precor-glute-builder-lunge-gpl625-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-glute-builder-squat",
+  "brandSlug": "precor",
+  "name": "Squat",
+  "series": "Glute Builder",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    62,
+    64,
+    67,
+    71,
+    75,
+    80,
+    85,
+    90,
+    94,
+    98,
+    100
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-glute-builder-squat.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl627-011-precor-glute-builder-squat-gpl627-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl627-011-precor-glute-builder-squat-gpl627-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-glute-builder-dual-hip-extension",
+  "brandSlug": "precor",
+  "name": "Dual Hip Extension",
+  "series": "Glute Builder",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "hip-thrust",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "isoLateral": true,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Hip extension machines usually peak at lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 7,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-glute-builder-dual-hip-extension.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl724-011-precor-glute-builder-dual-hip-extension-gpl724-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/plateloaded/3064230-gpl724-011-precor-glute-builder-dual-hip-extension-gpl724-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-resolute-diverging-lat-pulldown",
+  "brandSlug": "precor",
+  "name": "Diverging Lat Pulldown",
+  "series": "Resolute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": true,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-resolute-diverging-lat-pulldown.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063794-011-precor-resolute-diverging-lat-pulldown-rsl0314-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063794-011-precor-resolute-diverging-lat-pulldown-rsl0314-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-resolute-diverging-low-row",
+  "brandSlug": "precor",
+  "name": "Diverging Low Row",
+  "series": "Resolute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "row",
+  "primaryMuscles": [
+   "upper-back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
+   "traps"
+  ],
+  "isoLateral": true,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-resolute-diverging-low-row.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063795-011-precor-resolute-diverging-low-row-rsl0324-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063795-011-precor-resolute-diverging-low-row-rsl0324-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-resolute-converging-chest-press",
+  "brandSlug": "precor",
+  "name": "Converging Chest Press",
+  "series": "Resolute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "chest-press",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": true,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Typical press profile: hardest mid-range, easing toward lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-resolute-converging-chest-press.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063796-011-precor-resolute-converging-chest-press-rsl0414-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063796-011-precor-resolute-converging-chest-press-rsl0414-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-resolute-rear-delt-pec-fly",
+  "brandSlug": "precor",
+  "name": "Rear Delt / Pec Fly",
+  "series": "Resolute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "chest-fly",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Fly geometry usually loads the stretched, arms-open position most. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 8,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-resolute-rear-delt-pec-fly.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063797-011-precor-resolute-rear-delt-pec-fly-rsl0505-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063797-011-precor-resolute-rear-delt-pec-fly-rsl0505-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-resolute-converging-shoulder-press",
+  "brandSlug": "precor",
+  "name": "Converging Shoulder Press",
+  "series": "Resolute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "shoulder-press",
+  "primaryMuscles": [
+   "front-delts",
+   "side-delts"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "upper-chest"
+  ],
+  "isoLateral": true,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Overhead press: peak load just above shoulder height. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-resolute-converging-shoulder-press.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063798-011-precor-resolute-converging-shoulder-press-rsl0515-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063798-011-precor-resolute-converging-shoulder-press-rsl0515-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-resolute-leg-press",
+  "brandSlug": "precor",
+  "name": "Leg Press",
+  "series": "Resolute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-press",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Sled and seated presses load fairly evenly through the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-resolute-leg-press.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063799-011-precor-resolute-leg-press-rsl0602-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063799-011-precor-resolute-leg-press-rsl0602-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-resolute-leg-extension",
+  "brandSlug": "precor",
+  "name": "Leg Extension",
+  "series": "Resolute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-extension",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Extension cams normally get heavier toward full knee extension. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-resolute-leg-extension.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063800-011-precor-resolute-leg-extension-rsl0605-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063800-011-precor-resolute-leg-extension-rsl0605-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-resolute-prone-leg-curl",
+  "brandSlug": "precor",
+  "name": "Prone Leg Curl",
+  "series": "Resolute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-curl",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Curls load most with the knee extended, easing as it bends. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-resolute-prone-leg-curl.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063801-011-precor-resolute-prone-leg-curl-rsl0606-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063801-011-precor-resolute-prone-leg-curl-rsl0606-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-resolute-glute-extension",
+  "brandSlug": "precor",
+  "name": "Glute Extension",
+  "series": "Resolute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "hip-thrust",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Hip extension machines usually peak at lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 7,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-resolute-glute-extension.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063802-011-precor-resolute-glute-extension-rsl0618-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063802-011-precor-resolute-glute-extension-rsl0618-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-resolute-seated-leg-curl",
+  "brandSlug": "precor",
+  "name": "Seated Leg Curl",
+  "series": "Resolute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-curl",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Curls load most with the knee extended, easing as it bends. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-resolute-seated-leg-curl.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063803-011-precor-resolute-seated-leg-curl-rsl0619-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063803-011-precor-resolute-seated-leg-curl-rsl0619-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-resolute-back-extension",
+  "brandSlug": "precor",
+  "name": "Back Extension",
+  "series": "Resolute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "lower-back",
+  "primaryMuscles": [
+   "lower-back"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Back extensions load fairly evenly. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-resolute-back-extension.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063804-011-precor-resolute-back-extension-rsl0313-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063804-011-precor-resolute-back-extension-rsl0313-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-resolute-ab-crunch",
+  "brandSlug": "precor",
+  "name": "Ab Crunch",
+  "series": "Resolute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "core",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "obliques"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Ab and torso machines are close to flat. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-resolute-ab-crunch.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063805-011-precor-resolute-ab-crunch-rsl0714-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063805-011-precor-resolute-ab-crunch-rsl0714-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-resolute-inner-thigh",
+  "brandSlug": "precor",
+  "name": "Inner Thigh",
+  "series": "Resolute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "abduction",
+  "primaryMuscles": [
+   "abductors",
+   "adductors"
+  ],
+  "secondaryMuscles": [
+   "glutes"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Thigh machines load fairly evenly. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-resolute-inner-thigh.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063818-011-precor-resolute-inner-thigh-rsl0620-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063818-011-precor-resolute-inner-thigh-rsl0620-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-resolute-outer-thigh",
+  "brandSlug": "precor",
+  "name": "Outer Thigh",
+  "series": "Resolute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "abduction",
+  "primaryMuscles": [
+   "abductors",
+   "adductors"
+  ],
+  "secondaryMuscles": [
+   "glutes"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Thigh machines load fairly evenly. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-resolute-outer-thigh.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063819-011-precor-resolute-outer-thigh-rsl0621-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063819-011-precor-resolute-outer-thigh-rsl0621-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-resolute-biceps-curl",
+  "brandSlug": "precor",
+  "name": "Biceps Curl",
+  "series": "Resolute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "biceps",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Curl cams generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-resolute-biceps-curl.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063820-011-precor-resolute-biceps-curl-rsl0204-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063820-011-precor-resolute-biceps-curl-rsl0204-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-resolute-triceps-extension",
+  "brandSlug": "precor",
+  "name": "Triceps Extension",
+  "series": "Resolute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "triceps",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "chest",
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Triceps machines generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-resolute-triceps-extension.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063821-011-precor-resolute-triceps-extension-rsl0208-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063821-011-precor-resolute-triceps-extension-rsl0208-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-resolute-lateral-raise",
+  "brandSlug": "precor",
+  "name": "Lateral Raise",
+  "series": "Resolute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "lateral-raise",
+  "primaryMuscles": [
+   "side-delts"
+  ],
+  "secondaryMuscles": [
+   "traps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Machine laterals keep some tension at the bottom, peaking mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-resolute-lateral-raise.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063822-011-precor-resolute-lateral-raise-rsl0504-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063822-011-precor-resolute-lateral-raise-rsl0504-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-vitality-inner-outer-thigh",
+  "brandSlug": "precor",
+  "name": "Inner / Outer Thigh",
+  "series": "Vitality",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "abduction",
+  "primaryMuscles": [
+   "abductors",
+   "adductors"
+  ],
+  "secondaryMuscles": [
+   "glutes"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Thigh machines load fairly evenly. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-vitality-inner-outer-thigh.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063829-011-precor-vitality-inner-outer-thigh-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063829-011-precor-vitality-inner-outer-thigh-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-resolute-seated-dip",
+  "brandSlug": "precor",
+  "name": "Seated Dip",
+  "series": "Resolute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "triceps",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "chest",
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Triceps machines generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-resolute-seated-dip.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063830-011-precor-resolute-seated-dip-rsl0215-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063830-011-precor-resolute-seated-dip-rsl0215-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-resolute-diverging-seated-row",
+  "brandSlug": "precor",
+  "name": "Diverging Seated Row",
+  "series": "Resolute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "row",
+  "primaryMuscles": [
+   "upper-back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
+   "traps"
+  ],
+  "isoLateral": true,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-resolute-diverging-seated-row.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063831-011-precor-resolute-diverging-seated-row-rsl0310-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063831-011-precor-resolute-diverging-seated-row-rsl0310-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-resolute-rotary-torso",
+  "brandSlug": "precor",
+  "name": "Rotary Torso",
+  "series": "Resolute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "core",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "obliques"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Ab and torso machines are close to flat. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-resolute-rotary-torso.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063832-011-precor-resolute-rotary-torso-rsl0315-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063832-011-precor-resolute-rotary-torso-rsl0315-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-resolute-seated-calf-extension",
+  "brandSlug": "precor",
+  "name": "Seated Calf Extension",
+  "series": "Resolute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "calf",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Calf machines are close to flat across the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-resolute-seated-calf-extension.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063833-011-precor-resolute-seated-calf-extension-rsl0623-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063833-011-precor-resolute-seated-calf-extension-rsl0623-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-vitality-bicep-tricep",
+  "brandSlug": "precor",
+  "name": "Bicep / Tricep",
+  "series": "Vitality",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "triceps",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "chest",
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Triceps machines generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-vitality-bicep-tricep.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063834-011-precor-vitality-bicep-tricep-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063834-011-precor-vitality-bicep-tricep-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-vitality-pulldown-seated-row",
+  "brandSlug": "precor",
+  "name": "Pulldown / Seated Row",
+  "series": "Vitality",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-vitality-pulldown-seated-row.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063853-011-precor-vitality-pulldown-seated-row-c026-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063853-011-precor-vitality-pulldown-seated-row-c026-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-vitality-leg-press-calf-extension",
+  "brandSlug": "precor",
+  "name": "Leg Press / Calf Extension",
+  "series": "Vitality",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "calf",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Calf machines are close to flat across the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-vitality-leg-press-calf-extension.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063879-011-precor-vitality-leg-press-calf-extension-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063879-011-precor-vitality-leg-press-calf-extension-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-vitality-abdominal",
+  "brandSlug": "precor",
+  "name": "Abdominal",
+  "series": "Vitality",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "core",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "obliques"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Ab and torso machines are close to flat. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-vitality-abdominal.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063880-011-precor-vitality-abdominal-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063880-011-precor-vitality-abdominal-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-vitality-rear-delt-pec-fly",
+  "brandSlug": "precor",
+  "name": "Rear Delt / Pec Fly",
+  "series": "Vitality",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "chest-fly",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Fly geometry usually loads the stretched, arms-open position most. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 8,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-vitality-rear-delt-pec-fly.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063881-011-precor-vitality-real-delt-pec-fly-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063881-011-precor-vitality-real-delt-pec-fly-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-vitality-multipress",
+  "brandSlug": "precor",
+  "name": "Multipress",
+  "series": "Vitality",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "chest-press",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Typical press profile: hardest mid-range, easing toward lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-vitality-multipress.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063882-011-precor-vitality-multipress-c024-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063882-011-precor-vitality-multipress-c024-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-vitality-leg-extension-leg-curl",
+  "brandSlug": "precor",
+  "name": "Leg Extension / Leg Curl",
+  "series": "Vitality",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-extension",
+  "primaryMuscles": [
+   "quads"
+  ],
+  "secondaryMuscles": [],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Extension cams normally get heavier toward full knee extension. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-vitality-leg-extension-leg-curl.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063883-011-precor-vitality-leg-extension-leg-curl-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3063883-011-precor-vitality-leg-extension-leg-curl-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-vitality-biceps-curl",
+  "brandSlug": "precor",
+  "name": "Biceps Curl",
+  "series": "Vitality",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "biceps",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Curl cams generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-vitality-biceps-curl.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3064364-011-precor-vitality-biceps-curl-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3064364-011-precor-vitality-biceps-curl-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-vitality-seated-row",
+  "brandSlug": "precor",
+  "name": "Seated Row",
+  "series": "Vitality",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "row",
+  "primaryMuscles": [
+   "upper-back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
+   "traps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-vitality-seated-row.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3064368-011-precor-vitality-seated-row-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3064368-011-precor-vitality-seated-row-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-vitality-tricep-extension",
+  "brandSlug": "precor",
+  "name": "Tricep Extension",
+  "series": "Vitality",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "triceps",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "chest",
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Triceps machines generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-vitality-tricep-extension.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3064369-011-precor-vitality-tricep-extension-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3064369-011-precor-vitality-tricep-extension-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-vitality-abdominal-back-extension",
+  "brandSlug": "precor",
+  "name": "Abdominal / Back Extension",
+  "series": "Vitality",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "lower-back",
+  "primaryMuscles": [
+   "lower-back"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Back extensions load fairly evenly. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-vitality-abdominal-back-extension.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3064370-011-precor-vitality-abdominal-back-extension-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3064370-011-precor-vitality-abdominal-back-extension-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-glute-builder-selectorized-kneeling-glute-isolator",
+  "brandSlug": "precor",
+  "name": "Selectorized Kneeling Glute Isolator",
+  "series": "Glute Builder",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "hip-thrust",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Hip extension machines usually peak at lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 7,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-glute-builder-selectorized-kneeling-glute-isolator.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3064620-gsl363-011-precor-glute-builder-selec-kne-glute-iso-gsl363-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3064620-gsl363-011-precor-glute-builder-selec-kne-glute-iso-gsl363-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-glute-builder-selectorized-pendulum-kick-back",
+  "brandSlug": "precor",
+  "name": "Selectorized Pendulum Kick Back",
+  "series": "Glute Builder",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "pendulum-squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    99,
+    97,
+    93,
+    88,
+    83,
+    79,
+    76,
+    74,
+    72,
+    70
+   ],
+   "notes": "Pendulum arc: heaviest in the hole where the quads are longest. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 8,
+   "stretch": 9,
+   "rom": 9,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-glute-builder-selectorized-pendulum-kick-back.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3064620-gsl617-011-precor-glute-builder-selec-pend-kick-back-gsl617-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3064620-gsl617-011-precor-glute-builder-selec-pend-kick-back-gsl617-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-glute-builder-selectorized-3d-multi-abductor",
+  "brandSlug": "precor",
+  "name": "Selectorized 3D Multi Abductor",
+  "series": "Glute Builder",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "abduction",
+  "primaryMuscles": [
+   "abductors",
+   "adductors"
+  ],
+  "secondaryMuscles": [
+   "glutes"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Thigh machines load fairly evenly. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-glute-builder-selectorized-3d-multi-abductor.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3064620-gsl622-011-precor-glute-builder-selec-3d-multiabduct-gsl622-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3064620-gsl622-011-precor-glute-builder-selec-3d-multiabduct-gsl622-black-pearl-black"
+   }
+  ]
+ },
+ {
+  "slug": "precor-resolute-standing-lateral-raise",
+  "brandSlug": "precor",
+  "name": "Standing Lateral Raise",
+  "series": "Resolute",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "lateral-raise",
+  "primaryMuscles": [
+   "side-delts"
+  ],
+  "secondaryMuscles": [
+   "traps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Machine laterals keep some tension at the bottom, peaking mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/precor/precor-resolute-standing-lateral-raise.webp",
+    "credit": "Eleiko (Precor distributor)",
+    "sourceUrl": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3064702-011-precor-resolute-standing-lateral-raise-rsl0502-black-pearl-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (Precor distributor)",
+    "url": "https://eleiko.com/en-se/equipment/strengthmachines/selectorized/3064702-011-precor-resolute-standing-lateral-raise-rsl0502-black-pearl-black"
+   }
+  ]
  }
 ]

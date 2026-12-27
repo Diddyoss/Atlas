@@ -169,6 +169,7 @@ async function save(item: CatalogueItem, url: string) {
   try {
     const buf = await fetchBuffer(url);
     await sharp(buf)
+      .autoOrient()
       .resize({ width: 900, height: 900, fit: "inside", withoutEnlargement: true })
       .webp({ quality: 74 })
       .toFile(path.join(dir, `${item.slug}.webp`));

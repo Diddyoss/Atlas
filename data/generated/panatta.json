@@ -7180,7 +7180,15 @@
     "label": "Primo Fitness (Panatta dealer)",
     "url": "https://panattafitness.com/product/sec/lower-body-sec/panatta-sec-multi-hip-1sc090/"
    }
-  ]
+  ],
+  "listPrice": {
+   "amount": 900,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/multi-hip-panatta-sec.html"
+  }
  },
  {
   "slug": "panatta-sec-lower-back",
@@ -18529,7 +18537,15 @@
     "label": "Primo Fitness (Panatta dealer)",
     "url": "https://panattafitness.com/product/fit-evo/lower-body-fit-evo/panatta-fit-evo-leg-extension-1fe081/"
    }
-  ]
+  ],
+  "listPrice": {
+   "amount": 1100,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/leg-extension-panatta-fit-evo.html"
+  }
  },
  {
   "slug": "panatta-fit-evo-leg-curling",
@@ -18875,7 +18891,15 @@
     "label": "Primo Fitness (Panatta dealer)",
     "url": "https://panattafitness.com/product/fit-evo/upper-body-fit-evo/panatta-fit-evo-lat-pulldown-1fe001/"
    }
-  ]
+  ],
+  "listPrice": {
+   "amount": 950,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/lat-machine-fit-evo.html"
+  }
  },
  {
   "slug": "panatta-fit-evo-jungle-machine-hlp",
@@ -19440,7 +19464,15 @@
     "label": "Primo Fitness (Panatta dealer)",
     "url": "https://panattafitness.com/product/fit-evo/lower-body-fit-evo/panatta-fit-evo-horizontal-leg-press-1fe085/"
    }
-  ]
+  ],
+  "listPrice": {
+   "amount": 1800,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/leg-press-orizzontale-panatta-fit-evo.html"
+  }
  },
  {
   "slug": "panatta-fit-evo-hip-thrust",
@@ -20909,7 +20941,15 @@
     "label": "Primo Fitness (Panatta dealer)",
     "url": "https://panattafitness.com/product/fit-evo/lower-body-fit-evo/panatta-fit-evo-abductor-machine-1fe086/"
    }
-  ]
+  ],
+  "listPrice": {
+   "amount": 1100,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/abductor-machine-panatta-fit-evo.html"
+  }
  },
  {
   "slug": "panatta-fit-evo-abdominal-isolator",
@@ -21118,5 +21158,1757 @@
     "url": "https://panattafitness.com/product/fit-evo/multifunctional-fit-evo/panatta-fit-evo-4-station-multi-gym-1fe112/"
    }
   ]
+ },
+ {
+  "slug": "panatta-fit-2000-adductors",
+  "brandSlug": "panatta",
+  "name": "Adductors",
+  "series": "Fit 2000",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "abduction",
+  "primaryMuscles": [
+   "abductors",
+   "adductors"
+  ],
+  "secondaryMuscles": [
+   "glutes"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Thigh machines load fairly evenly. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 9
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-fit-2000-adductors.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/adductors-fit-2000.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/adductors-fit-2000.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 650,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/adductors-fit-2000.html"
+  }
+ },
+ {
+  "slug": "panatta-sec-alternate-arm-extension",
+  "brandSlug": "panatta",
+  "name": "Alternate Arm Extension",
+  "series": "SEC",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "triceps",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "chest",
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Triceps machines generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 9
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-sec-alternate-arm-extension.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/alternate-arm-extension-panatta-sec.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/alternate-arm-extension-panatta-sec.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 900,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/alternate-arm-extension-panatta-sec.html"
+  }
+ },
+ {
+  "slug": "panatta-assisted-dips",
+  "brandSlug": "panatta",
+  "name": "Assisted Dips",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 9
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-assisted-dips.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/assisted-dips-panatta.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/assisted-dips-panatta.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 750,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/assisted-dips-panatta.html"
+  }
+ },
+ {
+  "slug": "panatta-cable-crossover",
+  "brandSlug": "panatta",
+  "name": "Cable Crossover",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "cable-crossover",
+  "primaryMuscles": [
+   "chest",
+   "side-delts",
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "lats",
+   "upper-back",
+   "rear-delts",
+   "abs"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Cable column or crossover: near-constant tension, with the effective curve set by pulley height and your angle to the cable. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 9,
+   "stability": 6,
+   "stretch": 8,
+   "rom": 9,
+   "ergonomics": 7,
+   "build": 9
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-cable-crossover.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/cable-crossover-panatta-x-pression.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/cable-crossover-panatta-x-pression.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 1400,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/cable-crossover-panatta-x-pression.html"
+  }
+ },
+ {
+  "slug": "panatta-calf-machine",
+  "brandSlug": "panatta",
+  "name": "Calf Machine",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "calf",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Calf machines are close to flat across the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 9
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-calf-machine.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/calf-machine-panatta-sport.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/calf-machine-panatta-sport.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 750,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/calf-machine-panatta-sport.html"
+  }
+ },
+ {
+  "slug": "panatta-4-station-triceps-tower",
+  "brandSlug": "panatta",
+  "name": "4-Station Triceps Tower",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "triceps",
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "chest",
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Triceps machines generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 9
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-4-station-triceps-tower.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/castello-tricipiti-a-4-x-pression.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/castello-tricipiti-a-4-x-pression.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 1200,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/castello-tricipiti-a-4-x-pression.html"
+  }
+ },
+ {
+  "slug": "panatta-declined-bench",
+  "brandSlug": "panatta",
+  "name": "Declined Bench",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "chest-press",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Typical press profile: hardest mid-range, easing toward lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 9
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-declined-bench.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/declined-bench-panatta.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/declined-bench-panatta.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 400,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/declined-bench-panatta.html"
+  }
+ },
+ {
+  "slug": "panatta-sec-deltoid-press",
+  "brandSlug": "panatta",
+  "name": "Deltoid Press",
+  "series": "SEC",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "shoulder-press",
+  "primaryMuscles": [
+   "front-delts",
+   "side-delts"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "upper-chest"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Overhead press: peak load just above shoulder height. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 9
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-sec-deltoid-press.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/deltoid-press-panatta-sec.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/deltoid-press-panatta-sec.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 950,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/deltoid-press-panatta-sec.html"
+  }
+ },
+ {
+  "slug": "panatta-donkey-calf-free-weight",
+  "brandSlug": "panatta",
+  "name": "Donkey Calf Free Weight",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "calf",
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Calf machines are close to flat across the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 9
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-donkey-calf-free-weight.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/donkey-calf-free-weight-panatta.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/donkey-calf-free-weight-panatta.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 700,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/donkey-calf-free-weight-panatta.html"
+  }
+ },
+ {
+  "slug": "panatta-dorsy-bar-fantastic",
+  "brandSlug": "panatta",
+  "name": "Dorsy Bar Fantastic",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 9
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-dorsy-bar-fantastic.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/dorsy-bar-panatta-fantastic.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/dorsy-bar-panatta-fantastic.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 850,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/dorsy-bar-panatta-fantastic.html"
+  }
+ },
+ {
+  "slug": "panatta-double-cable-column",
+  "brandSlug": "panatta",
+  "name": "Double Cable Column",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "cable-crossover",
+  "primaryMuscles": [
+   "chest",
+   "side-delts",
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "lats",
+   "upper-back",
+   "rear-delts",
+   "abs"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Cable column or crossover: near-constant tension, with the effective curve set by pulley height and your angle to the cable. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 9,
+   "stability": 6,
+   "stretch": 8,
+   "rom": 9,
+   "ergonomics": 7,
+   "build": 9
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-double-cable-column.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/ercolina-doppia-panatta-sport.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/ercolina-doppia-panatta-sport.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 950,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/ercolina-doppia-panatta-sport.html"
+  }
+ },
+ {
+  "slug": "panatta-gluteus-kickback",
+  "brandSlug": "panatta",
+  "name": "Gluteus Kickback",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "hip-thrust",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Hip extension machines usually peak at lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 9
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 7,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-gluteus-kickback.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/gluteus-panatta-calcio-del-mulo.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/gluteus-panatta-calcio-del-mulo.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 850,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/gluteus-panatta-calcio-del-mulo.html"
+  }
+ },
+ {
+  "slug": "panatta-fit-2000-leg-curl-prone",
+  "brandSlug": "panatta",
+  "name": "Leg Curl Prone",
+  "series": "Fit 2000",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-curl",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Curls load most with the knee extended, easing as it bends. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 9
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-fit-2000-leg-curl-prone.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/leg-curl-prono-fit-2000.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/leg-curl-prono-fit-2000.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 750,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/leg-curl-prono-fit-2000.html"
+  }
+ },
+ {
+  "slug": "panatta-lower-back-machine",
+  "brandSlug": "panatta",
+  "name": "Lower Back Machine",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "lower-back",
+  "primaryMuscles": [
+   "lower-back"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Back extensions load fairly evenly. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 9
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-lower-back-machine.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/lower-back-machine-panatta-x-pression.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/lower-back-machine-panatta-x-pression.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 900,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/lower-back-machine-panatta-x-pression.html"
+  }
+ },
+ {
+  "slug": "panatta-crunch-bench",
+  "brandSlug": "panatta",
+  "name": "Crunch Bench",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "core",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "obliques"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Ab and torso machines are close to flat. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 9
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-crunch-bench.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/panca-crunch-panatta-sport.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/panca-crunch-panatta-sport.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 390,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/panca-crunch-panatta-sport.html"
+  }
+ },
+ {
+  "slug": "panatta-fit-2000-incline-bench",
+  "brandSlug": "panatta",
+  "name": "Incline Bench",
+  "series": "Fit 2000",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "incline-press",
+  "primaryMuscles": [
+   "upper-chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Incline press: mid-range peak with front delts working harder near lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 9
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-fit-2000-incline-bench.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/panca-inclinata-panatta-fit-2000.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/panca-inclinata-panatta-fit-2000.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 350,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/panca-inclinata-panatta-fit-2000.html"
+  }
+ },
+ {
+  "slug": "panatta-scott-preacher-bench",
+  "brandSlug": "panatta",
+  "name": "Scott Preacher Bench",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "biceps",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Curl cams generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 9
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-scott-preacher-bench.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/x-pression-panatta-scott-bench.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/x-pression-panatta-scott-bench.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 400,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/x-pression-panatta-scott-bench.html"
+  }
+ },
+ {
+  "slug": "panatta-shoulder-bench",
+  "brandSlug": "panatta",
+  "name": "Shoulder Bench",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "shoulder-press",
+  "primaryMuscles": [
+   "front-delts",
+   "side-delts"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "upper-chest"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Overhead press: peak load just above shoulder height. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 9
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-shoulder-bench.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/panca-spalle-panatta-sport.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/panca-spalle-panatta-sport.html"
+   }
+  ]
+ },
+ {
+  "slug": "panatta-fit-evo-pectoral-machine",
+  "brandSlug": "panatta",
+  "name": "Pectoral Machine",
+  "series": "Fit EVO",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "chest-fly",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Fly geometry usually loads the stretched, arms-open position most. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 7,
+   "stretch": 8,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 9
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-fit-evo-pectoral-machine.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/pectoral-machine-panatta-fit-evo.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/pectoral-machine-panatta-fit-evo.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 1300,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/pectoral-machine-panatta-fit-evo.html"
+  }
+ },
+ {
+  "slug": "panatta-pectoral",
+  "brandSlug": "panatta",
+  "name": "Pectoral",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "chest-fly",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Fly geometry usually loads the stretched, arms-open position most. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 7,
+   "stretch": 8,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 9
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-pectoral.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/pectoral-x-pression.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/pectoral-x-pression.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 1000,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/pectoral-x-pression.html"
+  }
+ },
+ {
+  "slug": "panatta-row-free-weight",
+  "brandSlug": "panatta",
+  "name": "Row Free Weight",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "row",
+  "primaryMuscles": [
+   "upper-back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
+   "traps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 9
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-row-free-weight.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/row-freee-weight-panatta-sport.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/row-freee-weight-panatta-sport.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 1100,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/row-freee-weight-panatta-sport.html"
+  }
+ },
+ {
+  "slug": "panatta-shoulder-press-free-weight",
+  "brandSlug": "panatta",
+  "name": "Shoulder Press Free Weight",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "shoulder-press",
+  "primaryMuscles": [
+   "front-delts",
+   "side-delts"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "upper-chest"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Overhead press: peak load just above shoulder height. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 9
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-shoulder-press-free-weight.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/shoulder-press-panatta-free-weigth.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/shoulder-press-panatta-free-weigth.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 1100,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/shoulder-press-panatta-free-weigth.html"
+  }
+ },
+ {
+  "slug": "panatta-squat-machine",
+  "brandSlug": "panatta",
+  "name": "Squat Machine",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    62,
+    64,
+    67,
+    71,
+    75,
+    80,
+    85,
+    90,
+    94,
+    98,
+    100
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 10
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/panatta/panatta-squat-machine.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/squat-machine-panatta.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/squat-machine-panatta.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 1500,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/panatta-sport-equipment/squat-machine-panatta.html"
+  }
  }
 ]

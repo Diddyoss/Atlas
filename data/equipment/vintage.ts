@@ -154,8 +154,8 @@ export const cybex = brandItems("cybex", [
 export const medx = brandItems("medx", [
   {
     slug: "medx-avenger-leg-extension",
-    name: "Avenger Leg Extension",
-    series: "Avenger",
+    name: "Leg Extension",
+    series: "Selectorized",
     aliases: ["medx extension"],
     loading: "selectorized",
     movement: "leg-extension",
@@ -175,7 +175,7 @@ export const medx = brandItems("medx", [
   {
     slug: "medx-torso-arm",
     name: "Torso Arm",
-    series: "Avenger",
+    series: "Selectorized",
     aliases: ["medx pulldown", "torso arm pulldown"],
     loading: "selectorized",
     movement: "pulldown",

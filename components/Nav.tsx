@@ -8,7 +8,7 @@ export function Nav() {
     <header className="sticky top-0 z-40 border-b border-rivet bg-ink/85 backdrop-blur">
       <div className="hazard h-1 w-full opacity-80" />
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-8">
-        <Link href="/" className="group flex items-center gap-3">
+        <Link href="/" className="group flex shrink-0 items-center gap-3">
           <Logo />
           <span className="stencil text-2xl tracking-wide">
             Iron<span className="text-ash transition-colors group-hover:text-chalk">Atlas</span>
@@ -16,9 +16,9 @@ export function Nav() {
         </Link>
         <Suspense
           fallback={
-            <nav className="flex gap-1">
+            <nav className="scrollbar-none flex min-w-0 gap-1 overflow-x-auto">
               {LINKS.map((l) => (
-                <span key={l.href} className="label px-3 py-2 text-ash">
+                <span key={l.href} className="label shrink-0 whitespace-nowrap px-3 py-2 text-ash">
                   {l.label}
                 </span>
               ))}

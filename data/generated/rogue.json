@@ -1,0 +1,5378 @@
+[
+ {
+  "slug": "rogue-monster-rhino-belt-squat-stand-alone",
+  "brandSlug": "rogue",
+  "name": "Rhino Belt Squat - Stand Alone",
+  "series": "Monster",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    62,
+    64,
+    67,
+    71,
+    75,
+    80,
+    85,
+    90,
+    94,
+    98,
+    100
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-monster-rhino-belt-squat-stand-alone.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/monster-rhino-belt-squat-stand-alone-mg-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/monster-rhino-belt-squat-stand-alone-mg-black"
+   }
+  ],
+  "listPrice": {
+   "amount": 2415,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/monster-rhino-belt-squat-stand-alone-mg-black"
+  }
+ },
+ {
+  "slug": "rogue-iso-leg-press-35",
+  "brandSlug": "rogue",
+  "name": "Iso Leg Press 35",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "leg-press",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Sled and seated presses load fairly evenly through the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-iso-leg-press-35.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-iso-leg-press-35"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-iso-leg-press-35"
+   }
+  ],
+  "listPrice": {
+   "amount": 6550,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-iso-leg-press-35"
+  }
+ },
+ {
+  "slug": "rogue-westside-standing-leg-curl",
+  "brandSlug": "rogue",
+  "name": "Standing Leg Curl",
+  "series": "Westside",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "leg-curl",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Curls load most with the knee extended, easing as it bends. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-westside-standing-leg-curl.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/westside-standing-leg-curl"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/westside-standing-leg-curl"
+   }
+  ],
+  "listPrice": {
+   "amount": 1350,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/westside-standing-leg-curl"
+  }
+ },
+ {
+  "slug": "rogue-monster-rhino-belt-squat-drop-in",
+  "brandSlug": "rogue",
+  "name": "Rhino Belt Squat - Drop-In",
+  "series": "Monster",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    62,
+    64,
+    67,
+    71,
+    75,
+    80,
+    85,
+    90,
+    94,
+    98,
+    100
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-monster-rhino-belt-squat-drop-in.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-monster-rhino-belt-squat-drop-in"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-monster-rhino-belt-squat-drop-in"
+   }
+  ],
+  "listPrice": {
+   "amount": 2250,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-monster-rhino-belt-squat-drop-in"
+  }
+ },
+ {
+  "slug": "rogue-westside-inverse-curl",
+  "brandSlug": "rogue",
+  "name": "Inverse Curl",
+  "series": "Westside",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "leg-curl",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Curls load most with the knee extended, easing as it bends. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-westside-inverse-curl.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/westside-inverse-curl"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/westside-inverse-curl"
+   }
+  ],
+  "listPrice": {
+   "amount": 2885,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/westside-inverse-curl"
+  }
+ },
+ {
+  "slug": "rogue-ft-1-functional-trainer",
+  "brandSlug": "rogue",
+  "name": "FT-1 Functional Trainer",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "functional-trainer",
+  "primaryMuscles": [
+   "chest",
+   "side-delts",
+   "triceps",
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "lats",
+   "upper-back",
+   "rear-delts",
+   "glutes",
+   "abs",
+   "obliques"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Two adjustable pulleys: near-constant cable tension, with the effective curve set by your angle to the line of pull. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 6,
+   "stretch": 8,
+   "rom": 9,
+   "ergonomics": 8,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-ft-1-functional-trainer.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-ft-1-functional-trainer"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-ft-1-functional-trainer"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-monster-lite-hip-thruster-bench",
+  "brandSlug": "rogue",
+  "name": "Hip Thruster Bench",
+  "series": "Monster Lite",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "hip-thrust",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Hip extension machines usually peak at lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-monster-lite-hip-thruster-bench.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/monster-lite-hip-thruster-bench"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/monster-lite-hip-thruster-bench"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-monster-hip-thruster-bench",
+  "brandSlug": "rogue",
+  "name": "Hip Thruster Bench",
+  "series": "Monster",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "hip-thrust",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Hip extension machines usually peak at lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-monster-hip-thruster-bench.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/monster-hip-thruster-bench"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/monster-hip-thruster-bench"
+   }
+  ],
+  "listPrice": {
+   "amount": 330,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/monster-hip-thruster-bench"
+  }
+ },
+ {
+  "slug": "rogue-combo-rack",
+  "brandSlug": "rogue",
+  "name": "Combo Rack",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-combo-rack.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-combo-rack"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-combo-rack"
+   }
+  ],
+  "listPrice": {
+   "amount": 2950,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-combo-rack"
+  }
+ },
+ {
+  "slug": "rogue-ab-3-adjustable-bench",
+  "brandSlug": "rogue",
+  "name": "AB-3 Adjustable Bench",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-ab-3-adjustable-bench.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-ab-3-adjustable-bench"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-ab-3-adjustable-bench"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-cc-1-cable-crossover",
+  "brandSlug": "rogue",
+  "name": "CC-1 Cable Crossover",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "cable-crossover",
+  "primaryMuscles": [
+   "chest",
+   "side-delts",
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "lats",
+   "upper-back",
+   "rear-delts",
+   "abs"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Cable column or crossover: near-constant tension, with the effective curve set by pulley height and your angle to the cable. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 6,
+   "stretch": 8,
+   "rom": 9,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-cc-1-cable-crossover.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-cc-1-cable-crossover"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-cc-1-cable-crossover"
+   }
+  ],
+  "listPrice": {
+   "amount": 6725,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-cc-1-cable-crossover"
+  }
+ },
+ {
+  "slug": "rogue-mil-pull-up-station",
+  "brandSlug": "rogue",
+  "name": "Mil Pull-Up Station",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-mil-pull-up-station.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-mil-pull-up-station"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-mil-pull-up-station"
+   }
+  ],
+  "listPrice": {
+   "amount": 495,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-mil-pull-up-station"
+  }
+ },
+ {
+  "slug": "rogue-lp-2-lat-pulldown-low-row",
+  "brandSlug": "rogue",
+  "name": "LP-2 Lat Pulldown / Low Row",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-lp-2-lat-pulldown-low-row.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-lp-2-lat-pulldown-low-row"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-lp-2-lat-pulldown-low-row"
+   }
+  ],
+  "listPrice": {
+   "amount": 3650,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-lp-2-lat-pulldown-low-row"
+  }
+ },
+ {
+  "slug": "rogue-t-bar-row",
+  "brandSlug": "rogue",
+  "name": "T Bar Row",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "row",
+  "primaryMuscles": [
+   "upper-back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
+   "traps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-t-bar-row.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-t-bar-row"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-t-bar-row"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-ct-1-cable-tower",
+  "brandSlug": "rogue",
+  "name": "CT-1 Cable Tower",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "cable-crossover",
+  "primaryMuscles": [
+   "chest",
+   "side-delts",
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "lats",
+   "upper-back",
+   "rear-delts",
+   "abs"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Cable column or crossover: near-constant tension, with the effective curve set by pulley height and your angle to the cable. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 6,
+   "stretch": 8,
+   "rom": 9,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-ct-1-cable-tower.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-ct-1-cable-tower"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-ct-1-cable-tower"
+   }
+  ],
+  "listPrice": {
+   "amount": 3095,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-ct-1-cable-tower"
+  }
+ },
+ {
+  "slug": "rogue-ct-1x2-cable-tower",
+  "brandSlug": "rogue",
+  "name": "CT-1X2 Cable Tower",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "cable-crossover",
+  "primaryMuscles": [
+   "chest",
+   "side-delts",
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "lats",
+   "upper-back",
+   "rear-delts",
+   "abs"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Cable column or crossover: near-constant tension, with the effective curve set by pulley height and your angle to the cable. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 6,
+   "stretch": 8,
+   "rom": 9,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-ct-1x2-cable-tower.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-ct-1x2-cable-tower"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-ct-1x2-cable-tower"
+   }
+  ],
+  "listPrice": {
+   "amount": 3525,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-ct-1x2-cable-tower"
+  }
+ },
+ {
+  "slug": "rogue-adjustable-bench-4-0",
+  "brandSlug": "rogue",
+  "name": "Adjustable Bench 4.0",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-adjustable-bench-4-0.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-adjustable-bench-4-0"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-adjustable-bench-4-0"
+   }
+  ],
+  "listPrice": {
+   "amount": 695,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-adjustable-bench-4-0"
+  }
+ },
+ {
+  "slug": "rogue-flat-utility-bench-2-0",
+  "brandSlug": "rogue",
+  "name": "Flat Utility Bench 2.0",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-flat-utility-bench-2-0.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-flat-utility-bench-2-0"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-flat-utility-bench-2-0"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-manta-ray-adjustable-bench",
+  "brandSlug": "rogue",
+  "name": "Manta Ray Adjustable Bench",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-manta-ray-adjustable-bench.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-manta-ray-adjustable-bench"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-manta-ray-adjustable-bench"
+   }
+  ],
+  "listPrice": {
+   "amount": 895,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-manta-ray-adjustable-bench"
+  }
+ },
+ {
+  "slug": "rogue-monster-utility-bench-2-0",
+  "brandSlug": "rogue",
+  "name": "Utility Bench 2.0",
+  "series": "Monster",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-monster-utility-bench-2-0.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/monster-utility-bench-2-0-mg-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/monster-utility-bench-2-0-mg-black"
+   }
+  ],
+  "listPrice": {
+   "amount": 335,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/monster-utility-bench-2-0-mg-black"
+  }
+ },
+ {
+  "slug": "rogue-fold-up-utility-bench",
+  "brandSlug": "rogue",
+  "name": "Fold Up Utility Bench",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-fold-up-utility-bench.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-fold-up-utility-benches"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-fold-up-utility-benches"
+   }
+  ],
+  "listPrice": {
+   "amount": 335,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-fold-up-utility-benches"
+  }
+ },
+ {
+  "slug": "rogue-adjustable-bench-3-0",
+  "brandSlug": "rogue",
+  "name": "Adjustable Bench 3.0",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-adjustable-bench-3-0.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-adjustable-bench-3-0"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-adjustable-bench-3-0"
+   }
+  ],
+  "listPrice": {
+   "amount": 595,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-adjustable-bench-3-0"
+  }
+ },
+ {
+  "slug": "rogue-monster-lite-competition-bench",
+  "brandSlug": "rogue",
+  "name": "Competition Bench",
+  "series": "Monster Lite",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-monster-lite-competition-bench.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-monster-lite-competition-bench"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-monster-lite-competition-bench"
+   }
+  ],
+  "listPrice": {
+   "amount": 695,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-monster-lite-competition-bench"
+  }
+ },
+ {
+  "slug": "rogue-ab-2-adjustable-bench",
+  "brandSlug": "rogue",
+  "name": "AB-2 Adjustable Bench",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-ab-2-adjustable-bench.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-ab-2-adjustable-bench"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-ab-2-adjustable-bench"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-westside-bench-2-0",
+  "brandSlug": "rogue",
+  "name": "Bench 2.0",
+  "series": "Westside",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-westside-bench-2-0.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-westside-bench-2-0"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-westside-bench-2-0"
+   }
+  ],
+  "listPrice": {
+   "amount": 895,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-westside-bench-2-0"
+  }
+ },
+ {
+  "slug": "rogue-monster-westside-bench",
+  "brandSlug": "rogue",
+  "name": "Westside Bench",
+  "series": "Monster",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-monster-westside-bench.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-monster-west-side-bench"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-monster-west-side-bench"
+   }
+  ],
+  "listPrice": {
+   "amount": 1575,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-monster-west-side-bench"
+  }
+ },
+ {
+  "slug": "rogue-bolt-together-utility-bench",
+  "brandSlug": "rogue",
+  "name": "Bolt Together Utility Bench",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-bolt-together-utility-bench.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-bolt-together-utility-bench"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-bolt-together-utility-bench"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-abram-ghd-2-0",
+  "brandSlug": "rogue",
+  "name": "Abram GHD 2.0",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "leg-curl",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Curls load most with the knee extended, easing as it bends. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-abram-ghd-2-0.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-abram-glute-ham-developer-2-0"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-abram-glute-ham-developer-2-0"
+   }
+  ],
+  "listPrice": {
+   "amount": 775,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-abram-glute-ham-developer-2-0"
+  }
+ },
+ {
+  "slug": "rogue-gh-1-ghd",
+  "brandSlug": "rogue",
+  "name": "GH-1 GHD",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "leg-curl",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Curls load most with the knee extended, easing as it bends. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-gh-1-ghd.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-gh-1-ghd"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-gh-1-ghd"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-3x3-echo-ghd",
+  "brandSlug": "rogue",
+  "name": "3X3 Echo GHD",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "leg-curl",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Curls load most with the knee extended, easing as it bends. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-3x3-echo-ghd.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-echo-ghd"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-echo-ghd"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-donkey",
+  "brandSlug": "rogue",
+  "name": "Donkey",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "leg-curl",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Curls load most with the knee extended, easing as it bends. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-donkey.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-donkey"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-donkey"
+   }
+  ],
+  "listPrice": {
+   "amount": 1645,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-donkey"
+  }
+ },
+ {
+  "slug": "rogue-monster-swing-arm-ghd",
+  "brandSlug": "rogue",
+  "name": "Swing Arm GHD",
+  "series": "Monster",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "leg-curl",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Curls load most with the knee extended, easing as it bends. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-monster-swing-arm-ghd.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-monster-swing-arm-ghd"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-monster-swing-arm-ghd"
+   }
+  ],
+  "listPrice": {
+   "amount": 1780,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-monster-swing-arm-ghd"
+  }
+ },
+ {
+  "slug": "rogue-westside-scout-hyper",
+  "brandSlug": "rogue",
+  "name": "Scout Hyper",
+  "series": "Westside",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "hip-thrust",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Hip extension machines usually peak at lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 7,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-westside-scout-hyper.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/westside-scout-hyper"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/westside-scout-hyper"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-rh-2-reverse-hyper",
+  "brandSlug": "rogue",
+  "name": "RH-2 Reverse Hyper",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "hip-thrust",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Hip extension machines usually peak at lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 7,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-rh-2-reverse-hyper.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-reverse-hyper-2"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-reverse-hyper-2"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-z-hyper",
+  "brandSlug": "rogue",
+  "name": "Z Hyper",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "hip-thrust",
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "ascending",
+   "curve": [
+    52,
+    57,
+    62,
+    67,
+    72,
+    77,
+    82,
+    87,
+    92,
+    96,
+    100
+   ],
+   "notes": "Hip extension machines usually peak at lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 7,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-z-hyper.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-z-hyper"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-z-hyper"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-fm-6-twin-functional-trainer",
+  "brandSlug": "rogue",
+  "name": "FM-6 Twin Functional Trainer",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "functional-trainer",
+  "primaryMuscles": [
+   "chest",
+   "side-delts",
+   "triceps",
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "lats",
+   "upper-back",
+   "rear-delts",
+   "glutes",
+   "abs",
+   "obliques"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Two adjustable pulleys: near-constant cable tension, with the effective curve set by your angle to the line of pull. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 6,
+   "stretch": 8,
+   "rom": 9,
+   "ergonomics": 8,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-fm-6-twin-functional-trainer.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-fm-6-twin-functional-trainer"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-fm-6-twin-functional-trainer"
+   }
+  ],
+  "listPrice": {
+   "amount": 5975,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-fm-6-twin-functional-trainer"
+  }
+ },
+ {
+  "slug": "rogue-fm-hr-twin-functional-trainer",
+  "brandSlug": "rogue",
+  "name": "FM-HR Twin Functional Trainer",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "functional-trainer",
+  "primaryMuscles": [
+   "chest",
+   "side-delts",
+   "triceps",
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "lats",
+   "upper-back",
+   "rear-delts",
+   "glutes",
+   "abs",
+   "obliques"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Two adjustable pulleys: near-constant cable tension, with the effective curve set by your angle to the line of pull. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 6,
+   "stretch": 8,
+   "rom": 9,
+   "ergonomics": 8,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-fm-hr-twin-functional-trainer.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-fm-hr-twin-functional-trainer"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-fm-hr-twin-functional-trainer"
+   }
+  ],
+  "listPrice": {
+   "amount": 5145,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-fm-hr-twin-functional-trainer"
+  }
+ },
+ {
+  "slug": "rogue-ctm-1-functional-cable-tower",
+  "brandSlug": "rogue",
+  "name": "CTM-1 Functional Cable Tower",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "cable-crossover",
+  "primaryMuscles": [
+   "chest",
+   "side-delts",
+   "triceps"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "lats",
+   "upper-back",
+   "rear-delts",
+   "abs"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Cable column or crossover: near-constant tension, with the effective curve set by pulley height and your angle to the cable. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 6,
+   "stretch": 8,
+   "rom": 9,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-ctm-1-functional-cable-tower.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-ctm-1-functional-trainer"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-ctm-1-functional-trainer"
+   }
+  ],
+  "listPrice": {
+   "amount": 2995,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-ctm-1-functional-trainer"
+  }
+ },
+ {
+  "slug": "rogue-fm-hr-functional-trainer",
+  "brandSlug": "rogue",
+  "name": "FM-HR Functional Trainer",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "functional-trainer",
+  "primaryMuscles": [
+   "chest",
+   "side-delts",
+   "triceps",
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "lats",
+   "upper-back",
+   "rear-delts",
+   "glutes",
+   "abs",
+   "obliques"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Two adjustable pulleys: near-constant cable tension, with the effective curve set by your angle to the line of pull. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 6,
+   "stretch": 8,
+   "rom": 9,
+   "ergonomics": 8,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-fm-hr-functional-trainer.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-fm-hr-functional-trainer"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-fm-hr-functional-trainer"
+   }
+  ],
+  "listPrice": {
+   "amount": 4395,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-fm-hr-functional-trainer"
+  }
+ },
+ {
+  "slug": "rogue-monster-lat-pulldown-low-row-trainer",
+  "brandSlug": "rogue",
+  "name": "Lat Pulldown & Low Row Trainer",
+  "series": "Monster",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-monster-lat-pulldown-low-row-trainer.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-monster-lat-pull-low-row-trainer"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-monster-lat-pull-low-row-trainer"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-fm-6-functional-trainer",
+  "brandSlug": "rogue",
+  "name": "FM-6 Functional Trainer",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "functional-trainer",
+  "primaryMuscles": [
+   "chest",
+   "side-delts",
+   "triceps",
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "lats",
+   "upper-back",
+   "rear-delts",
+   "glutes",
+   "abs",
+   "obliques"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Two adjustable pulleys: near-constant cable tension, with the effective curve set by your angle to the line of pull. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 6,
+   "stretch": 8,
+   "rom": 9,
+   "ergonomics": 8,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-fm-6-functional-trainer.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-fm-6-functional-trainer"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-fm-6-functional-trainer"
+   }
+  ],
+  "listPrice": {
+   "amount": 5175,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-fm-6-functional-trainer"
+  }
+ },
+ {
+  "slug": "rogue-indy-functional-trainer",
+  "brandSlug": "rogue",
+  "name": "Indy Functional Trainer",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "functional-trainer",
+  "primaryMuscles": [
+   "chest",
+   "side-delts",
+   "triceps",
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "lats",
+   "upper-back",
+   "rear-delts",
+   "glutes",
+   "abs",
+   "obliques"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Two adjustable pulleys: near-constant cable tension, with the effective curve set by your angle to the line of pull. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 6,
+   "stretch": 8,
+   "rom": 9,
+   "ergonomics": 8,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-indy-functional-trainer.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-indy-functional-trainer"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-indy-functional-trainer"
+   }
+  ],
+  "listPrice": {
+   "amount": 4465,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-indy-functional-trainer"
+  }
+ },
+ {
+  "slug": "rogue-fml-6-twin-functional-trainer",
+  "brandSlug": "rogue",
+  "name": "FML-6 Twin Functional Trainer",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "functional-trainer",
+  "primaryMuscles": [
+   "chest",
+   "side-delts",
+   "triceps",
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "lats",
+   "upper-back",
+   "rear-delts",
+   "glutes",
+   "abs",
+   "obliques"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Two adjustable pulleys: near-constant cable tension, with the effective curve set by your angle to the line of pull. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 6,
+   "stretch": 8,
+   "rom": 9,
+   "ergonomics": 8,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-fml-6-twin-functional-trainer.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-fml-6-twin-functional-trainer"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-fml-6-twin-functional-trainer"
+   }
+  ],
+  "listPrice": {
+   "amount": 5595,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-fml-6-twin-functional-trainer"
+  }
+ },
+ {
+  "slug": "rogue-fml-6-functional-trainer",
+  "brandSlug": "rogue",
+  "name": "FML-6 Functional Trainer",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "functional-trainer",
+  "primaryMuscles": [
+   "chest",
+   "side-delts",
+   "triceps",
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "lats",
+   "upper-back",
+   "rear-delts",
+   "glutes",
+   "abs",
+   "obliques"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Two adjustable pulleys: near-constant cable tension, with the effective curve set by your angle to the line of pull. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 6,
+   "stretch": 8,
+   "rom": 9,
+   "ergonomics": 8,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-fml-6-functional-trainer.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-fml-6-functional-trainer"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-fml-6-functional-trainer"
+   }
+  ],
+  "listPrice": {
+   "amount": 4695,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-fml-6-functional-trainer"
+  }
+ },
+ {
+  "slug": "rogue-monster-lite-lat-pulldown-low-row-trainer",
+  "brandSlug": "rogue",
+  "name": "Lat Pulldown & Low Row Trainer",
+  "series": "Monster Lite",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-monster-lite-lat-pulldown-low-row-trainer.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-monster-lite-lat-pull-low-row-trainer"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-monster-lite-lat-pull-low-row-trainer"
+   }
+  ],
+  "listPrice": {
+   "amount": 3025,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-monster-lite-lat-pull-low-row-trainer"
+  }
+ },
+ {
+  "slug": "rogue-fml-hr-functional-trainer",
+  "brandSlug": "rogue",
+  "name": "FML-HR Functional Trainer",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "functional-trainer",
+  "primaryMuscles": [
+   "chest",
+   "side-delts",
+   "triceps",
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "lats",
+   "upper-back",
+   "rear-delts",
+   "glutes",
+   "abs",
+   "obliques"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Two adjustable pulleys: near-constant cable tension, with the effective curve set by your angle to the line of pull. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 8,
+   "stability": 6,
+   "stretch": 8,
+   "rom": 9,
+   "ergonomics": 8,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-fml-hr-functional-trainer.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-fml-hr-functional-trainer"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-fml-hr-functional-trainer"
+   }
+  ],
+  "listPrice": {
+   "amount": 4130,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-fml-hr-functional-trainer"
+  }
+ },
+ {
+  "slug": "rogue-rml-490-power-rack-3-0",
+  "brandSlug": "rogue",
+  "name": "RML-490 Power Rack 3.0",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-rml-490-power-rack-3-0.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-rml-490-power-rack-color-3-0"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-rml-490-power-rack-color-3-0"
+   }
+  ],
+  "listPrice": {
+   "amount": 1145,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-rml-490-power-rack-color-3-0"
+  }
+ },
+ {
+  "slug": "rogue-monster-lite-half-rack",
+  "brandSlug": "rogue",
+  "name": "Half Rack",
+  "series": "Monster Lite",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-monster-lite-half-rack.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/monster-lite-half-rack"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/monster-lite-half-rack"
+   }
+  ],
+  "listPrice": {
+   "amount": 1425,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/monster-lite-half-rack"
+  }
+ },
+ {
+  "slug": "rogue-rm-6-monster-rack-2-0",
+  "brandSlug": "rogue",
+  "name": "RM-6 Monster Rack 2.0",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-rm-6-monster-rack-2-0.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-rm-6-bolt-together-monster-rack-2-0"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-rm-6-bolt-together-monster-rack-2-0"
+   }
+  ],
+  "listPrice": {
+   "amount": 2635,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-rm-6-bolt-together-monster-rack-2-0"
+  }
+ },
+ {
+  "slug": "rogue-hr-2-half-rack",
+  "brandSlug": "rogue",
+  "name": "HR-2 Half Rack",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-hr-2-half-rack.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-hr-2-half-rack"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-hr-2-half-rack"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-rml-390f-flat-foot-monster-lite-rack",
+  "brandSlug": "rogue",
+  "name": "RML-390F Flat Foot Monster Lite Rack",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-rml-390f-flat-foot-monster-lite-rack.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rml-390f-flat-foot-monster-lite-rack"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rml-390f-flat-foot-monster-lite-rack"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-rml-90slim-rack",
+  "brandSlug": "rogue",
+  "name": "RML-90SLIM Rack",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-rml-90slim-rack.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-rml-90slim-rack"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-rml-90slim-rack"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-rm-3-monster-rack-2-0",
+  "brandSlug": "rogue",
+  "name": "RM-3 Monster Rack 2.0",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-rm-3-monster-rack-2-0.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rm-3-bolt-together-monster-rack-2-0"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rm-3-bolt-together-monster-rack-2-0"
+   }
+  ],
+  "listPrice": {
+   "amount": 1375,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rm-3-bolt-together-monster-rack-2-0"
+  }
+ },
+ {
+  "slug": "rogue-rml-390-power-rack-3-0",
+  "brandSlug": "rogue",
+  "name": "RML-390 Power Rack 3.0",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-rml-390-power-rack-3-0.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rml-390c-power-rack-3-0"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rml-390c-power-rack-3-0"
+   }
+  ],
+  "listPrice": {
+   "amount": 995,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rml-390c-power-rack-3-0"
+  }
+ },
+ {
+  "slug": "rogue-rm-4-monster-rack-2-0",
+  "brandSlug": "rogue",
+  "name": "RM-4 Monster Rack 2.0",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-rm-4-monster-rack-2-0.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-rm-4-bolt-together-monster-rack-2-0"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-rm-4-bolt-together-monster-rack-2-0"
+   }
+  ],
+  "listPrice": {
+   "amount": 1680,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-rm-4-bolt-together-monster-rack-2-0"
+  }
+ },
+ {
+  "slug": "rogue-rml-690-power-rack-3-0",
+  "brandSlug": "rogue",
+  "name": "RML-690 Power Rack 3.0",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-rml-690-power-rack-3-0.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rml-690c-power-rack-3-0"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rml-690c-power-rack-3-0"
+   }
+  ],
+  "listPrice": {
+   "amount": 1997,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rml-690c-power-rack-3-0"
+  }
+ },
+ {
+  "slug": "rogue-r-4-power-rack",
+  "brandSlug": "rogue",
+  "name": "R-4 Power Rack",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-r-4-power-rack.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-r-4-power-rack"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-r-4-power-rack"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-froning-rml-4100c-power-rack-3-0",
+  "brandSlug": "rogue",
+  "name": "Froning RML-4100C Power Rack 3.0",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-froning-rml-4100c-power-rack-3-0.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-froning-rml-4100c-power-rack"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-froning-rml-4100c-power-rack"
+   }
+  ],
+  "listPrice": {
+   "amount": 1205,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-froning-rml-4100c-power-rack"
+  }
+ },
+ {
+  "slug": "rogue-rm-390f-flat-foot-monster-rack",
+  "brandSlug": "rogue",
+  "name": "RM-390F Flat Foot Monster Rack",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-rm-390f-flat-foot-monster-rack.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-rm-390f-flat-foot-monster-rack-2-0"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-rm-390f-flat-foot-monster-rack-2-0"
+   }
+  ],
+  "listPrice": {
+   "amount": 1610,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-rm-390f-flat-foot-monster-rack-2-0"
+  }
+ },
+ {
+  "slug": "rogue-monster-collegiate-half-racks",
+  "brandSlug": "rogue",
+  "name": "Collegiate Half Racks",
+  "series": "Monster",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-monster-collegiate-half-racks.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/monster-half-racks"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/monster-half-racks"
+   }
+  ],
+  "listPrice": {
+   "amount": 1600,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/monster-half-racks"
+  }
+ },
+ {
+  "slug": "rogue-sml-1-70-monster-lite-squat-stand",
+  "brandSlug": "rogue",
+  "name": "SML-1 70\" Monster Lite Squat Stand",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-sml-1-70-monster-lite-squat-stand.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/sml-1-rogue-70-monster-lite-squat-stand-1"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/sml-1-rogue-70-monster-lite-squat-stand-1"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-sml-2-90-monster-lite-squat-stand",
+  "brandSlug": "rogue",
+  "name": "SML-2 90\" Monster Lite Squat Stand",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-sml-2-90-monster-lite-squat-stand.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/sml-2-rogue-90-monster-lite-squat-stand"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/sml-2-rogue-90-monster-lite-squat-stand"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-sml-2c-squat-stand",
+  "brandSlug": "rogue",
+  "name": "SML-2C Squat Stand",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-sml-2c-squat-stand.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-sml-2c-squat-stand"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-sml-2c-squat-stand"
+   }
+  ],
+  "listPrice": {
+   "amount": 545,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-sml-2c-squat-stand"
+  }
+ },
+ {
+  "slug": "rogue-s-2-squat-stand-2-0",
+  "brandSlug": "rogue",
+  "name": "S-2 Squat Stand 2.0",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-s-2-squat-stand-2-0.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-s2-squat-stand-2-0"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-s2-squat-stand-2-0"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-s-4-squat-stand-2-0",
+  "brandSlug": "rogue",
+  "name": "S-4 Squat Stand 2.0",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-s-4-squat-stand-2-0.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-s-4-squat-stand-2"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-s-4-squat-stand-2"
+   }
+  ],
+  "listPrice": {
+   "amount": 425,
+   "currency": "USD",
+   "taxIncluded": 0,
+   "condition": "new",
+   "source": "Rogue Fitness (official store)",
+   "url": "https://www.roguefitness.com/rogue-s-4-squat-stand-2"
+  }
+ },
+ {
+  "slug": "rogue-sm-1-monster-squat-stand-2-0",
+  "brandSlug": "rogue",
+  "name": "SM-1 Monster Squat Stand 2.0",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-sm-1-monster-squat-stand-2-0.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-sm-1-squat-stand-2-0"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-sm-1-squat-stand-2-0"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-s-1-squat-stand-2-0",
+  "brandSlug": "rogue",
+  "name": "S-1 Squat Stand 2.0",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-s-1-squat-stand-2-0.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-s-1-squat-stand-2"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-s-1-squat-stand-2"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-sm-2-monster-squat-stand-2-0",
+  "brandSlug": "rogue",
+  "name": "SM-2 Monster Squat Stand 2.0",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-sm-2-monster-squat-stand-2-0.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-sm-2-monster-squat-stand-2"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-sm-2-monster-squat-stand-2"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-sm-2-5-monster-squat-stand-2-0",
+  "brandSlug": "rogue",
+  "name": "SM-2.5 Monster Squat Stand 2.0",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-sm-2-5-monster-squat-stand-2-0.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-sm-2-5-monster-squat-stand-2-0"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-sm-2-5-monster-squat-stand-2-0"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-sml-3-108-monster-lite-squat-stand",
+  "brandSlug": "rogue",
+  "name": "SML-3 108\" Monster Lite Squat Stand",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-sml-3-108-monster-lite-squat-stand.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/sml-3-rogue-108-monster-lite-squat-stand"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/sml-3-rogue-108-monster-lite-squat-stand"
+   }
+  ]
+ },
+ {
+  "slug": "rogue-sm-3-monster-squat-stand-2-0",
+  "brandSlug": "rogue",
+  "name": "SM-3 Monster Squat Stand 2.0",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/rogue/rogue-sm-3-monster-squat-stand-2-0.webp",
+    "credit": "Rogue Fitness (official store)",
+    "sourceUrl": "https://www.roguefitness.com/rogue-sm-3-monster-squat-stand-2-0"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Rogue Fitness (official store)",
+    "url": "https://www.roguefitness.com/rogue-sm-3-monster-squat-stand-2-0"
+   }
+  ]
+ }
+]

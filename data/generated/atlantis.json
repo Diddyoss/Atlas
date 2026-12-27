@@ -889,13 +889,13 @@
   "name": "Incline Triceps Pushdown (T215)",
   "aliases": [],
   "loading": "selectorized",
-  "movement": "incline-press",
+  "movement": "triceps",
   "primaryMuscles": [
-   "upper-chest"
+   "triceps"
   ],
   "secondaryMuscles": [
-   "front-delts",
-   "triceps"
+   "chest",
+   "front-delts"
   ],
   "isoLateral": false,
   "discontinued": false,
@@ -915,20 +915,20 @@
     71,
     62
    ],
-   "notes": "Incline press: mid-range peak with front delts working harder near lockout. Estimated from the movement type."
+   "notes": "Triceps machines generally peak mid-range. Estimated from the movement type."
   },
   "feel": {
    "smoothness": 7,
-   "stability": 8,
-   "stretch": 7,
+   "stability": 7,
+   "stretch": 6,
    "rom": 7,
    "ergonomics": 7,
    "build": 9
   },
   "accessibility": {
-   "entry": 8,
-   "adjustment": 7,
-   "beginner": 8,
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
    "startingResistanceKg": 5,
    "transferFriendly": false
   },

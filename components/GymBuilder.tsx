@@ -61,28 +61,38 @@ export function GymBuilder({ items }: { items: CatalogueItem[] }) {
   const bySlug = useMemo(() => new Map(items.map((i) => [i.slug, i])), [items]);
   const [saved, setSaved] = useState<Saved>(DEFAULT);
   const [ready, setReady] = useState(false);
+  // Opening someone's share link must not wipe your own saved gym, so only edits are saved
+  const [edited, setEdited] = useState(false);
+  const update = (change: (s: Saved) => Saved) => {
+    setEdited(true);
+    setSaved(change);
+  };
 
   // Restore from the share link, else from this browser; `?add=` drops a machine in from its page
   useEffect(() => {
     const base = fromParams(new URLSearchParams(params.toString())) ?? load();
     const add = params.get("add");
     const lines = base.lines.filter((l) => bySlug.has(l.slug));
-    if (add && bySlug.has(add) && !lines.some((l) => l.slug === add)) lines.push({ slug: add, qty: 1 });
+    const adding = !!add && bySlug.has(add) && !lines.some((l) => l.slug === add);
+    if (adding) lines.push({ slug: add, qty: 1 });
     // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time restore from URL/storage after mount
     setSaved({ budget: base.budget, lines });
+    setEdited(adding);
     setReady(true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   useEffect(() => {
     if (!ready) return;
-    try {
-      localStorage.setItem(KEY, JSON.stringify(saved));
-    } catch {
-      // storage unavailable; the share link still works
+    if (edited) {
+      try {
+        localStorage.setItem(KEY, JSON.stringify(saved));
+      } catch {
+        // storage unavailable; the share link still works
+      }
     }
     window.history.replaceState(null, "", `${window.location.pathname}?${toParams(saved)}`);
-  }, [saved, ready]);
+  }, [saved, ready, edited]);
 
   const lines: BuildLine[] = saved.lines.flatMap((l) => {
     const item = bySlug.get(l.slug);
@@ -92,12 +102,12 @@ export function GymBuilder({ items }: { items: CatalogueItem[] }) {
   const remaining = saved.budget - score.spent;
 
   const setQty = (slug: string, qty: number) =>
-    setSaved((s) => ({
+    update((s) => ({
       ...s,
       lines: qty <= 0 ? s.lines.filter((l) => l.slug !== slug) : s.lines.map((l) => (l.slug === slug ? { ...l, qty } : l)),
     }));
   const add = (slug: string) =>
-    setSaved((s) =>
+    update((s) =>
       s.lines.some((l) => l.slug === slug)
         ? { ...s, lines: s.lines.map((l) => (l.slug === slug ? { ...l, qty: Math.min(10, l.qty + 1) } : l)) }
         : { ...s, lines: [...s.lines, { slug, qty: 1 }] },
@@ -108,84 +118,77 @@ export function GymBuilder({ items }: { items: CatalogueItem[] }) {
 
   return (
     // Faded until the saved build is restored, so the server-rendered default doesn't flash as real
-    <div className={`space-y-8 transition-opacity duration-300 ${ready ? "opacity-100" : "opacity-40"}`}>
-      <BudgetBar budget={saved.budget} spent={score.spent} onBudget={(budget) => setSaved((s) => ({ ...s, budget }))} />
+    // Clipped sideways because the grade stamp lands oversized and would leave phones scrolling into empty space
+    <div className={`space-y-6 overflow-x-clip transition-opacity duration-300 ${ready ? "opacity-100" : "opacity-40"}`}>
+      <BudgetBar budget={saved.budget} spent={score.spent} onBudget={(budget) => update((s) => ({ ...s, budget }))} />
 
-      <div className="grid gap-6 lg:grid-cols-[1fr_380px]">
-        <div className="space-y-6">
-          <section className="rivets border border-rivet bg-steel p-5 pt-7">
-            <div className="mb-4 flex items-baseline justify-between border-b border-rivet pb-2">
-              <h2 className="label text-chalk">Your gym floor</h2>
-              <span className="label text-weld">
-                {score.machines} machine{score.machines === 1 ? "" : "s"} · {formatSgd(score.spent)}
-              </span>
+      {/* On a phone the order is floor, score, picker; on a wide screen the score sits beside both */}
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[minmax(0,1fr)_380px] lg:grid-rows-[auto_1fr]">
+        <section className="rivets border border-rivet bg-steel p-5 pt-7">
+          <div className="mb-4 flex items-baseline justify-between border-b border-rivet pb-2">
+            <h2 className="label text-chalk">Your gym floor</h2>
+            <span className="label text-ash">
+              {score.machines} machine{score.machines === 1 ? "" : "s"} · {formatSgd(score.spent)}
+            </span>
+          </div>
+          {lines.length === 0 ? (
+            <div className="diamond-plate border border-dashed border-rivet p-10 text-center">
+              <p className="stencil text-3xl text-ash">Empty floor</p>
+              <p className="mt-2 text-sm text-ash">Add machines from the list below. Every machine has a Singapore price.</p>
             </div>
-            {lines.length === 0 ? (
-              <div className="diamond-plate border border-dashed border-rivet p-10 text-center">
-                <p className="stencil text-3xl text-ash">Empty floor</p>
-                <p className="mt-2 text-sm text-weld">Add machines from the list below. Every machine has a Singapore price.</p>
-              </div>
-            ) : (
-              <ul className="divide-y divide-rivet">
-                <AnimatePresence initial={false}>
-                  {lines.map(({ item, qty }) => (
-                    <motion.li
-                      key={item.slug}
-                      layout
-                      initial={{ opacity: 0, x: -24 }}
-                      animate={{ opacity: 1, x: 0 }}
-                      exit={{ opacity: 0, x: 24, height: 0 }}
-                      className="flex items-center gap-3 py-2.5"
-                    >
-                      <Thumb item={item} />
-                      <div className="min-w-0 flex-1">
-                        <Link href={`/equipment/${item.slug}`} className="block truncate text-sm hover:underline">
-                          {item.name}
-                        </Link>
-                        <p className="label truncate text-[0.58rem] text-weld">
-                          {item.brand.name} · {MOVEMENT_LABELS[item.movement]}
-                          {item.vintage ? " · vintage" : ""}
-                        </p>
-                      </div>
-                      <div className="flex items-center border border-rivet">
-                        <button onClick={() => setQty(item.slug, qty - 1)} className="px-2 py-1 text-ash hover:text-chalk" aria-label={`One fewer ${item.name}`}>
-                          −
-                        </button>
-                        <span className="w-6 text-center font-mono text-sm">{qty}</span>
-                        <button
-                          onClick={() => setQty(item.slug, Math.min(10, qty + 1))}
-                          disabled={item.price.sgd > remaining}
-                          className="px-2 py-1 text-ash hover:text-chalk disabled:text-rivet"
-                          aria-label={`One more ${item.name}`}
-                        >
-                          +
-                        </button>
-                      </div>
-                      <span className="w-24 text-right font-mono text-sm">{formatSgd(item.price.sgd * qty)}</span>
-                    </motion.li>
-                  ))}
-                </AnimatePresence>
-              </ul>
-            )}
-            {lines.length > 0 && (
-              <div className="mt-4 flex flex-wrap gap-2">
-                <button
-                  onClick={() => navigator.clipboard?.writeText(window.location.href)}
-                  className="label border border-rivet px-3 py-2 text-ash hover:border-chalk hover:text-chalk"
-                >
-                  Copy share link
-                </button>
-                <button onClick={() => setSaved((s) => ({ ...s, lines: [] }))} className="label px-3 py-2 text-weld hover:text-chalk">
-                  Clear floor
-                </button>
-              </div>
-            )}
-          </section>
+          ) : (
+            <ul className="divide-y divide-rivet">
+              <AnimatePresence initial={false}>
+                {lines.map(({ item, qty }) => (
+                  <motion.li
+                    key={item.slug}
+                    layout
+                    initial={{ opacity: 0, x: -24 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    exit={{ opacity: 0, x: 24, height: 0 }}
+                    className="flex flex-wrap items-center gap-x-3 gap-y-2 py-2.5"
+                  >
+                    <Thumb item={item} />
+                    <div className="min-w-0 flex-1 basis-[calc(100%-4rem)] sm:basis-0">
+                      <Link href={`/equipment/${item.slug}`} className="block truncate text-sm hover:underline">
+                        {item.name}
+                      </Link>
+                      <p className="label truncate text-[0.58rem] text-ash">
+                        {item.brand.name} · {MOVEMENT_LABELS[item.movement]}
+                        {item.vintage ? " · vintage" : ""}
+                      </p>
+                    </div>
+                    <div className="ml-[3.75rem] flex items-center border border-rivet sm:ml-0">
+                      <button onClick={() => setQty(item.slug, qty - 1)} className="px-2 py-1 text-ash hover:text-chalk" aria-label={`One fewer ${item.name}`}>
+                        −
+                      </button>
+                      <span className="w-6 text-center font-mono text-sm">{qty}</span>
+                      <button
+                        onClick={() => setQty(item.slug, Math.min(10, qty + 1))}
+                        disabled={item.price.sgd > remaining}
+                        className="px-2 py-1 text-ash hover:text-chalk disabled:text-rivet"
+                        aria-label={`One more ${item.name}`}
+                      >
+                        +
+                      </button>
+                    </div>
+                    <span className="ml-auto w-24 text-right font-mono text-sm sm:ml-0">{formatSgd(item.price.sgd * qty)}</span>
+                  </motion.li>
+                ))}
+              </AnimatePresence>
+            </ul>
+          )}
+          {lines.length > 0 && (
+            <div className="mt-4 flex flex-wrap gap-2">
+              <CopyLink />
+              <button onClick={() => update((s) => ({ ...s, lines: [] }))} className="label px-3 py-2 text-ash hover:text-chalk">
+                Clear floor
+              </button>
+            </div>
+          )}
+        </section>
 
-          <Picker items={items} remaining={remaining} inBuild={inBuild} onAdd={add} />
-        </div>
-
-        <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
+        <aside className="space-y-6 lg:sticky lg:top-24 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-start">
           <ScoreCard score={score} />
           {suggestions.muscle && suggestions.items.length > 0 && (
             <section className="border border-rivet bg-steel p-5">
@@ -197,8 +200,8 @@ export function GymBuilder({ items }: { items: CatalogueItem[] }) {
                   <li key={i.slug} className="flex items-center gap-3">
                     <Thumb item={i} />
                     <div className="min-w-0 flex-1">
-                      <p className="truncate text-sm">{i.name}</p>
-                      <p className="label text-[0.58rem] text-weld">
+                      <p className="line-clamp-2 text-sm sm:line-clamp-1">{i.name}</p>
+                      <p className="label text-[0.58rem] text-ash">
                         {i.brand.name} · {formatSgd(i.price.sgd)}
                       </p>
                     </div>
@@ -211,8 +214,37 @@ export function GymBuilder({ items }: { items: CatalogueItem[] }) {
             </section>
           )}
         </aside>
+
+        <div className="lg:col-start-1">
+          <Picker items={items} remaining={remaining} inBuild={inBuild} onAdd={add} />
+        </div>
       </div>
     </div>
+  );
+}
+
+function CopyLink() {
+  const [state, setState] = useState<"idle" | "copied" | "failed">("idle");
+  useEffect(() => {
+    if (state === "idle") return;
+    const t = setTimeout(() => setState("idle"), 2000);
+    return () => clearTimeout(t);
+  }, [state]);
+  return (
+    <button
+      onClick={async () => {
+        try {
+          await navigator.clipboard.writeText(window.location.href);
+          setState("copied");
+        } catch {
+          setState("failed");
+        }
+      }}
+      aria-live="polite"
+      className="label border border-rivet px-3 py-2 text-ash hover:border-chalk hover:text-chalk"
+    >
+      {state === "copied" ? "Link copied" : state === "failed" ? "Copy it from the address bar" : "Copy share link"}
+    </button>
   );
 }
 
@@ -223,7 +255,7 @@ function Thumb({ item }: { item: CatalogueItem }) {
       {img ? (
         <Image src={imgSrc(img.src)} alt="" fill sizes="48px" className="object-contain p-0.5 grayscale" />
       ) : (
-        <div className="grid h-full place-items-center bg-plate font-mono text-[0.5rem] text-weld">NO PHOTO</div>
+        <div className="grid h-full place-items-center bg-plate font-mono text-[0.5rem] text-ash">NO PHOTO</div>
       )}
     </div>
   );
@@ -237,8 +269,8 @@ function BudgetBar({ budget, spent, onBudget }: { budget: number; spent: number;
     <section className="border border-rivet bg-steel p-5">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="label text-weld">Fictional budget</p>
-          <p className="stencil text-5xl">
+          <p className="label text-ash">Fictional budget</p>
+          <p className="stencil mt-3 text-5xl">
             <CountUp value={budget} prefix="S$" />
           </p>
         </div>
@@ -303,11 +335,11 @@ function ScoreCard({ score }: { score: ReturnType<typeof scoreGym> }) {
     <section className="rivets border-2 border-chalk bg-steel p-5 pt-7">
       <div className="flex items-start justify-between">
         <div>
-          <p className="label text-weld">Gym score</p>
-          <p className="stencil text-7xl leading-none">
+          <p className="label text-ash">Gym score</p>
+          <p className="stencil mt-3 text-7xl leading-none">
             <CountUp value={score.total} />
           </p>
-          <p className="label mt-2 text-ash">{score.character}</p>
+          <p className="label mt-3 text-ash">{score.character}</p>
         </div>
         <AnimatePresence mode="popLayout">
           <motion.span
@@ -334,7 +366,7 @@ function ScoreCard({ score }: { score: ReturnType<typeof scoreGym> }) {
             <div className="mt-1 h-1.5 bg-rivet">
               <motion.div className="h-full bg-chalk" initial={false} animate={{ width: `${c.value * 100}%` }} transition={{ duration: 0.6 }} />
             </div>
-            <p className="mt-0.5 font-mono text-[0.62rem] text-weld">{c.detail}</p>
+            <p className="mt-0.5 font-mono text-[0.62rem] text-ash">{c.detail}</p>
           </li>
         ))}
         {score.penalty > 0 && (
@@ -466,7 +498,7 @@ function Picker({
         <input type="checkbox" checked={affordable} onChange={(e) => setAffordable(e.target.checked)} className="accent-chalk" />
         Only what I can still afford
       </label>
-      <p className="label mt-3 text-weld">{results.length} machines</p>
+      <p className="label mt-3 text-ash">{results.length} machines</p>
       <ul className="mt-2 divide-y divide-rivet">
         {results.slice(0, shown).map((i) => {
           const tooDear = i.price.sgd > remaining;
@@ -474,15 +506,15 @@ function Picker({
             <li key={i.slug} className="flex items-center gap-3 py-2">
               <Thumb item={i} />
               <div className="min-w-0 flex-1">
-                <p className="truncate text-sm">{i.name}</p>
-                <p className="label truncate text-[0.58rem] text-weld">
+                <p className="line-clamp-2 text-sm sm:line-clamp-1">{i.name}</p>
+                <p className="label truncate text-[0.58rem] text-ash">
                   {i.brand.name}
                   {i.series ? ` · ${i.series}` : ""} · {MOVEMENT_LABELS[i.movement]}
                 </p>
               </div>
               <span className="text-right font-mono text-xs">
                 {formatSgd(i.price.sgd)}
-                <span className="block text-[0.55rem] uppercase text-weld">{i.price.basis === "estimate" ? "est." : i.price.basis === "resale" ? "used" : "listed"}</span>
+                <span className="block text-[0.55rem] uppercase text-ash">{i.price.basis === "estimate" ? "est." : i.price.basis === "resale" ? "used" : "listed"}</span>
               </span>
               <motion.button
                 whileTap={{ scale: 0.9 }}

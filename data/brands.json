@@ -44,7 +44,7 @@
     "slug": "prime-fitness",
     "name": "Prime Fitness",
     "country": "USA",
-    "founded": 2015,
+    "founded": 2013,
     "status": "active",
     "website": "https://www.primefitnessusa.com",
     "blurb": "Prime's SmartCam lets lifters change a machine's resistance profile between sets — shifting load toward the stretch, the mid-range or the contraction. It made Prime a cult brand among evidence-based coaches.",
@@ -250,5 +250,34 @@
     "note": "The classic Universal Gym brand was absorbed by Nautilus; the original multi-stations are no longer made.",
     "blurb": "The original multi-station gym, invented in 1957. If a high-school weight room had a machine in the 60s and 70s, it was a Universal.",
     "signature": "Multi-station gyms"
+  },
+  {
+    "slug": "strive",
+    "name": "Strive",
+    "country": "USA",
+    "status": "defunct",
+    "note": "Bought by the parent company of Prime Fitness, which launched the Prime brand in late 2013. Dealers still list some Prime machines as \"Prime Strive\".",
+    "blurb": "The machine that let you choose where the lift gets hard. Strive's three-position Smart Strength cam shifted the load to the start, middle or end of a rep, the idea Prime builds on today.",
+    "signature": "Smart Strength adjustable cam"
+  },
+  {
+    "slug": "paramount",
+    "name": "Paramount",
+    "country": "USA",
+    "founded": 1954,
+    "status": "defunct",
+    "defunctYear": 2015,
+    "note": "Los Angeles manufacturer. It left the industry in 2015 and its strength lines were bought by TRUE Fitness.",
+    "blurb": "Sixty years of Los Angeles strength equipment. The Advanced Rotary Technology machines, with swivelling handles that follow your arms, are the ones collectors hunt for.",
+    "signature": "Advanced Rotary Technology"
+  },
+  {
+    "slug": "king-fitness",
+    "name": "King Fitness",
+    "country": "USA",
+    "status": "defunct",
+    "note": "Known today mostly through used-equipment dealers; little company history is published, so its founding date is left blank.",
+    "blurb": "Hardcore American iron with a cult name among used-gym dealers: vertical leg presses, a Super Power Squat and a glute machine called the Glute-Inator.",
+    "signature": "Super Power Squat"
   }
 ]

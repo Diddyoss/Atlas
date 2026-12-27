@@ -105,7 +105,7 @@ async function saveImage(brand: string, slug: string, url: string) {
   const dir = path.join(ROOT, "public", "equipment", brand);
   mkdirSync(dir, { recursive: true });
   const buf = await fetchBuffer(url);
-  await sharp(buf).resize({ width: 1200, withoutEnlargement: true }).webp({ quality: 82 }).toFile(path.join(dir, `${slug}.webp`));
+  await sharp(buf).autoOrient().resize({ width: 1200, withoutEnlargement: true }).webp({ quality: 82 }).toFile(path.join(dir, `${slug}.webp`));
   return `/equipment/${brand}/${slug}.webp`;
 }
 

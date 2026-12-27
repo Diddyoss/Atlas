@@ -54,5 +54,69 @@
     "url": "https://www.corehandf.com/products/nautilus-inspiration-lat-pull-down"
    }
   ]
+ },
+ {
+  "slug": "nautilus-duo-squat",
+  "images": [
+   {
+    "src": "/equipment/nautilus/nautilus-duo-squat.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/nautilus-og-gen-1-duo-squat-extremely-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/nautilus-og-gen-1-duo-squat-extremely-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "nautilus-hip-and-back",
+  "images": [
+   {
+    "src": "/equipment/nautilus/nautilus-hip-and-back.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/nautilus-og-hip-back-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/nautilus-og-hip-back-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "nautilus-pullover-classic",
+  "images": [
+   {
+    "src": "/equipment/nautilus/nautilus-pullover-classic.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/nautilus-chain-driven-pullover-compact-version-rare/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/nautilus-chain-driven-pullover-compact-version-rare/"
+   }
+  ]
+ },
+ {
+  "slug": "nautilus-nitro-leg-extension",
+  "images": [
+   {
+    "src": "/equipment/nautilus/nautilus-nitro-leg-extension.webp",
+    "credit": "Fitness Equipment Empire (used listing)",
+    "sourceUrl": "https://www.fitnessequipmentempire.com/product/nautilus-nitro-leg-extension/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Fitness Equipment Empire (used listing)",
+    "url": "https://www.fitnessequipmentempire.com/product/nautilus-nitro-leg-extension/"
+   }
+  ]
  }
 ]

@@ -16,7 +16,42 @@ export type GymScore = {
   spent: number;
   machines: number;
   coverage: Record<MuscleId, number>;
+  floor: Floor;
 };
+
+/** What the floor has to load bars with, and to use on benches and in racks */
+export type Floor = { plates: boolean; freeWeights: boolean };
+
+export function floorOf(units: CatalogueItem[]): Floor {
+  const has = (...m: Movement[]) => units.some((i) => m.includes(i.movement));
+  const plates = has("plates");
+  return { plates, freeWeights: has("dumbbells", "fixed-barbells") || (plates && has("barbell")) };
+}
+
+/** Benches and racks only hold you or the bar; a Smith machine or back-extension bench works by itself */
+const SUPPORTS = new Set<Movement>(["multi", "chest-press", "incline-press", "shoulder-press", "squat"]);
+const isSupport = (i: CatalogueItem) =>
+  SUPPORTS.has(i.movement) &&
+  (i.loading === "bench-rack" || /\b(squat|power|half) rack\b|\bstands?\b/i.test(i.name)) &&
+  !/smith|multipower|sissy|single leg|belt squat/i.test(i.name);
+
+/**
+ * Muscles a piece of equipment really trains on this floor. A bar needs plates, and a bench or rack needs
+ * free weights, so on their own they train nothing however cheap they are.
+ */
+export function trains(i: CatalogueItem, floor: Floor): { primary: MuscleId[]; secondary: MuscleId[] } {
+  const none = { primary: [], secondary: [] };
+  if (i.movement === "barbell") {
+    if (!floor.plates) return none;
+    if (/curl|\bez\b|tricep/i.test(i.name)) return { primary: ["biceps", "triceps"], secondary: ["forearms"] };
+  }
+  if (isSupport(i)) {
+    if (!floor.freeWeights) return none;
+    // General benches and racks add stations, not muscles the free weights don't already cover
+    if (i.movement === "multi") return none;
+  }
+  return { primary: i.primaryMuscles, secondary: i.secondaryMuscles };
+}
 
 /** How much each muscle matters to a serious lifter's gym */
 const MUSCLE_WEIGHT: Record<MuscleId, number> = {
@@ -93,9 +128,11 @@ export function scoreGym(lines: BuildLine[], budget: number): GymScore {
 
   // Coverage: a primary mover counts fully, a secondary mover partly
   const coverage = Object.fromEntries(Object.keys(MUSCLE_WEIGHT).map((m) => [m, 0])) as Record<MuscleId, number>;
+  const floor = floorOf(units);
   for (const i of units) {
-    for (const m of i.secondaryMuscles) coverage[m] = Math.max(coverage[m], 0.35);
-    for (const m of i.primaryMuscles) coverage[m] = 1;
+    const { primary, secondary } = trains(i, floor);
+    for (const m of secondary) coverage[m] = Math.max(coverage[m], 0.35);
+    for (const m of primary) coverage[m] = 1;
   }
   const totalWeight = Object.values(MUSCLE_WEIGHT).reduce((a, b) => a + b, 0);
   const coverageScore =
@@ -124,7 +161,7 @@ export function scoreGym(lines: BuildLine[], budget: number): GymScore {
 
   // Resistance profiles: stretch-loaded options for the big muscles and a mix of curve shapes
   const stretchCovered = BIG_MUSCLES.filter((m) =>
-    units.some((i) => i.primaryMuscles.includes(m) && stretchBias(i.resistanceProfile.curve) >= 6),
+    units.some((i) => trains(i, floor).primary.includes(m) && stretchBias(i.resistanceProfile.curve) >= 6),
   ).length;
   const shapes = new Set(units.map((i) => i.resistanceProfile.shape)).size;
   const profileScore = n ? 0.7 * (stretchCovered / BIG_MUSCLES.length) + 0.3 * Math.min(1, shapes / 4) : 0;
@@ -161,10 +198,11 @@ export function scoreGym(lines: BuildLine[], budget: number): GymScore {
     character: characterOf(units),
     categories,
     penalty,
-    tips: tipsFor({ units, coverage, push, pull, lowerShare, stretchCovered, spent, budget, perPattern }),
+    tips: tipsFor({ units, coverage, push, pull, lowerShare, stretchCovered, spent, budget, perPattern, floor }),
     spent,
     machines: n,
     coverage,
+    floor,
   };
 }
 
@@ -191,10 +229,13 @@ function tipsFor(s: {
   spent: number;
   budget: number;
   perPattern: Map<Movement, number>;
+  floor: Floor;
 }): string[] {
   const tips: string[] = [];
   if (!s.units.length) return ["Pick a budget, then start adding machines from the list."];
   if (s.spent > s.budget) tips.push("You're over budget. Remove something or raise the budget.");
+  if (!s.floor.plates && s.units.some((i) => i.movement === "barbell")) tips.push("That barbell needs plates before it trains anything.");
+  else if (!s.floor.freeWeights && s.units.some(isSupport)) tips.push("Benches and racks need free weights: add dumbbells, or a barbell and plates.");
   const missing = (Object.keys(MUSCLE_WEIGHT) as MuscleId[])
     .filter((m) => MUSCLE_WEIGHT[m] >= 0.7 && s.coverage[m] < 1)
     .sort((a, b) => MUSCLE_WEIGHT[b] - MUSCLE_WEIGHT[a]);
@@ -204,7 +245,7 @@ function tipsFor(s: {
   if (s.lowerShare < 0.25 && s.units.length >= 4) tips.push("Legs are under-served: a leg press, hack squat or pendulum would help.");
   if (s.lowerShare > 0.6 && s.units.length >= 4) tips.push("Mostly leg machines: upper body needs more love.");
   if (s.stretchCovered < 3 && s.units.length >= 4) tips.push("Few stretch-loaded machines: pendulums, pullovers and seated curls load muscles where they grow best.");
-  for (const [m, c] of s.perPattern) if (c > 3) tips.push(`${c} machines for the same pattern (${m.replace("-", " ")}): diminishing returns.`);
+  for (const [m, c] of s.perPattern) if (c > 3) tips.push(`${c} machines for the same pattern (${m.replaceAll("-", " ")}): diminishing returns.`);
   const left = s.budget - s.spent;
   if (left > 0 && left / s.budget > 0.2) tips.push(`S$${Math.round(left).toLocaleString("en-US")} still unspent.`);
   return tips.slice(0, 5);
@@ -216,9 +257,11 @@ export function suggestAdditions(catalogue: CatalogueItem[], score: GymScore, re
     .filter((m) => score.coverage[m] < 1)
     .sort((a, b) => MUSCLE_WEIGHT[b] - MUSCLE_WEIGHT[a])[0];
   if (!gap) return { muscle: null, items: [] as CatalogueItem[] };
+  // Quality counts for more than price, or the answer is always the cheapest stand in the shop
+  const value = (i: CatalogueItem) => (i.feel.build + i.feel.smoothness) ** 2 / Math.sqrt(i.price.sgd);
   const items = catalogue
-    .filter((i) => !inBuild.has(i.slug) && i.primaryMuscles.includes(gap) && i.price.sgd <= remaining && i.images.length)
-    .sort((a, b) => (b.feel.build + b.feel.smoothness) / b.price.sgd - (a.feel.build + a.feel.smoothness) / a.price.sgd)
+    .filter((i) => !isSupport(i) && !inBuild.has(i.slug) && trains(i, score.floor).primary.includes(gap) && i.price.sgd <= remaining && i.images.length)
+    .sort((a, b) => value(b) - value(a))
     .slice(0, count);
   return { muscle: gap, items };
 }
