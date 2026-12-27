@@ -167,7 +167,7 @@ export type Listing = { title: string; url: string; image?: string; amount?: num
 
 /** The rules classify() uses miss dealers' slang and Flex's own model names */
 const MOVEMENTS: [RegExp, Movement][] = [
-  [/functional trainer/i, "multi"],
+  [/functional train(er|ing)/i, "functional-trainer"],
   [/duo squat/i, "leg-press"],
   [/hip & back/i, "hip-thrust"],
   [/hamtractor|hamflexor/i, "leg-curl"],
@@ -179,7 +179,7 @@ const MOVEMENTS: [RegExp, Movement][] = [
   [/french curl|flat top triceps/i, "triceps"],
   [/power squat/i, "squat"],
   [/hip press/i, "hip-thrust"],
-  [/functional training system|3-station/i, "multi"],
+  [/3-station/i, "multi"],
   [/rotary incline chest/i, "incline-press"],
   [/rotary chest|total chest|multi press|iso-lateral chest & incline|horizontal flat & incline/i, "chest-press"],
   [/rotary (upper back )?row/i, "row"],

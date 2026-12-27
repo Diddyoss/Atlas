@@ -133,7 +133,10 @@ const DEALER_MOVEMENTS: [RegExp, Movement][] = [
   // Rogue's "AB-3 Adjustable Bench" is a bench model, not an ab machine
   [/^ab-\d.*bench/i, "multi"],
   [/inverse curl/i, "leg-curl"],
-  [/multipower|^radiant$|^one$|^wall$|^(high|low) pull$/i, "multi"],
+  // Kinesis stations (One, Wall, High and Low Pull) and Radiant are adjustable-pulley trainers
+  [/^radiant$|^one$|^wall$|^(high|low) pull$/i, "functional-trainer"],
+  [/^cross cables$/i, "cable-crossover"],
+  [/multipower/i, "multi"],
   [/multi ?hip/i, "hip-thrust"],
   [/hyper ?extension/i, "lower-back"],
   [/^ghd\b/i, "leg-curl"],
