@@ -838,5 +838,934 @@
    "source": "Fitness Superstore (remanufactured listing)",
    "url": "https://fitnesssuperstore.com/products/matrix-abdominal-crunch-remanufactured"
   }
+ },
+ {
+  "slug": "matrix-aura-adductor",
+  "brandSlug": "matrix",
+  "name": "Adductor",
+  "series": "Aura",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "abduction",
+  "primaryMuscles": [
+   "abductors",
+   "adductors"
+  ],
+  "secondaryMuscles": [
+   "glutes"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Thigh machines load fairly evenly. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/matrix/matrix-aura-adductor.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/adductor-matrix-aura.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/adductor-matrix-aura.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 1350,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/adductor-matrix-aura.html"
+  }
+ },
+ {
+  "slug": "matrix-chest-press",
+  "brandSlug": "matrix",
+  "name": "Chest Press",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "chest-press",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Typical press profile: hardest mid-range, easing toward lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/matrix/matrix-chest-press.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/chest-press-matrix.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/chest-press-matrix.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 1200,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/chest-press-matrix.html"
+  }
+ },
+ {
+  "slug": "matrix-chin-up-dip",
+  "brandSlug": "matrix",
+  "name": "Chin Up Dip",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/matrix/matrix-chin-up-dip.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/chin-up-dip-matrix.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/chin-up-dip-matrix.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 750,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/chin-up-dip-matrix.html"
+  }
+ },
+ {
+  "slug": "matrix-dual-adjustable-pulley",
+  "brandSlug": "matrix",
+  "name": "Dual Adjustable Pulley",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": true,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/matrix/matrix-dual-adjustable-pulley.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/2.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/2.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 2500,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/2.html"
+  }
+ },
+ {
+  "slug": "matrix-aura-lat-pulldown-diverging-s33",
+  "brandSlug": "matrix",
+  "name": "Lat Pulldown Diverging S33",
+  "series": "Aura",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": true,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/matrix/matrix-aura-lat-pulldown-diverging-s33.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/lat-pulldown-matrix-aura.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/lat-pulldown-matrix-aura.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 1250,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/lat-pulldown-matrix-aura.html"
+  }
+ },
+ {
+  "slug": "matrix-leg-curl-seated",
+  "brandSlug": "matrix",
+  "name": "Leg Curl Seated",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-curl",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Curls load most with the knee extended, easing as it bends. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/matrix/matrix-leg-curl-seated.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/leg-curl-seduto-matrix.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/leg-curl-seduto-matrix.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 1200,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/leg-curl-seduto-matrix.html"
+  }
+ },
+ {
+  "slug": "matrix-aura-leg-press-s70",
+  "brandSlug": "matrix",
+  "name": "Leg Press S70",
+  "series": "Aura",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "leg-press",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Sled and seated presses load fairly evenly through the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/matrix/matrix-aura-leg-press-s70.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/leg-press-matrix-aura-s70.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/leg-press-matrix-aura-s70.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 1900,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/leg-press-matrix-aura-s70.html"
+  }
+ },
+ {
+  "slug": "matrix-leg-press-45-plate-loaded",
+  "brandSlug": "matrix",
+  "name": "Leg Press 45° Plate Loaded",
+  "aliases": [],
+  "loading": "plate",
+  "movement": "leg-press",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings",
+   "adductors"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Sled and seated presses load fairly evenly through the range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 7,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 15,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/matrix/matrix-leg-press-45-plate-loaded.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/leg-press-45-carico-libero-matrix.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/leg-press-45-carico-libero-matrix.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 1600,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/leg-press-45-carico-libero-matrix.html"
+  }
+ },
+ {
+  "slug": "matrix-flat-bench",
+  "brandSlug": "matrix",
+  "name": "Flat Bench",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/matrix/matrix-flat-bench.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/panca-orizzontale-matrix.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/panca-orizzontale-matrix.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 400,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/panca-orizzontale-matrix.html"
+  }
+ },
+ {
+  "slug": "matrix-aura-shoulder-press-converging",
+  "brandSlug": "matrix",
+  "name": "Shoulder Press Converging",
+  "series": "Aura",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "shoulder-press",
+  "primaryMuscles": [
+   "front-delts",
+   "side-delts"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "upper-chest"
+  ],
+  "isoLateral": true,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Overhead press: peak load just above shoulder height. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/matrix/matrix-aura-shoulder-press-converging.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/shoulder-press-converging-aura-matrix.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/shoulder-press-converging-aura-matrix.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 1350,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/shoulder-press-converging-aura-matrix.html"
+  }
+ },
+ {
+  "slug": "matrix-shoulder-press",
+  "brandSlug": "matrix",
+  "name": "Shoulder Press",
+  "aliases": [],
+  "loading": "selectorized",
+  "movement": "shoulder-press",
+  "primaryMuscles": [
+   "front-delts",
+   "side-delts"
+  ],
+  "secondaryMuscles": [
+   "triceps",
+   "upper-chest"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Overhead press: peak load just above shoulder height. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/matrix/matrix-shoulder-press.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/shoulder-press-matrix.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/shoulder-press-matrix.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 1200,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/shoulder-press-matrix.html"
+  }
+ },
+ {
+  "slug": "matrix-aura-squat-rack",
+  "brandSlug": "matrix",
+  "name": "Squat Rack",
+  "series": "Aura",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/matrix/matrix-aura-squat-rack.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/squat-rack-matrix-aura.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/squat-rack-matrix-aura.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 700,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/matrix/squat-rack-matrix-aura.html"
+  }
  }
 ]

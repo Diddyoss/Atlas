@@ -1,0 +1,2301 @@
+[
+ {
+  "slug": "eleiko-wppo-powerlifting-bench-press-pallet",
+  "brandSlug": "eleiko",
+  "name": "WPPO Powerlifting Bench Press Pallet",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "chest-press",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Typical press profile: hardest mid-range, easing toward lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-wppo-powerlifting-bench-press-pallet.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/benches/competitionbenches/3061191-060-eleiko-wppo-powerlifting-bench-press-pallet-charcoal"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/benches/competitionbenches/3061191-060-eleiko-wppo-powerlifting-bench-press-pallet-charcoal"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-ipf-competition-combo-rack",
+  "brandSlug": "eleiko",
+  "name": "IPF Competition Combo Rack",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-ipf-competition-combo-rack.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/benches/competitionbenches/3085245-060-eleiko-ipf-competition-combo-rack-pur-charcoal"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/benches/competitionbenches/3085245-060-eleiko-ipf-competition-combo-rack-pur-charcoal"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-wppo-powerlifting-bench-press",
+  "brandSlug": "eleiko",
+  "name": "WPPO Powerlifting Bench Press",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "chest-press",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Typical press profile: hardest mid-range, easing toward lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-wppo-powerlifting-bench-press.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/benches/competitionbenches/3085532-060-eleiko-wppo-powerlifting-bench-press-charcoal"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/benches/competitionbenches/3085532-060-eleiko-wppo-powerlifting-bench-press-charcoal"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-wppo-powerlifting-bench-press-with-lever-arms",
+  "brandSlug": "eleiko",
+  "name": "WPPO Powerlifting Bench Press With Lever Arms",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "chest-press",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Typical press profile: hardest mid-range, easing toward lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-wppo-powerlifting-bench-press-with-lever-arms.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/benches/competitionbenches/3085814-060-eleiko-wppo-powerlifting-bench-press-w-lever-arms-charcoal"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/benches/competitionbenches/3085814-060-eleiko-wppo-powerlifting-bench-press-w-lever-arms-charcoal"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-xf-flat-bench",
+  "brandSlug": "eleiko",
+  "name": "XF Flat Bench",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-xf-flat-bench.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/benches/workoutbenches/3002511-03-eleiko-xf-flat-bench"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/benches/workoutbenches/3002511-03-eleiko-xf-flat-bench"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-olympic-flat-bench",
+  "brandSlug": "eleiko",
+  "name": "Olympic Flat Bench",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-olympic-flat-bench.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/benches/workoutbenches/3062964-03-eleiko-olympic-flat-bench-black-pur"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/benches/workoutbenches/3062964-03-eleiko-olympic-flat-bench-black-pur"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-olympic-incline-bench",
+  "brandSlug": "eleiko",
+  "name": "Olympic Incline Bench",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "incline-press",
+  "primaryMuscles": [
+   "upper-chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Incline press: mid-range peak with front delts working harder near lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-olympic-incline-bench.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/benches/workoutbenches/3062966-03-eleiko-olympic-incline-bench-black-pur"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/benches/workoutbenches/3062966-03-eleiko-olympic-incline-bench-black-pur"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-olympic-decline-bench",
+  "brandSlug": "eleiko",
+  "name": "Olympic Decline Bench",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "chest-press",
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Typical press profile: hardest mid-range, easing toward lockout. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-olympic-decline-bench.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/benches/workoutbenches/3062968-03-eleiko-olympic-decline-bench-black-pur"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/benches/workoutbenches/3062968-03-eleiko-olympic-decline-bench-black-pur"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-flat-bench",
+  "brandSlug": "eleiko",
+  "name": "Flat Bench",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-flat-bench.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/benches/workoutbenches/3062970-03-eleiko-flat-bench-black-pur"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/benches/workoutbenches/3062970-03-eleiko-flat-bench-black-pur"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-ghd-bench",
+  "brandSlug": "eleiko",
+  "name": "GHD Bench",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "leg-curl",
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "descending",
+   "curve": [
+    100,
+    98,
+    94,
+    89,
+    83,
+    77,
+    71,
+    65,
+    60,
+    55,
+    52
+   ],
+   "notes": "Curls load most with the knee extended, easing as it bends. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-ghd-bench.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/benches/workoutbenches/3085625-03-eleiko-ghd-bench-black-skai-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/benches/workoutbenches/3085625-03-eleiko-ghd-bench-black-skai-black"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-incline-hyper-extension",
+  "brandSlug": "eleiko",
+  "name": "Incline Hyper Extension",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "lower-back",
+  "primaryMuscles": [
+   "lower-back"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Back extensions load fairly evenly. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-incline-hyper-extension.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/benches/workoutbenches/3085626-03-eleiko-incline-hyper-extension-black-pur"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/benches/workoutbenches/3085626-03-eleiko-incline-hyper-extension-black-pur"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-seal-row-bench",
+  "brandSlug": "eleiko",
+  "name": "Seal Row Bench",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "row",
+  "primaryMuscles": [
+   "upper-back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
+   "traps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-seal-row-bench.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/benches/workoutbenches/3085628-03-eleiko-seal-row-bench-black-pur"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/benches/workoutbenches/3085628-03-eleiko-seal-row-bench-black-pur"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-seated-preacher-curl",
+  "brandSlug": "eleiko",
+  "name": "Seated Preacher Curl",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "biceps",
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "bell",
+   "curve": [
+    60,
+    70,
+    80,
+    89,
+    96,
+    100,
+    97,
+    90,
+    81,
+    71,
+    62
+   ],
+   "notes": "Curl cams generally peak mid-range. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-seated-preacher-curl.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/benches/workoutbenches/3085630-03-eleiko-seated-preacher-curl-black-pur"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/benches/workoutbenches/3085630-03-eleiko-seated-preacher-curl-black-pur"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-sit-up-bench",
+  "brandSlug": "eleiko",
+  "name": "Sit Up Bench",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "core",
+  "primaryMuscles": [
+   "abs"
+  ],
+  "secondaryMuscles": [
+   "obliques"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Ab and torso machines are close to flat. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 9,
+   "adjustment": 8,
+   "beginner": 9,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-sit-up-bench.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/benches/workoutbenches/3085632-03-eleiko-sit-up-bench-black-pur"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/benches/workoutbenches/3085632-03-eleiko-sit-up-bench-black-pur"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-prestera-squat-rack",
+  "brandSlug": "eleiko",
+  "name": "Squat Rack",
+  "series": "Prestera",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-prestera-squat-rack.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/racksandrigs/racks/3065208-03-eleiko-prestera-squat-rack-stainless"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/racksandrigs/racks/3065208-03-eleiko-prestera-squat-rack-stainless"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-training-combo-rack",
+  "brandSlug": "eleiko",
+  "name": "Training Combo Rack",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-training-combo-rack.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/racksandrigs/racks/3065459-eleiko-training-combo-rack"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/racksandrigs/racks/3065459-eleiko-training-combo-rack"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-classic-squat-stand",
+  "brandSlug": "eleiko",
+  "name": "Classic Squat Stand",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "squat",
+  "primaryMuscles": [
+   "quads",
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "adductors",
+   "hamstrings"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Lever squats tend to get heavier toward lockout; free-weight depends on leverage. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 6,
+   "rom": 7,
+   "ergonomics": 6,
+   "build": 8
+  },
+  "accessibility": {
+   "entry": 6,
+   "adjustment": 6,
+   "beginner": 6,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-classic-squat-stand.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/racksandrigs/racks/3085271-060-eleiko-classic-squat-stand-charcoal"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/racksandrigs/racks/3085271-060-eleiko-classic-squat-stand-charcoal"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-prestera-half-rack",
+  "brandSlug": "eleiko",
+  "name": "Half Rack",
+  "series": "Prestera",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-prestera-half-rack.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/racksandrigs/racks/3085608-03-eleiko-prestera-half-rack-stainless"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/racksandrigs/racks/3085608-03-eleiko-prestera-half-rack-stainless"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-prestera-power-rack",
+  "brandSlug": "eleiko",
+  "name": "Power Rack",
+  "series": "Prestera",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-prestera-power-rack.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/racksandrigs/racks/3085610-03-eleiko-prestera-power-rack-stainless"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/racksandrigs/racks/3085610-03-eleiko-prestera-power-rack-stainless"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-prestera-double-half-rack",
+  "brandSlug": "eleiko",
+  "name": "Double Half Rack",
+  "series": "Prestera",
+  "aliases": [],
+  "loading": "bench-rack",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 20,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-prestera-double-half-rack.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/racksandrigs/racks/3085612-03-eleiko-prestera-double-half-rack-stainless"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/racksandrigs/racks/3085612-03-eleiko-prestera-double-half-rack-stainless"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-dual-adjustable-pulley",
+  "brandSlug": "eleiko",
+  "name": "Dual Adjustable Pulley",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": true,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-dual-adjustable-pulley.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/strengthmachines/cables/3085806-120-03-eleiko-dual-adjustable-pulley-120-kg-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/strengthmachines/cables/3085806-120-03-eleiko-dual-adjustable-pulley-120-kg-black"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-cable-cross",
+  "brandSlug": "eleiko",
+  "name": "Cable Cross",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-cable-cross.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/strengthmachines/cables/3085807-120-03-eleiko-cable-cross-120-kg-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/strengthmachines/cables/3085807-120-03-eleiko-cable-cross-120-kg-black"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-cable-cross-multi-station",
+  "brandSlug": "eleiko",
+  "name": "Cable Cross, Multi Station",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-cable-cross-multi-station.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/strengthmachines/cables/3085807-ms-120-03-eleiko-cable-cross-multi-station-120-kg-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/strengthmachines/cables/3085807-ms-120-03-eleiko-cable-cross-multi-station-120-kg-black"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-single-adjustable-pulley-multi-station",
+  "brandSlug": "eleiko",
+  "name": "Single Adjustable Pulley, Multi Station",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-single-adjustable-pulley-multi-station.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/strengthmachines/cables/3085849-ms-120-03-eleiko-single-adjustable-pulley-multi-station-120-kg-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/strengthmachines/cables/3085849-ms-120-03-eleiko-single-adjustable-pulley-multi-station-120-kg-black"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-single-adjustable-pulley-wall-mounted",
+  "brandSlug": "eleiko",
+  "name": "Single Adjustable Pulley, Wall Mounted",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "multi",
+  "primaryMuscles": [
+   "chest",
+   "lats",
+   "quads"
+  ],
+  "secondaryMuscles": [
+   "front-delts",
+   "triceps",
+   "biceps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Multi-purpose station: the profile depends on the exercise and your angle to the cable or bar. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 8,
+   "beginner": 7,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-single-adjustable-pulley-wall-mounted.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/strengthmachines/cables/3085849-wm-120-03-eleiko-single-adjustable-pulley-wall-mounted-120-kg-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/strengthmachines/cables/3085849-wm-120-03-eleiko-single-adjustable-pulley-wall-mounted-120-kg-black"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-low-row-free-standing",
+  "brandSlug": "eleiko",
+  "name": "Low Row, Free Standing",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "row",
+  "primaryMuscles": [
+   "upper-back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
+   "traps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-low-row-free-standing.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/strengthmachines/cables/3085859-fs-120-03-eleiko-low-row-free-standing-120-kg-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/strengthmachines/cables/3085859-fs-120-03-eleiko-low-row-free-standing-120-kg-black"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-low-row-multi-station",
+  "brandSlug": "eleiko",
+  "name": "Low Row, Multi Station",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "row",
+  "primaryMuscles": [
+   "upper-back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
+   "traps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-low-row-multi-station.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/strengthmachines/cables/3085859-ms-120-03-eleiko-low-row-multi-station-120-kg-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/strengthmachines/cables/3085859-ms-120-03-eleiko-low-row-multi-station-120-kg-black"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-low-row-wall-mounted",
+  "brandSlug": "eleiko",
+  "name": "Low Row, Wall Mounted",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "row",
+  "primaryMuscles": [
+   "upper-back",
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "rear-delts",
+   "biceps",
+   "traps"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Rows usually load the reach most, easing toward the squeeze. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 8,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-low-row-wall-mounted.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/strengthmachines/cables/3085859-wm-120-03-eleiko-low-row-wall-mounted-120-kg-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/strengthmachines/cables/3085859-wm-120-03-eleiko-low-row-wall-mounted-120-kg-black"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-lat-pull-down-free-standing",
+  "brandSlug": "eleiko",
+  "name": "Lat Pull Down, Free Standing",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-lat-pull-down-free-standing.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/strengthmachines/cables/3085878-fs-120-03-eleiko-lat-pull-down-free-standing-120-kg-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/strengthmachines/cables/3085878-fs-120-03-eleiko-lat-pull-down-free-standing-120-kg-black"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-lat-pull-down-multi-station",
+  "brandSlug": "eleiko",
+  "name": "Lat Pull Down, Multi Station",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-lat-pull-down-multi-station.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/strengthmachines/cables/3085878-ms-120-03-eleiko-lat-pull-down-multi-station-120-kg-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/strengthmachines/cables/3085878-ms-120-03-eleiko-lat-pull-down-multi-station-120-kg-black"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-lat-pull-down-wall-mounted",
+  "brandSlug": "eleiko",
+  "name": "Lat Pull Down, Wall Mounted",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-lat-pull-down-wall-mounted.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/strengthmachines/cables/3085878-wm-120-03-eleiko-lat-pull-down-wall-mounted-120-kg-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/strengthmachines/cables/3085878-wm-120-03-eleiko-lat-pull-down-wall-mounted-120-kg-black"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-lat-pull-down-low-row-combo-multi-station",
+  "brandSlug": "eleiko",
+  "name": "Lat Pull Down & Low Row Combo, Multi Station",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-lat-pull-down-low-row-combo-multi-station.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/strengthmachines/cables/bd-1-5353-eleiko-lat-pull-down-low-row-combo-multi-station-120-kg-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/strengthmachines/cables/bd-1-5353-eleiko-lat-pull-down-low-row-combo-multi-station-120-kg-black"
+   }
+  ]
+ },
+ {
+  "slug": "eleiko-lat-pull-down-low-row-combo-wall-mounted",
+  "brandSlug": "eleiko",
+  "name": "Lat Pull Down & Low Row Combo, Wall Mounted",
+  "aliases": [],
+  "loading": "cable",
+  "movement": "pulldown",
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "upper-back",
+   "rear-delts"
+  ],
+  "isoLateral": false,
+  "discontinued": false,
+  "estimated": true,
+  "resistanceProfile": {
+   "shape": "flat",
+   "curve": [
+    88,
+    90,
+    92,
+    93,
+    94,
+    95,
+    94,
+    93,
+    92,
+    90,
+    88
+   ],
+   "notes": "Pulldowns are fairly even; lever versions load the top stretch more. Estimated from the movement type."
+  },
+  "feel": {
+   "smoothness": 7,
+   "stability": 7,
+   "stretch": 7,
+   "rom": 8,
+   "ergonomics": 7,
+   "build": 7
+  },
+  "accessibility": {
+   "entry": 8,
+   "adjustment": 7,
+   "beginner": 8,
+   "startingResistanceKg": 5,
+   "transferFriendly": false
+  },
+  "specs": {},
+  "pros": [],
+  "cons": [],
+  "editorialNote": "Listed from the manufacturer's or a dealer's catalogue. Its profile and scores are estimated from the movement type and brand until reviewed.",
+  "editorialFavorite": false,
+  "images": [
+   {
+    "src": "/equipment/eleiko/eleiko-lat-pull-down-low-row-combo-wall-mounted.webp",
+    "credit": "Eleiko (official catalogue)",
+    "sourceUrl": "https://eleiko.com/en/equipment/strengthmachines/cables/bd-1-5355-eleiko-lat-pull-down-low-row-combo-wall-mounted-120-kg-black"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Eleiko (official catalogue)",
+    "url": "https://eleiko.com/en/equipment/strengthmachines/cables/bd-1-5355-eleiko-lat-pull-down-low-row-combo-wall-mounted-120-kg-black"
+   }
+  ]
+ }
+]

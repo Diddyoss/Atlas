@@ -111,10 +111,13 @@ export function tidyName(raw: string) {
     .replace(/\(\s*\)/g, "")
     .replace(/\s+/g, " ")
     .trim();
-  const cap = (w: string) => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase();
+  const INITIALS = /^(ghd|ipf|wppo|xf|rml?|sml?|fml?|hr|lp|ctm?|cc|ft|rom)$/i;
+  const cap = (w: string) => (INITIALS.test(w) ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1).toLowerCase());
   const words = s.split(" ").map((w) => {
     if (/^(iso-lateral)$/i.test(w)) return "ISO-Lateral";
     if (/^(roc-it|vr1|vr2|vr3|mts|hlp)$/i.test(w)) return w.toUpperCase();
+    // Short model codes ("RH-2", "VS-S70")
+    if (/^[a-z]{1,3}-[a-z]?\d+[a-z]?$/i.test(w)) return w.toUpperCase();
     // Units and abbreviations, allowing trailing punctuation ("Kg,")
     const bare = w.replace(/[,.;:]$/, "");
     const tail = w.slice(bare.length);

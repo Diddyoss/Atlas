@@ -1,1 +1,26 @@
-[]
+[
+ {
+  "slug": "technogym-pure-strength-rear-kick",
+  "images": [
+   {
+    "src": "/equipment/technogym/technogym-pure-strength-rear-kick.webp",
+    "credit": "Wellness Point (refurbished listing)",
+    "sourceUrl": "https://www.wellnesspoint.it/en/refurbished/strength/technogym-pure-strenght/5.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wellness Point (refurbished listing)",
+    "url": "https://www.wellnesspoint.it/en/refurbished/strength/technogym-pure-strenght/5.html"
+   }
+  ],
+  "listPrice": {
+   "amount": 1700,
+   "currency": "EUR",
+   "taxIncluded": 0,
+   "condition": "used",
+   "source": "Wellness Point (refurbished listing)",
+   "url": "https://www.wellnesspoint.it/en/refurbished/strength/technogym-pure-strenght/5.html"
+  }
+ }
+]

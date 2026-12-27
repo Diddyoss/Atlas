@@ -4,7 +4,7 @@
 
 A dark, black-and-white, industrial compendium for comparing strength equipment, built for gym goers and bodybuilders.
 
-- **1,600+ machines from 24 brands, 97% with photos.** About 80 are hand-reviewed; the rest come from manufacturer and dealer catalogues and have estimated profiles.
+- **2,000+ machines from 25 brands, 98% with photos of the actual model.** About 80 are hand-reviewed; the rest come from manufacturer and dealer catalogues and have estimated profiles.
 - **Active brands:** Panatta, Gymleco, gym80, Nautilus, Newtech, Atlantis, Arsenal Strength, Precor, Hammer Strength, Hoist, Prime Fitness, Technogym, Life Fitness, Watson, Matrix, Rogue and Eleiko.
 - **Vintage vault.** Out-of-business brands (Flex, classic Cybex, classic MedX, Icarian, Bodymasters, Nebula, classic Universal) and discontinued lines from active brands, such as the original Nautilus Pullover. Filter them in or out with the Era control, or open `/vintage`.
 - **Search** by name, brand, series or alias ("hammer row", "blue monster").
@@ -68,6 +68,10 @@ npm run build && npm start
 | Panatta | Primo Fitness (US dealer; panattasport.com blocks automated access) |
 | Arsenal Strength | Performaxx (AU distributor) |
 | Watson | Gym Equipment UK |
+| Technogym | Wellness Point (IT), Refurbed (DE) and Global Fitness (US), all refurbished or used; technogym.com blocks automated access |
+| Panatta and Matrix, refurbished | Wellness Point (IT) |
+| Precor (current lines) | Eleiko, a Precor distributor |
+| Rogue, Eleiko | roguefitness.com and eleiko.com |
 | Vintage Cybex, Icarian and Nautilus; Precor; Technogym; Matrix | Fitness Superstore and Global Fitness (remanufactured listings; precor.com renders its catalogue client-side) |
 
 ```bash
@@ -77,11 +81,14 @@ npm run discover -- --from-cache        # re-process without fetching product li
 npm run validate
 ```
 
+`--only` is safe on a fresh checkout. When some of a brand's sources weren't fetched, its existing machines are kept and new listings are added; a listing for a machine already in the catalogue only fills in a missing price. Behind an HTTP proxy, set `NODE_USE_ENV_PROXY=1`.
+
 How it works:
 
 - **Classification.** Each product is classified into a movement pattern by name (`scripts/discover/classify.ts`). Accessories, cardio and parts are dropped.
 - **Curated machines.** Products that match a hand-curated machine (same brand, movement and series) just give it a photo and source link.
 - **Everything else** becomes an **estimated** entry. Its curve, muscles and scores come from the movement template (`data/templates.ts`) with small brand nudges. It is labelled "Estimated" in the UI and can be hidden with the *Hand-reviewed only* filter.
+- **Resellers** (`scripts/discover/resellers.ts`). When a maker blocks automated access, its machines come from resellers that allow it, never by getting around the block. XMaster has no usable reseller yet: its gear is sold through its own sites, Amazon and Alibaba.
 - **Politeness.** Requests honour robots.txt and crawl delays, identify the bot, and are queued per host.
 
 Machines without a photo of their own get an openly licensed Wikimedia Commons photo of the same kind of machine. This covers most MedX, Bodymasters, Nebula, Universal and Flex models. Run `npm run stock` to pick these; they are tagged "Similar machine" and credited to their authors. `npm run scrape -- --brand <slug> --fallback-only` retries the dealer pages cited on curated machines.
