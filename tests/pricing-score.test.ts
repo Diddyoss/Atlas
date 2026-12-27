@@ -110,5 +110,24 @@ describe("gym score", () => {
     expect(muscle).not.toBeNull();
     expect(items.length).toBeGreaterThan(0);
     expect(items.every((i) => i.primaryMuscles.includes(muscle!))).toBe(true);
+    expect(items.every((i) => i.loading !== "bench-rack" || /smith|multipower|extension|ham/i.test(i.name))).toBe(true);
+  });
+
+  it("gives a barbell no muscle credit without plates, and never suggests one", () => {
+    const bar = getCatalogue().find((i) => i.movement === "barbell" && !/curl|ez/i.test(i.name))!;
+    const plates = getCatalogue().find((i) => i.movement === "plates")!;
+    const alone = scoreGym([{ item: bar, qty: 1 }], 100_000);
+    expect(alone.coverage.chest).toBe(0);
+    expect(alone.tips.join(" ")).toMatch(/needs plates/);
+    const { items } = suggestAdditions(getCatalogue(), alone, 90_000, new Set([bar.slug]));
+    expect(items.some((i) => i.movement === "barbell")).toBe(false);
+    expect(scoreGym([bar, plates].map((item) => ({ item, qty: 1 })), 100_000).coverage.chest).toBe(1);
+  });
+
+  it("credits a flat bench only once there are weights to lift on it", () => {
+    const bench = getCatalogue().find((i) => i.loading === "bench-rack" && i.movement === "chest-press")!;
+    const dumbbells = getCatalogue().find((i) => i.movement === "dumbbells")!;
+    expect(scoreGym([{ item: bench, qty: 1 }], 100_000).coverage.chest).toBe(0);
+    expect(scoreGym([bench, dumbbells].map((item) => ({ item, qty: 1 })), 100_000).coverage.chest).toBe(1);
   });
 });
